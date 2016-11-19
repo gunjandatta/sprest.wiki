@@ -3,7 +3,8 @@
 ## Documentation
 
 ### Global Variables
-DefaultRequestToHostWebFl - True to default the requests against the host web, otherwise the current web. False by default.
+#### DefaultRequestToHostWebFl
+True to default the requests against the host web, otherwise the current web. False by default.
 
 ### Global Objects
 [[Email|email]]
