@@ -1,3 +1,5 @@
+[[Home|home]]
+
 # Email
 This class allows you to send an email.
 
