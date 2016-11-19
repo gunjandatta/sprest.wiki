@@ -1,9 +1,9 @@
 [[Home|SP-REST-Framework]]
-
-# Web
+## Example
+var web = new $REST.Web();
 
 ## Input Parameters
-### url:string
+### url: string
 ### [[targetInfo|targetInfo]]
 
 
@@ -217,4 +217,4 @@
 * id
 
 ### update
-* data
+* data: object
