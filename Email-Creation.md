@@ -1,4 +1,4 @@
-[[Home|SP-REST-Framework]]
+[[Home|Home]]
 # Email Creation
 The email creation information.
 

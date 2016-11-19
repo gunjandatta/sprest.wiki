@@ -1,3 +1,3 @@
-[[Home|SP-REST-Framework]]
+[[Home|Home]]
 
 # Helper

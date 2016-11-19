@@ -1,4 +1,4 @@
-[[Home|SP-REST-Framework]]
+[[Home|Home]]
 
 Since the library can be executed synchronously, the user can utilize this library to interact with SharePoint through the console window.
 This can be a useful tool, when access to powershell is not available.

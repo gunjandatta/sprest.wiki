@@ -1,4 +1,4 @@
-[[Home|SP-REST-Framework]]
+[[Home|Home]]
 
 The **'done'** method waits for all requests to complete, before executing the callback method.
 

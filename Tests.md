@@ -1,4 +1,4 @@
-[[Home|SP-REST-Framework]]
+[[Home|Home]]
 
 Below is a sample test script that will test various functions of the library.
 To run it, upload the [test folder](https://github.com/gunjandatta/sprest/tree/master/test) contents to a SharePoint library and access to the "test.aspx" page.

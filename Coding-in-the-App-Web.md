@@ -1,4 +1,4 @@
-[[Home|SP-REST-Framework]]
+[[Home|Home]]
 
 When coding in the app web, there is a global flag that can be utilized to target the host web by default.
 

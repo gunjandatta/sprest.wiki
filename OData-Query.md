@@ -1,5 +1,4 @@
-[[Home|SP-REST-Framework]]
-
+[[Home|Home]]
 ### OData Queries
 Each collection will have a generic "query" method with the input of the OData query operations. The oData object consists of the following properties:
 * Expand - A collection of strings representing the field names to expand.

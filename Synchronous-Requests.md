@@ -1,4 +1,4 @@
-[[Home|SP-REST-Framework]]
+[[Home|Home]]
 
 The **executeAndWait** method executes the request synchronously.
 
