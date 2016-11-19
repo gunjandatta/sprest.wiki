@@ -87,134 +87,134 @@
 ## Methods
 
 ### applyTheme(): IBase
-#### colorpaletteurl: string
-#### fontschemeurl: string
-#### backgroundimageurl: string
-#### sharegenerated: boolean
+* colorpaletteurl: string
+* fontschemeurl: string
+* backgroundimageurl: string
+* sharegenerated: boolean
 
 ### applyWebTemplate
-#### name: string
+* name: string
 
 ### breakRoleInheritance
-#### copyRoleAssignments
-#### clearSubScopes
+* copyRoleAssignments
+* clearSubScopes
 
 ### delete
 
 ### doesPushNotificationSubscriberExist
-#### id
+* id
 
 ### doesUserHavePermissions
-#### high
-#### low
+* high
+* low
 
 ### ensureUser
-#### logonName
+* logonName
 
 ### execute: IWeb
-#### callback:function *Optional*
+* callback:function *Optional*
 
 ### execute: IWeb
-#### waitFl: boolean
+* waitFl: boolean
 
 ### execute: IWeb
-#### callback: function
-#### waitFl: boolean
+* callback: function
+* waitFl: boolean
 
 ### executeAndWait: IWeb;
 
 ### executeRemoteLOB
-#### inputStream
+* inputStream
 
 ### getAppBdcCatalog
 
 ### getAppBdcCatalogForAppInstance
-#### id
+* id
 
 ### getAppInstanceById
-#### id
+* id
 
 ### getAppInstancesByProductId
-#### id
+* id
 ### getAvailableWebTemplates
-#### lcid
-#### doIncludeCrossLanguage
+* lcid
+* doIncludeCrossLanguage
 
 ### getCatalog
-#### galleryType
+* galleryType
 
 ### getChanges
-#### query
+* query
 
 ### getContextWebInformation
 
 ### getCustomListTemplates
 
 ### getDocumentLibraries
-#### url
+* url
 
 ### getEntity
-#### namespace
-#### name
+* namespace
+* name
 
 ### getFileByServerRelativeUrl: IFile
-#### url
+* url
 
 ### getFolderByServerRelativeUrl: IFolder
-#### url
+* url
 
 ### getList: IList
-#### url
+* url
 
 ### getPushNotificationSubscriber
-#### id
+* id
 
 ### getPushNotificationSubscribersByArgs
-#### args
+* args
 
 ### getPushNotificationSubscribersByUser
-#### loginName
+* loginName
 
 ### getSubwebsFilteredForCurrentUser
-#### nWebTemplateFilter
-#### nConfigurationFilter
+* nWebTemplateFilter
+* nConfigurationFilter
 
 ### getUserById: IUser
-#### id
+* id
 
 ### getUserEffectivePermissions
-#### loginName
+* loginName
 
 ### getWebUrlFromPageUrl
-#### url
+* url
 
 ### loadAndInstallApp
-#### appPackageStream
+* appPackageStream
 
 ### loadAndInstallAppInSpecifiedLocale
-#### appPackageStream
-#### installationLocaleLCID
+* appPackageStream
+* installationLocaleLCID
 
 ### loadApp
-#### appPackageStream
-#### installationLocaleLCID
+* appPackageStream
+* installationLocaleLCID
 
 ### mapToIcon
-#### filename
-#### progid
-#### size
+* filename
+* progid
+* size
 
 ### processExternalNotification
-#### stream
+* stream
 
 ### registerPushNotificationSubscriber
-#### deviceAppInstanceId
-#### serviceToken
+* deviceAppInstanceId
+* serviceToken
 
 ### resetRoleInheritance
 
 ### unregisterPushNotificationSubscriber
-#### id
+* id
 
 ### update
-#### data
+* data

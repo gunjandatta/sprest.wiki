@@ -3,9 +3,9 @@
 var email = new $REST.Email();
 
 ## Input Parameters
-### [[targetInfo|Target-Information]]
+* [[targetInfo|Target-Information]]
 
 ## Methods
 
 ### send()
-#### [[emailCreation|Email-Creation]]
+* [[emailCreation|Email-Creation]]
