@@ -5,9 +5,9 @@ This class allows you to send an email.
 var email = new $REST.Email();
 
 ## Input Parameters
-### (targetInfo)[targetInfo]
+### [[targetInfo|targetInfo]]
 
 ## Methods
 
 ### send()
-#### (emailCreation)[emailCreation]
+#### [[emailCreation|emailCreation]]
