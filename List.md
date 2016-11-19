@@ -1,6 +1,7 @@
 [[Home|SP-REST-Framework]]
 ## Example
 var list = new $REST.List("*List Name*");
+![List Example](https://raw.githubusercontent.com/gunjandatta/sprest/master/images/powershell-getList.png)
 
 ## Input Parameters
 ### listName: string
