@@ -1,7 +1,4 @@
 [[Home|home]]
-
-# Email
-
 ## Example
 var email = new $REST.Email();
 
