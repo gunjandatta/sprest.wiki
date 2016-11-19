@@ -1,6 +1,4 @@
 [[Home|Home]]
-## Examples:
-*Note - The examples below will execute one request to the server.*
 
 ### Content Type
 _**List**_
