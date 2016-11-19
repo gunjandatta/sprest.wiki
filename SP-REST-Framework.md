@@ -1,5 +1,3 @@
-# SP REST FrameWork
-
 ## Documentation
 
 ### Global Variables
