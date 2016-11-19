@@ -1,3 +1,5 @@
+[[Home|SP-REST-Framework]]
+
 The **executeAndWait** method executes the request synchronously.
 
 ## Example
