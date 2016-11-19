@@ -1,1 +1,19 @@
-Welcome to the sprest wiki!
+## SharePoint REST Framework
+
+### Global Variables
+* DefaultRequestToHostWebFl
+True to default the requests against the host web, otherwise the current web. False by default.
+
+### Global Objects
+* [[Email|email]]
+* [[Helper|helper]]
+* [[List|list]]
+* [[Site|site]]
+* [[Web|web]]
+
+### Topics
+* [[Asynchronous Requests|Asynchronous-Requests]]
+* [[Coding in the App Web|Coding-in-the-App-Web]]
+* [[OData Queries|OData-Query]]
+* [[Powershell Like Experience|Powershell-Like-Experience]]
+* [[Synchronous Requests|Synchronous-Requestss]]
