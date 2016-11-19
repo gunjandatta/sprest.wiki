@@ -1,4 +1,4 @@
-[[Home|home]]
+[[Home|SP-REST-Framework]]
 ## Example
 var email = new $REST.Email();
 
