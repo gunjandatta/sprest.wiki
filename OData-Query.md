@@ -1,0 +1,41 @@
+[[Home|SP-REST-Framework]]
+
+### OData Queries
+Each collection will have a generic "query" method with the input of the OData query operations. The oData object consists of the following properties:
+* Expand - A collection of strings representing the field names to expand.
+* Filter - A string representing the filter to apply.
+* OrderBy - A collection of strings representing the fields to order by.
+* QueryString - A read-only property representing the query string value of the oData object.
+* Select - A collection of strings representing the field names to select.
+* Skip - The number of objects to skip.
+* Top - The maximum number of objects to return.
+
+#### Query List Collection
+```
+// Get the current web's list collection
+var list = (new $REST.List())
+    // Query for the 'Dev' list
+    .query({
+        Filter: ["Title eq 'Dev'"]
+    })
+    // Execute the request
+    .executeAndWait();
+```
+
+#### Query List Item Collection
+```
+// Get the 'Dev' list
+(new $REST.List("Dev"))
+    // Get the item collection
+    .Items()
+    // Query for my items, expanding the created by information
+    .query({
+        Select: ["Title", "Author/Id", "Author/Title"],
+        Expand: ["Author"],
+        Filter: "AuthorId eq 11"
+    })
+    // Execute the request
+    .execute(function(items) {
+        // Code goes here
+    });
+```
