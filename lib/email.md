@@ -1,12 +1,13 @@
 # Email
 This class allows you to send an email.
 
+## Example
+var email = new $REST.Email();
+
 ## Input Parameters
-### targetInfo <TargetInfoSettings>
+### (targetInfo)[targetInfo]
 
 ## Methods
 
 ### send()
-#### Input Parameters
-
-#### Example
+#### (emailCreation)[emailCreation]
