@@ -6,7 +6,7 @@
 DefaultRequestToHostWebFl
 
 ### Global Objects
-[Email](email.md)
+[Email](email)
 
 Helper
 
