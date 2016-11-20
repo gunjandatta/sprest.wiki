@@ -6,7 +6,7 @@ True to default the requests against the host web, otherwise the current web. Fa
 
 ### Global Objects
 * [[Email|email]]
-* [[Helper Methods|helper]]
+* [[Helper Methods|Helper-Methods]]
 * [[List|list]]
 * [[Site|site]]
 * [[Web|web]]
