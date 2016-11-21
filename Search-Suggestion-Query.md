@@ -1,4 +1,4 @@
-[[Home|home]]
+[[Search|search]]
 ## Culture *(Optional)*
 ### number
 The locale ID (LCID) for the query (see Locale IDs Assigned by Microsoft).

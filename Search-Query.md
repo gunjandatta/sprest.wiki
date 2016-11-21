@@ -1,4 +1,4 @@
-[[Home|Home]]
+[[Search|search]]
 ## BypassResultTypes *(Optional)*
 ### boolean
 A Boolean value that specifies whether to perform result type processing for the query.
