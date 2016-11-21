@@ -1,7 +1,7 @@
 [[Search|search]]
 ## BypassResultTypes *(Optional)*
 ### boolean
-A Boolean value that specifies whether to perform result type processing for the query.
+A boolean value that specifies whether to perform result type processing for the query.
 
 ## ClientType *(Optional)*
 ### string
@@ -21,39 +21,39 @@ The preferred number of characters to display in the hit-highlighted summary gen
 
 ## EnableFql *(Optional)*
 ### boolean
-A Boolean value that specifies whether the query uses the FAST Query Language (FQL).
+A boolean value that specifies whether the query uses the FAST Query Language (FQL).
 
 ## EnableInterleaving *(Optional)*
 ### boolean
-A Boolean value that specifies whether the result tables that are returned for the result block are mixed with the result tables that are returned for the original query.
+A boolean value that specifies whether the result tables that are returned for the result block are mixed with the result tables that are returned for the original query.
 
 ## EnableNicknames *(Optional)*
 ### boolean
-A Boolean value that specifies whether the exact terms in the search query are used to find matches, or if nicknames are used also.
+A boolean value that specifies whether the exact terms in the search query are used to find matches, or if nicknames are used also.
 
 ## EnablePhonetic *(Optional)*
 ### boolean
-A Boolean value that specifies whether the phonetic forms of the query terms are used to find matches.
+A boolean value that specifies whether the phonetic forms of the query terms are used to find matches.
 
 ## EnableOrderingHitHighlightedProperty *(Optional)*
 ### boolean
-A Boolean value that specifies whether the hit highlighted properties can be ordered.
+A boolean value that specifies whether the hit highlighted properties can be ordered.
 
 ## EnableQueryRules *(Optional)*
 ### boolean
-A Boolean value that specifies whether to enable query rules for the query.
+A boolean value that specifies whether to enable query rules for the query.
 
 ## EnableSorting *(Optional)*
 ### boolean
-A Boolean value that specifies whether to sort search results.
+A boolean value that specifies whether to sort search results.
 
 ## EnableStemming *(Optional)*
 ### boolean
-A Boolean value that specifies whether stemming is enabled.
+A boolean value that specifies whether stemming is enabled.
 
 ## GenerateBlockRankLog *(Optional)*
 ### boolean
-A Boolean value that specifies whether to return block rank log information in the BlockRankLog property of the interleaved result table. A block rank log contains the textual information on the block score and the documents that were de-duplicated.
+A boolean value that specifies whether to return block rank log information in the BlockRankLog property of the interleaved result table. A block rank log contains the textual information on the block score and the documents that were de-duplicated.
 
 ## HiddenConstraints *(Optional)*
 ### string
@@ -73,7 +73,7 @@ The maximum number of characters to display in the hit-highlighted summary gener
 
 ## ProcessBestBets *(Optional)*
 ### boolean
-A Boolean value that specifies whether to return best bet results for the query.
+A boolean value that specifies whether to return best bet results for the query.
 
 ## PersonalizationData *(Optional)*
 ### string
@@ -81,7 +81,7 @@ The GUID for the user who submitted the search query.
 
 ## ProcessPersonalFavorites *(Optional)*
 ### boolean
-A Boolean value that specifies whether to return personal favorites with the search results.
+A boolean value that specifies whether to return personal favorites with the search results.
 
 ## Properties *(Optional)*
 ### Array<NameValuePair>
@@ -157,7 +157,7 @@ The amount of time in milliseconds before the query request times out. The defau
 
 ## TrimDuplicates *(Optional)*
 ### boolean
-A Boolean value that specifies whether duplicate items are removed from the results.
+A boolean value that specifies whether duplicate items are removed from the results.
 
 ## UIlanguage *(Optional)*
 ### number
