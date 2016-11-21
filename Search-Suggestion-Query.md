@@ -1,33 +1,44 @@
 [[Home|home]]
-        /** The locale ID (LCID) for the query (see Locale IDs Assigned by Microsoft). */
-        Culture?: number;
+## Culture *(Optional)*
+### number
+The locale ID (LCID) for the query (see Locale IDs Assigned by Microsoft).
 
-        /** A Boolean value that specifies whether stemming is enabled. */
-        EnableStemming?: boolean;
+## EnableStemming *(Optional)*
+### boolean
+A ### boolean value that specifies whether stemming is enabled.
 
-        /** A Boolean value that specifies whether to turn on query rules for this query. */
-        EnableQueryRules?: boolean;
+## EnableQueryRules *(Optional)*
+### boolean
+A ### boolean value that specifies whether to turn on query rules for this query.
 
-        /** A Boolean value that specifies whether to capitalize the first letter in each term in the returned query suggestions. */
-        fCapitalizeFirstLetters?: boolean;
+## fCapitalizeFirstLetters *(Optional)*
+### boolean
+A ### boolean value that specifies whether to capitalize the first letter in each term in the returned query suggestions.
 
-        /** A Boolean value that specifies whether to hit-highlight or format in bold the query suggestions. */
-        fHitHighlighting?: boolean;
+## fHitHighlighting *(Optional)*
+### boolean
+A ### boolean value that specifies whether to hit-highlight or format in bold the query suggestions.
 
-        /** A Boolean value that specifies whether to return query suggestions for prefix matches. */
-        fPrefixMatchAllTerms?: boolean;
+## fPrefixMatchAllTerms *(Optional)*
+### boolean
+A ### boolean value that specifies whether to return query suggestions for prefix matches.
 
-        /** A Boolean value that specifies whether to retrieve pre-query or post-query suggestions. */
-        fPreQuerySuggestions?: boolean;
+## fPreQuerySuggestions *(Optional)*
+### boolean
+A ### boolean value that specifies whether to retrieve pre-query or post-query suggestions.
 
-        /** The number of query suggestions to retrieve. Must be greater than zero (0). The default value is 5. */
-        iNumberOfQuerySuggestions?: number;
+## iNumberOfQuerySuggestions *(Optional)*
+### number
+The ### number of query suggestions to retrieve. Must be greater than zero (0). The default value is 5.
 
-        /** The number of personal results to retrieve. Must be greater than zero (0). The default value is 5. */
-        iNumberOfResultSuggestions?: number;
+## iNumberOfResultSuggestions *(Optional)*
+### number
+The ### number of personal results to retrieve. Must be greater than zero (0). The default value is 5.
 
-        /** A string that contains the text for the search query */
-        Querytext: string;
+## Querytext
+### string
+A string that contains the text for the search query
 
-        /** A Boolean value that specifies whether to include people names in the returned query suggestions. */
-        ShowPeopleNameSuggestions?: boolean;
+## ShowPeopleNameSuggestions *(Optional)*
+### boolean
+A ### boolean value that specifies whether to include people names in the returned query suggestions.
