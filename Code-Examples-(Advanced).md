@@ -27,8 +27,8 @@ RenderList(list);
 var web = new $REST.Web();
 
 // Add a list
-var list = web.Lists().Add({
-  BaseTemplate: 100,
+var list = web.Lists().add({
+  BaseTemplate: $REST.Types.ListTemplateType.GenericList,
   Description: "List used for development.",
   Title: "Dev"
 })
@@ -37,9 +37,9 @@ var list = web.Lists().Add({
 
 // Add 10 items to the list
 var items = [];
-for(var i=0; i<10; i++) {
+for(let i=0; i<10; i++) {
   // Create an item
-  var item = list.Items().Add({ Title: "Dev " + (i+1) })
+  var item = list.Items().add({ Title: "Dev " + (i+1) })
     // Execute the request
     // Note - We are setting the "waitFl" to "true"
     // The waitFl will ensure the requests are executed in order and after the previous request completes
