@@ -15,7 +15,8 @@ True to default the requests against the host web, otherwise the current web. Fa
 ### Topics
 * [[Asynchronous Requests|Asynchronous-Requests]]
 * [[Coding in the App Web|Coding-in-the-App-Web]]
-* [[Code Examples|Examples]]
+* [[Code Examples (Basic)|Code-Examples-(Basic)]]
+* [[Code Examples (Advanced)|Code-Examples-(Advanced)]]
 * [[OData Queries|OData-Query]]
 * [[Powershell-Like Experience|Powershell-Like-Experience]]
 * [[Synchronous Requests|Synchronous-Requests]]
