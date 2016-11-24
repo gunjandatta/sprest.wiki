@@ -18,5 +18,6 @@ True to default the requests against the host web, otherwise the current web. Fa
 * [[Code Examples (Basic)|Code-Examples-(Basic)]]
 * [[Code Examples (Advanced)|Code-Examples-(Advanced)]]
 * [[OData Queries|OData-Query]]
+* [[Full Control of Request Execution Order|Full-Control-of-Request-Execution-Order]]
 * [[Powershell-Like Experience|Powershell-Like-Experience]]
 * [[Synchronous Requests|Synchronous-Requests]]
