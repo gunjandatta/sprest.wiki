@@ -1,7 +1,7 @@
 [[Home|Home]]
 ## Example
 ```
-var profileLoader = $REST.ProfileLoader.getProfileLoader();
+var profileLoader = new $REST.ProfileLoader();
 ```
 ## Methods
 
@@ -9,7 +9,5 @@ var profileLoader = $REST.ProfileLoader.getProfileLoader();
 * emailIDs:Array<string>
 
 ### getOwnerUserProfile
-
-### getProfileLoader
 
 ### getUserProfile
