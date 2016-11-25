@@ -8,9 +8,6 @@ var peopleManager = new $REST.PeopleManager();
 
 ## Methods
 
-### send()
-* [[emailCreation|Email-Creation]]
-
 ### amIFollowedBy
 * accountName:string
 
