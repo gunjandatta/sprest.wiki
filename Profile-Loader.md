@@ -1,7 +1,7 @@
 [[Home|Home]]
 ## Example
 ```
-$REST.ProfileLoader.getUserProfile();
+var userProfile = $REST.ProfileLoader.getUserProfile();
 ```
 ## Methods
 
