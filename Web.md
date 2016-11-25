@@ -1,6 +1,8 @@
 [[Home|Home]]
 ## Example
+```
 var web = new $REST.Web();
+```
 ![Web Example](https://raw.githubusercontent.com/gunjandatta/sprest/master/images/powershell-getWeb.png)
 
 ## Input Parameters
