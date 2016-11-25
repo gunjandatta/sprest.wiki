@@ -2,9 +2,6 @@
 ## Example
 $REST.Email.send({ ... });
 
-## Input Parameters
-* [[targetInfo|Target-Information]]
-
 ## Methods
 
 ### send()
