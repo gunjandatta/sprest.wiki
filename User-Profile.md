@@ -3,6 +3,9 @@
 ```
 var userProfile = new $REST.UserProfile();
 ```
+## Input Parameters
+* [[targetInfo|Target-Information]]
+
 ## Methods
 
 ### createPersonalSiteEnqueueBulk
