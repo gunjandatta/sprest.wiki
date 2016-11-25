@@ -8,6 +8,7 @@ True to default the requests against the host web, otherwise the current web. Fa
 * [[Email|email]]
 * [[Helper Methods|Helper-Methods]]
 * [[List|list]]
+* [[People Manager|People-Manager]]
 * [[Search|search]]
 * [[Site|site]]
 * [[Web|web]]
