@@ -9,8 +9,10 @@ True to default the requests against the host web, otherwise the current web. Fa
 * [[Helper Methods|Helper-Methods]]
 * [[List|list]]
 * [[People Manager|People-Manager]]
+* [[Profile Loader|Profile-Loader]]
 * [[Search|search]]
 * [[Site|site]]
+* [[User Profile|User-Profile]]
 * [[Web|web]]
 
 ### Topics
