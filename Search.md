@@ -3,8 +3,8 @@
 var search = new $REST.Search();
 
 ## Input Parameters
-### url: string
-### [[targetInfo|Target-Information]]
+* url: string
+* [[targetInfo|Target-Information]]
 
 ## Methods
 
