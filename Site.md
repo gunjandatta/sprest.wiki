@@ -1,6 +1,8 @@
 [[Home|Home]]
 ## Example
+```
 var site = new $REST.Site();
+```
 ![Site Example](https://raw.githubusercontent.com/gunjandatta/sprest/master/images/powershell-getSite.png)
 
 ## Input Parameters
