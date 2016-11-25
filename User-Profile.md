@@ -9,10 +9,7 @@ var userProfile = new $REST.UserProfile();
 ## Methods
 
 ### createPersonalSiteEnqueueBulk
-* emailIDs:Array<string>
+* interactiveFl:boolean
 
-### getOwnerUserProfile
-
-### getProfileLoader
-
-### getUserProfile
+### shareAllSocialData
+* publicFl:boolean
