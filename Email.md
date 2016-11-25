@@ -1,6 +1,6 @@
 [[Home|Home]]
 ## Example
-var email = new $REST.Email();
+$REST.Email.send({ ... });
 
 ## Input Parameters
 * [[targetInfo|Target-Information]]
