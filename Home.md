@@ -12,6 +12,7 @@ True to default the requests against the host web, otherwise the current web. Fa
 * [[Profile Loader|Profile-Loader]]
 * [[Search|search]]
 * [[Site|site]]
+* [[Social Feed|Social-Feed]]
 * [[User Profile|User-Profile]]
 * [[Web|web]]
 
