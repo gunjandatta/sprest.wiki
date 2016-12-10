@@ -3,11 +3,14 @@
 Each collection will have a generic "query" method with the input of the OData query operations. The oData object consists of the following properties:
 * Expand - A collection of strings representing the field names to expand.
 * Filter - A string representing the filter to apply.
+* GetAllItems - A flag to recursively get all items in a query.
 * OrderBy - A collection of strings representing the fields to order by.
 * QueryString - A read-only property representing the query string value of the oData object.
 * Select - A collection of strings representing the field names to select.
 * Skip - The number of objects to skip.
 * Top - The maximum number of objects to return.
+
+__Note - The "GetAllItems" flag will check the results for paging, and recursively get the results. This feature should be used for getting past the 5000 query limit.__
 
 #### Query List Collection
 ```
@@ -32,6 +35,24 @@ var list = (new $REST.List())
         Select: ["Title", "Author/Id", "Author/Title"],
         Expand: ["Author"],
         Filter: "AuthorId eq 11"
+    })
+    // Execute the request
+    .execute(function(items) {
+        // Code goes here
+    });
+```
+
+#### Query Large List (>5000 Items)
+```
+// Get the 'Dev' list
+(new $REST.List("Dev"))
+    // Get the item collection
+    .Items()
+    // Query for my items, expanding the created by information
+    .query({
+        Select: ["ID", "Title"],
+        Top: 5000,
+        GetAllItems: true
     })
     // Execute the request
     .execute(function(items) {
