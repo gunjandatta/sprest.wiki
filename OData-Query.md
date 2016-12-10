@@ -10,7 +10,7 @@ Each collection will have a generic "query" method with the input of the OData q
 * Skip - The number of objects to skip.
 * Top - The maximum number of objects to return.
 
-__Note - The "GetAllItems" flag will check the results for paging, and recursively get the results. This feature should be used for getting past the 5000 query limit.__
+_Note - The "GetAllItems" flag will check the results for paging, and recursively get the results. This feature should be used for getting past the 5000 query limit._
 
 #### Query List Collection
 ```
