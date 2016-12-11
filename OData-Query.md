@@ -43,6 +43,7 @@ var list = (new $REST.List())
 ```
 
 #### Query Large List (>5000 Items)
+Refer to [[Querying Large Sets of Data|Querying-Large-Sets-of-Data]] for additional information on getting past the 5000 REST limit.
 ```
 // Get the 'Dev' list
 (new $REST.List("Dev"))
