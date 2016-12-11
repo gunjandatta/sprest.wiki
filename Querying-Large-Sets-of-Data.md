@@ -23,7 +23,7 @@ The framework will not recursively get all items by default. This feature is ONL
 #### How to Get Next Set of Results
 If you do not use the OData query, the framework will include a "next()" method if the "__next" property is present. Executing this method will retrieve the next set of results.
 
-##### Get the List Items
+#### Get the List Items
 ```
 // Get the list
 var items = (new $REST.List("Dev"))
@@ -34,7 +34,7 @@ var items = (new $REST.List("Dev"))
 ```
 ![Get the Items](http://dattabase.com/wp-content/uploads/2016/12/getItems.png)
 
-##### Get the Next Set of Results
+#### Get the Next Set of Results
 ```
 // Get the next set of items
 var nextSet = items.next().executeAndWait();
