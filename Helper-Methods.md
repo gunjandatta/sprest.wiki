@@ -2,7 +2,7 @@
 ## Methods
 
 ### copyFileToHostWeb
-Copies a file from the app web to the host web.
+Copies a file from the app web to the host web. The file will automatically be checked-out, checked-in and published.
 #### Input Parameters
 * fileUrl: string - The relative url of the source file to the app web.
 * dstFolder: string | Types.IFolder - The relative url of the destination folder to the host web, or destination folder.
@@ -10,7 +10,7 @@ Copies a file from the app web to the host web.
 * rootWebFl?: Boolean - Flag to target the root web of the site collection, the host web otherwise.
 
 ### copyFilesToHostWeb
-Copies files from an app web to the host web.
+Copies files from an app web to the host web. The files will automatically be checked-out, checked-in and published.
 #### Input Parameters
 * fileUrls: Array<string> - The relative urls of the source files to the app web.
 * dstFolders: Array<string> - The relative urls of the destination folders to the host web.
