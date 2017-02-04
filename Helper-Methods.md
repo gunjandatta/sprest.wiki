@@ -1,1 +1,3 @@
 [[Home|Home]]
+
+## Helper Methods
