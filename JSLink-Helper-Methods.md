@@ -1,1 +1,1 @@
-[[Helper|Helper-Methods]]
+[[Helper Methods|Helper-Methods]]
