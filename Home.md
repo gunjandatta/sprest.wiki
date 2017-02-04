@@ -8,6 +8,7 @@ True to default the requests against the host web, otherwise the current web. Fa
 * [[Context Information|Context-Information]]
 * [[Email|email]]
 * [[Helper Methods|Helper-Methods]]
+* [[JSLink|JSLink]]
 * [[List|list]]
 * [[People Manager|People-Manager]]
 * [[Profile Loader|Profile-Loader]]
