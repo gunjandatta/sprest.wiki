@@ -1,5 +1,5 @@
 [[Home|Home]]
-## Methods
+## App Methods
 
 ### copyFileToHostWeb
 Copies a file from the app web to the host web. The file will automatically be checked-out, checked-in and published.
