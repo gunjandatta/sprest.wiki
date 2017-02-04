@@ -1,4 +1,4 @@
-[[Home|Home]]
+[[Helper Methods|Helper-Methods]]
 ## App Methods
 
 ### copyFileToHostWeb
