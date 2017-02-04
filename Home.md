@@ -5,6 +5,7 @@
 True to default the requests against the host web, otherwise the current web. False by default.
 
 ### Global Objects
+* [[Context Information|Context-Information]]
 * [[Email|email]]
 * [[Helper Methods|Helper-Methods]]
 * [[List|list]]
