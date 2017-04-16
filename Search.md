@@ -1,7 +1,13 @@
 [[Home|Home]]
 ## Example
 ```
+JavaScript:
 var search = new $REST.Search();
+
+NodeJS:
+import {Search} from "gd-sprest";
+
+let search = new Search();
 ```
 ## Input Parameters
 * url: string
