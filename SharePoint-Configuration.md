@@ -1,2 +1,31 @@
 [[Helper Methods|Helper-Class]]
 ## SharePoint Configuration Class
+Refer to this [blog post|http://dattabase.com/sharepoint-scripts-starter-project/] for additional details of this class.
+
+### Constructor
+* configuration:ISPConfigProps
+
+### Methods
+#### install
+This method will create the objects defined in the configuration file. The order of creation is:
+1. Fields
+2. Content Types (To Be Developed)
+3. Lists
+4. User Custom Actions
+
+#### uninstall
+This method will remove the objects defined in the configuration file. The order of removal is:
+1. User Custom Actions
+2. Lists
+3. Content Types (To Be Developed)
+4. Fields
+
+### SharePoint Configuration Properties
+#### CustomActionCfg
+A collection of custom action configurations.
+
+#### FieldCfg
+A collection of field configurations.
+
+#### ListCfg
+A collection of list configurations.
