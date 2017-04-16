@@ -2,6 +2,17 @@
 
 The JSLink class is a helper for registering Client-Side Rendering (CSR) overrides. Refer to this [blog post](http://dattabase.com/js-links/) for more information on JSLinks and examples of this class object.
 
+## Example
+```
+JavaScript:
+var jslink = new $REST.Helper.JSLink();
+
+NodeJS:
+import {JSLink} from "gd-sprest";
+
+let jslink = new JSLink();
+```
+
 ## Properties
 * BaseViewID
 * ListTemplateType
