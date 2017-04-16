@@ -1,29 +1,30 @@
-[[Helper Methods|Helper-Methods]]
+[[Helper Methods|Helper-Class]]
+## JSLink Methods
 
-## Methods
-### disableEdit
+### Methods
+#### disableEdit
 Method to disable a form field.
 
-### disableQuickEdit
+#### disableQuickEdit
 Method to disable a view field in quick edit mode.
 
-### getListView
+#### getListView
 Returns the current list view.
 
-### getListViewItems
+#### getListViewItems
 Returns the current list view items.
 
-### getListViewSelectedItems
+#### getListViewSelectedItems
 Returns the selected list view items.
 
-### getWebPart
+#### getWebPart
 Returns the webpart element.
 
-### hideField
+#### hideField
 Method to hide a form field, but render the html to the form to make it available via code.
 
-### removeField
+#### removeField
 Method to hide a form field and not render html to the form.
 
-### renderField
+#### renderField
 Method to return the default html for the field.
