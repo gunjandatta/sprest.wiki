@@ -9,14 +9,14 @@ $REST.Email.send({ ... });
 
 ## Properties
 * AdditionalHeaders - Optional array of key-value pairs.
-* BCC?:string
+* BCC?:string | Array<string>
 * Body:string
-* CC?:string
+* CC?:string | Array<string>
 * From: string
-* To: string
+* To: string | Array<string>
 * Subject: string
 
 ## Methods
 
-### send()
-* [[properties]]
+### send(properties)
+* properties - An object containing the defined properties from above.
