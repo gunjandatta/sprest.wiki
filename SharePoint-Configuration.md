@@ -63,7 +63,11 @@ A collection of list configurations.
 
 ### SharePoint Configuration Types
 0 - Fields
+
 1 - Content Types
+
 2 - Lists
+
 3 - Site User Custom Actions
+
 4 - Web User Custom Actions
