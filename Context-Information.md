@@ -4,7 +4,11 @@ The context information is a reference to the _spPageContextInfo global variable
 
 ## Example
 ```
+JavaScript:
 $REST.ContextInfo
+
+NodeJS:
+import {ContextInfo} from "gd-sprest";
 ```
 ## Properties
 * alertsEnabled
