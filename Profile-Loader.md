@@ -8,6 +8,6 @@ var profileLoader = new $REST.ProfileLoader();
 ### createPersonalSiteEnqueueBulk
 * emailIDs:Array<string>
 
-### getOwnerUserProfile
+### getOwnerUserProfile: IUserProfile
 
-### getUserProfile
+### getUserProfile: IUserProfile
