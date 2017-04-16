@@ -4,7 +4,13 @@ This is a static class which allows you to send an email.
 
 ## Example
 ```
+JavaScript:
 $REST.Email.send({ ... });
+
+NodeJS:
+import {Email} from "gd-sprest";
+
+Email.send({ ... });
 ```
 
 ## Properties
