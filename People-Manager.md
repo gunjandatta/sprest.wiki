@@ -1,7 +1,13 @@
 [[Home|Home]]
 ## Example
 ```
+JavaScript:
 var peopleManager = new $REST.PeopleManager();
+
+NodeJS:
+import {PeopleManager} from "gd-sprest";
+
+let peopleManager = new PeopleManager();
 ```
 ## Input Parameters
 * [[targetInfo|Target-Information]]
