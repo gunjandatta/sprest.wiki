@@ -1,7 +1,4 @@
 [[Helper Methods|Helper-Class]]
-## JSLink Methods
-
-### Methods
 #### disableEdit
 Method to disable a form field.
 
