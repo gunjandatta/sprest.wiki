@@ -7,10 +7,11 @@ True to default the requests against the host web, otherwise the current web. Fa
 ### Global Objects
 * [[Context Information|Context-Information]]
 * [[Email|email]]
-* [[Helper Class|Helper-Class]]
+* [[Helper|Helper-Class]]
 * [[JSLink|JSLink]]
 * [[List|list]]
 * [[People Manager|People-Manager]]
+* [[People Picker|People-Picker]]
 * [[Profile Loader|Profile-Loader]]
 * [[Search|search]]
 * [[Site|site]]
