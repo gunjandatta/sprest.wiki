@@ -1,7 +1,21 @@
 [[Home|Home]]
 ## Example
 ```
-var list = new $REST.List("*List Name*");
+JavaScript:
+// Get by the display name
+var list = new $REST.List("[List Name]");
+
+// Get by the entity type name
+var list = $REST.List.getByEntityName("[List Entity Type Name]");
+
+NodeJS:
+import {List} from "gd-sprest";
+
+// Get by the display name
+let list = new List("[List Name]");
+
+// Get by the entity type name
+let list = List.getByEntityName("[List Entity Type Name]");
 ```
 ![List Example](https://raw.githubusercontent.com/gunjandatta/sprest/master/images/powershell-getList.png)
 
@@ -102,6 +116,13 @@ var list = new $REST.List("*List Name*");
 * waitFl:boolean
 
 ### executeAndWait(): IList
+
+
+### (Static Method) getByEntityName(): IList
+If the callback is define the request will execute asynchronously, otherwise it will execute synchronously and return the list object.
+* enitytTypeName:string
+* callback?:(IList) => void
+* targetInfo?: ITargetInfo
 
 ### getChanges: IBase
 * query
