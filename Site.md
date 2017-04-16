@@ -1,9 +1,14 @@
 [[Home|Home]]
 ## Example
 ```
+JavaScript:
 var site = new $REST.Site();
+
+NodeJS:
+import {Site} from "gd-sprest";
+
+let site = new Site();
 ```
-![Site Example](https://raw.githubusercontent.com/gunjandatta/sprest/master/images/powershell-getSite.png)
 
 ## Input Parameters
 ### url: string
