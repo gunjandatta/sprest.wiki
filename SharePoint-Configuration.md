@@ -36,12 +36,20 @@ This method will create the objects defined in the configuration file. The order
 3. Lists
 4. User Custom Actions
 
+#### installByType
+* cfgType: number
+* webUrl?: string
+
 #### uninstall
 This method will remove the objects defined in the configuration file. The order of removal is:
 1. User Custom Actions
 2. Lists
 3. Content Types (To Be Developed)
 4. Fields
+
+#### uninstallByType
+* cfgType: number
+* webUrl?: string
 
 ### SharePoint Configuration Properties
 #### CustomActionCfg
@@ -52,3 +60,10 @@ A collection of field configurations.
 
 #### ListCfg
 A collection of list configurations.
+
+### SharePoint Configuration Types
+0 - Fields
+1 - Content Types
+2 - Lists
+3 - Site User Custom Actions
+4 - Web User Custom Actions
