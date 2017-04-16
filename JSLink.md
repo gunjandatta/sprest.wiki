@@ -1,6 +1,6 @@
 [[Home|Home]]
 
-The JSLink class is a helper for registering Client-Side Rendering (CSR) overrides.
+The JSLink class is a helper for registering Client-Side Rendering (CSR) overrides. Refer to this [blog post](http://dattabase.com/js-links/) for more information on JSLinks and examples of this class object.
 
 ## Properties
 * BaseViewID
