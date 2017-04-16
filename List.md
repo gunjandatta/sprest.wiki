@@ -17,7 +17,6 @@ let list = new List("[List Name]");
 // Get by the entity type name
 let list = List.getByEntityName("[List Entity Type Name]");
 ```
-![List Example](https://raw.githubusercontent.com/gunjandatta/sprest/master/images/powershell-getList.png)
 
 ## Input Parameters
 ### listName: string
