@@ -2,6 +2,29 @@
 ## SharePoint Configuration Class
 Refer to this [blog post|http://dattabase.com/sharepoint-scripts-starter-project/] for additional details of this class.
 
+### Example
+```
+JavaScript:
+var spCfg = new $REST.Helper.SPConfig({
+  ListCfg: [
+    {
+       // List Configuration Goes Here
+    }
+  ]
+});
+
+NodeJS:
+import {SPConfig} from "gd-sprest";
+
+let spCfg = new SPConfig({
+  ListCfg: [
+    {
+       // List Configuration Goes Here
+    }
+  ]
+});
+```
+
 ### Constructor
 * configuration:ISPConfigProps
 
