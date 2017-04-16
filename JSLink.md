@@ -5,7 +5,7 @@ The JSLink class is a helper for registering Client-Side Rendering (CSR) overrid
 ## Example
 ```
 JavaScript:
-var jslink = new $REST.Helper.JSLink();
+var jslink = new $REST.JSLink();
 
 NodeJS:
 import {JSLink} from "gd-sprest";
