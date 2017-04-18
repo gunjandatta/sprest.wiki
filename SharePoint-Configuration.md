@@ -1,6 +1,6 @@
 [[Helper Methods|Helper-Class]]
 ## SharePoint Configuration Class
-Refer to this [blog post|http://dattabase.com/sharepoint-scripts-starter-project/] for additional details of this class.
+Refer to this [blog post](http://dattabase.com/sharepoint-scripts-starter-project/) for examples of using this class.
 
 ### Example
 ```
@@ -27,9 +27,11 @@ let spCfg = new SPConfig({
 
 ### Constructor
 * configuration:ISPConfigProps
+* webUrl?:string
 
 ### Methods
 #### install
+* callback?: any
 This method will create the objects defined in the configuration file. The order of creation is:
 1. Fields
 2. Content Types (To Be Developed)
@@ -38,9 +40,27 @@ This method will create the objects defined in the configuration file. The order
 
 #### installByType
 * cfgType: number
-* webUrl?: string
+* callback?: any
+* targetName?: string
+
+#### installContentType
+* ctName: string
+* callback?: any
+
+#### installList
+* listName: string
+* callback?: any
+
+#### installSiteCustomAction
+* caName: string
+* callback?: any
+
+#### installWebCustomAction
+* caName: string
+* callback?: any
 
 #### uninstall
+* callback?: any
 This method will remove the objects defined in the configuration file. The order of removal is:
 1. User Custom Actions
 2. Lists
@@ -49,7 +69,24 @@ This method will remove the objects defined in the configuration file. The order
 
 #### uninstallByType
 * cfgType: number
-* webUrl?: string
+* callback?: any
+* targetName?: string
+
+#### uninstallContentType
+* ctName: string
+* callback?: any
+
+#### uninstallList
+* listName: string
+* callback?: any
+
+#### uninstallSiteCustomAction
+* caName: string
+* callback?: any
+
+#### uninstallWebCustomAction
+* caName: string
+* callback?: any
 
 ### SharePoint Configuration Properties
 #### CustomActionCfg
