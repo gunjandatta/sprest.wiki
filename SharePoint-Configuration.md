@@ -32,6 +32,7 @@ let spCfg = new SPConfig({
 ### Methods
 #### install
 * callback?: any
+
 This method will create the objects defined in the configuration file. The order of creation is:
 1. Fields
 2. Content Types (To Be Developed)
@@ -61,6 +62,7 @@ This method will create the objects defined in the configuration file. The order
 
 #### uninstall
 * callback?: any
+
 This method will remove the objects defined in the configuration file. The order of removal is:
 1. User Custom Actions
 2. Lists
