@@ -12,7 +12,7 @@ let web = new Web();
 
 ## Input Parameters
 ### url: string
-### [[targetInfo|targetInfo]]
+### [[targetInfo|Target-Information]]
 
 
 ## Properties
