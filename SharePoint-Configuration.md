@@ -38,6 +38,7 @@ This method will create the objects defined in the configuration file. The order
 2. Content Types (To Be Developed)
 3. Lists
 4. User Custom Actions
+5. Web Parts
 
 #### installByType
 * cfgType: number
@@ -64,10 +65,11 @@ This method will create the objects defined in the configuration file. The order
 * callback?: any
 
 This method will remove the objects defined in the configuration file. The order of removal is:
-1. User Custom Actions
-2. Lists
-3. Content Types (To Be Developed)
-4. Fields
+1. Web Parts
+2. User Custom Actions
+3. Lists
+4. Content Types (To Be Developed)
+5. Fields
 
 #### uninstallByType
 * cfgType: number
@@ -110,3 +112,5 @@ A collection of list configurations.
 3 - Site User Custom Actions
 
 4 - Web User Custom Actions
+
+5 - Web Parts
