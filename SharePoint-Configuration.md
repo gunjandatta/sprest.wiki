@@ -35,7 +35,7 @@ let spCfg = new SPConfig({
 
 This method will create the objects defined in the configuration file. The order of creation is:
 1. Fields
-2. Content Types (To Be Developed)
+2. Content Types
 3. Lists
 4. User Custom Actions
 5. Web Parts
@@ -44,10 +44,6 @@ This method will create the objects defined in the configuration file. The order
 * cfgType: number
 * callback?: any
 * targetName?: string
-
-#### installContentType
-* ctName: string
-* callback?: any
 
 #### installList
 * listName: string
@@ -68,17 +64,13 @@ This method will remove the objects defined in the configuration file. The order
 1. Web Parts
 2. User Custom Actions
 3. Lists
-4. Content Types (To Be Developed)
+4. Content Types
 5. Fields
 
 #### uninstallByType
 * cfgType: number
 * callback?: any
 * targetName?: string
-
-#### uninstallContentType
-* ctName: string
-* callback?: any
 
 #### uninstallList
 * listName: string
@@ -93,10 +85,13 @@ This method will remove the objects defined in the configuration file. The order
 * callback?: any
 
 ### SharePoint Configuration Properties
+#### ContentTypes
+A collection of content type configurations.
+
 #### CustomActionCfg
 A collection of custom action configurations.
 
-#### FieldCfg
+#### Fields
 A collection of field configurations.
 
 #### ListCfg
