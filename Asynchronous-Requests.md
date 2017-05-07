@@ -16,22 +16,26 @@ The **'execute'** method executes the request asynchronously. This method can be
 * _Using the waitFl, if the callback returns a promise, the next request will not execute until the callback completes._
 
 ##### Example
-Get the list items from the 'Dev' list
+Get the list root folders and items from the 'Dev' list
 ```
 // Get the current web
-(new $REST.Web())
+var web = (new $REST.Web())
     // Get the root folders
     .Folders()
-    // Execute the request
-    .next<$REST.Types.IWeb>()
+    // Execute the request to get the folders
+    .execute()
     // Get the 'Dev' list
     .Lists("Dev")
     // Get the list item collection
     .Items()
-    // Execute the request
-    .execute((folders:$REST.Types.IFolders, items:$REST.Types.IListItems) => {
-        // Code executed after all requests have completed
-    });
+    // Execute the request to get the items
+    .execute();
+
+// Wait for the requests to complete
+// The arguments will contain the responses in the order executed
+web.done((folders:$REST.Types.IFolders, items:$REST.Types.IListItems) => {
+    // Code executed after all requests have completed
+});
 ```
 
 #### Examples
@@ -48,7 +52,7 @@ _**Asynchronous Request**_
 _**Synchronous Request**_
 ```
 var web = (new $REST.Web())
-    // Set the flag to execute the request synchronously
+    // Execute the request and wait for it to complete
     .executeAndWait();
 ```
 
@@ -68,12 +72,12 @@ _**Multiple Asynchronous Requests**_
     .Lists("Dev")
     // Get the items
     .Items()
-    // Execute this request
-    .execute()
+    // Execute this request after the previous one completes
+    .execute(true)
     // Get root folders
     .Folders()
-    // Execute the request
-    .execute()
+    // Execute this request after the previous one completes
+    .execute(true)
     // Wait for the requests to complete
     .done(function(fields, items, folders) {
         // This code will execute after all requests have completed
@@ -81,7 +85,7 @@ _**Multiple Asynchronous Requests**_
 ```
 
 ### Fewer Requests to the Server
-Having the ability to chain the 'Properties', it allows for the developer to get the target object with one request to the server.
+Having the ability to chain the 'Properties', it allows for the developer to programmatically build the REST api url request, without having to make multiple requests to the server.
 
 #### Example - Creating a List
 ##### Synchronously
