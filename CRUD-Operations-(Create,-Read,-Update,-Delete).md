@@ -179,6 +179,11 @@ list.Items()
       }
    // Note - Set the flag to ensure the create request is executed after the request to get the list.
    }, true);
+
+// Wait for all requests to complete
+list.done(function(list, item) {
+  // Code goes here
+});
 ```
 
 **TypeScript**
@@ -205,6 +210,11 @@ list.Items()
       }
    // Note - Set the flag to ensure the create request is executed after the request to get the list.
    }, true);
+
+// Wait for all requests to complete
+list.done((list, item) => {
+  // Code goes here
+});
 ```
 
 ### Update
