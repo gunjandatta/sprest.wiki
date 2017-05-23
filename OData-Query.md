@@ -1,6 +1,7 @@
 [[Home|Home]]
 ### OData Queries
 Each collection will have a generic "query" method with the input of the OData query operations. The oData object consists of the following properties:
+* Custom - An optional string to be appended to the query string.
 * Expand - A collection of strings representing the field names to expand.
 * Filter - A string representing the filter to apply.
 * GetAllItems - A flag to recursively get all items in a query.
