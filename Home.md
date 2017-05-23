@@ -24,6 +24,7 @@ True to default the requests against the host web, otherwise the current web. Fa
 * [[Coding in the App Web|Coding-in-the-App-Web]]
 * [[Code Examples (Basic)|Code-Examples-(Basic)]]
 * [[Code Examples (Advanced)|Code-Examples-(Advanced)]]
+* [[CRUD Examples|CRUD-Operations-(Create,-Read,-Update,-Delete)]]
 * [[Full Control of Request Execution Order|Full-Control-of-Request-Execution-Order]]
 * [[OData Queries|OData-Query]]
 * [[Powershell-Like Experience|Powershell-Like-Experience]]
