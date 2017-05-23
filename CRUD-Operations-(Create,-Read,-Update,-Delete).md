@@ -6,9 +6,9 @@ The examples below will demonstrate how to get a list item by it's "ID".
 **JavaScript**
 ```
 // Get the list
-(new $REST.List("_[Name of List]_"))
+(new $REST.List("[Name of List]"))
    // Get the item
-   .Items(_[Item ID]_)
+   .Items([Item ID])
    // Execute the request
    .execute(function(item) {
       // Code goes here
@@ -20,9 +20,9 @@ The examples below will demonstrate how to get a list item by it's "ID".
 import {List} from "gd-sprest";
 
 // Get the list
-(new List("_[Name of List]_"))
+(new List("[Name of List]"))
    // Get the item
-   .Items(_[Item ID]_)
+   .Items([Item ID])
    // Execute the request
    .execute((item) => {
       // Code goes here
@@ -35,7 +35,7 @@ The examples below will demonstrate how to query a list using an OData Query. Re
 **JavaScript**
 ```
 // Get the list
-(new $REST.List("_[Name of List]_"))
+(new $REST.List("[Name of List]"))
    // Get the items
    .Items()
    // Set the query
@@ -57,7 +57,7 @@ The examples below will demonstrate how to query a list using an OData Query. Re
 import {List} from "gd-sprest";
 
 // Get the list
-(new List("_[Name of List]_"))
+(new List("[Name of List]"))
    // Get the items
    .Items()
    // Set the query
@@ -80,9 +80,9 @@ The examples below will demonstrate how to delete a list item.
 **JavaScript**
 ```
 // Get the list
-(new $REST.List("_[Name of List]_"))
+(new $REST.List("[Name of List]"))
    // Get the item to delete
-   .Items(_[Item ID]_)
+   .Items([Item ID])
    // Execute the request
    .execute(function(item) {
       // Delete the item
@@ -97,9 +97,9 @@ The examples below will demonstrate how to delete a list item.
 import {List} from "gd-sprest";
 
 // Get the list
-(new List("_[Name of List]_"))
+(new List("[Name of List]"))
    // Get the item to delete
-   .Items(_[Item ID]_)
+   .Items([Item ID])
    // Execute the request
    .execute((item) => {
       // Delete the item
@@ -115,7 +115,7 @@ The examples below will demonstrate how to create a list item.
 **JavaScript**
 ```
 // Get the list
-(new $REST.List("_[Name of List]_"))
+(new $REST.List("[Name of List]"))
    // Get the items
    .Items()
    // Add the item
@@ -137,7 +137,7 @@ The examples below will demonstrate how to create a list item.
 import {List} from "gd-sprest";
 
 // Get the list
-(new List("_[Name of List]_"))
+(new List("[Name of List]"))
    // Get the items
    .Items()
    // Add the item
@@ -160,7 +160,7 @@ The examples below will demonstrate how to create a list item. It's important to
 **JavaScript**
 ```
 // Get the list
-var list = (new $REST.List("_[Name of List]_"))
+var list = (new $REST.List("[Name of List]"))
    // Execute the request
    .execute();
 
@@ -169,7 +169,7 @@ list.Items()
    // Add the item
    .add({
       Title: "Create a new item",
-      _InternalFieldName_: _Value_
+      InternalFieldName: Value
    })
    // Execute the request
    .execute(function(item) {
@@ -186,7 +186,7 @@ list.Items()
 import {List} from "gd-sprest";
 
 // Get the list
-let list = (new List("_[Name of List]_"))
+let list = (new List("[Name of List]"))
    // Execute the request
    .execute();
 
@@ -195,7 +195,7 @@ list.Items()
    // Add the item
    .add({
       Title: "Create a new item",
-      _InternalFieldName_: _Value_
+      InternalFieldName: Value
    })
    // Execute the request
    .execute(function(item) {
@@ -208,14 +208,14 @@ list.Items()
 ```
 
 ### Update
-The examples below will demonstrate how to update a list item.
+The examples below will demonstrate how to update a list item. The item's existing metadata will be used when updating the item, so there is no need to get the list information prior to making an update for a "Complex Field" type.
 
 **JavaScript**
 ```
 // Get the list
-(new $REST.List("_[Name of List]_"))
+(new $REST.List("[Name of List]"))
    // Get the item to delete
-   .Items(_[Item ID]_)
+   .Items([Item ID])
    // Execute the request
    .execute(function(item) {
       // Update the item
@@ -235,9 +235,9 @@ The examples below will demonstrate how to update a list item.
 import {List} from "gd-sprest";
 
 // Get the list
-(new List("_[Name of List]_"))
+(new List("[Name of List]"))
    // Get the item to delete
-   .Items(_[Item ID]_)
+   .Items([Item ID])
    // Execute the request
    .execute((item) => {
       // Update the item
