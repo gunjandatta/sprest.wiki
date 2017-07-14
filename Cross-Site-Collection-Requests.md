@@ -19,6 +19,7 @@ If you are executing a POST request to a different site collection, we will need
 
 #### JavaScript Example - Get Web Context Information of the root web
 ```
+// Get the context information of the root web
 $REST.ContextInfo.getWeb("/").execute(function(contextInfo) {
   // The request digest for the root web
   var requestDigest = contextInfo.GetContextWebInformation.FormDigestValue;
@@ -40,6 +41,7 @@ $REST.ContextInfo.getWeb("/").execute(function(contextInfo) {
 ```
 import {ContextInfo, Web} from "gd-sprest";
 
+// Get the context information of the root web
 ContextInfo.getWeb("/").execute((contextInfo) => {
   // The request digest for the root web
   let requestDigest = contextInfo.GetContextWebInformation.FormDigestValue;
