@@ -24,6 +24,7 @@ ContextInfo.getWeb("/")
 ```
 
 ## Properties
+The property values come from the _spPageContextInfo global variable.
 * alertsEnabled
 * allowSilverlightPrompt
 * clientServerTimeDelta
