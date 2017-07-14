@@ -23,7 +23,7 @@ $REST.DefaultRequestToHostFl = true;
 });
 ```
 
-#### NodeJS Example
+#### TypeScript Example
 ```
 import {ContextInfo, Web} from "gd-sprest";
 
