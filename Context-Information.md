@@ -10,6 +10,21 @@ $REST.ContextInfo
 NodeJS:
 import {ContextInfo} from "gd-sprest";
 ```
+## Methods
+* getWeb - Method to get the context information for a web.
+### Example
+```
+JavaScript:
+$REST.ContextInfo.getWeb("/")
+
+NodeJS:
+import {ContextInfo} from "gd-sprest";
+
+ContextInfo.getWeb("/").execute((contextInfo) => {
+  // Code
+});
+```
+
 ## Properties
 * alertsEnabled
 * allowSilverlightPrompt
