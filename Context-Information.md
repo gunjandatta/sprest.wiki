@@ -20,9 +20,7 @@ $REST.ContextInfo.getWeb("/")
 NodeJS:
 import {ContextInfo} from "gd-sprest";
 
-ContextInfo.getWeb("/").execute((contextInfo) => {
-  // Code
-});
+ContextInfo.getWeb("/")
 ```
 
 ## Properties
