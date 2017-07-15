@@ -17,7 +17,7 @@ document.querySelector("#__REQUESTDIGEST").value
 
 If you are executing a POST request to a different site collection, we will need to get the context information of the target web first. Below is an example of getting the list information using CAML query on the root web.
 
-#### JavaScript Example - Get Web Context Information of the root web
+#### JavaScript Example - Query List/Library in the root web using CAML
 ```
 // Get the context information of the root web
 $REST.ContextInfo.getWeb("/").execute(function(contextInfo) {
@@ -37,7 +37,7 @@ $REST.ContextInfo.getWeb("/").execute(function(contextInfo) {
 });
 ```
 
-#### TypeScript Example - Get Web Context Information of the root web
+#### TypeScript Example - Query List/Library in the root web using CAML
 ```
 import {ContextInfo, Web} from "gd-sprest";
 
