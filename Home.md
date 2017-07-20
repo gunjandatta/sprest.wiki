@@ -1,10 +1,10 @@
 ## SharePoint REST Framework
 
-### Global Variables
+### $REST Properties
 * DefaultRequestToHostWebFl
 True to default the requests against the host web, otherwise the current web. False by default.
 
-### Global Objects
+### $REST Classes
 * [[Context Information|Context-Information]]
 * [[Email|email]]
 * [[Helper|Helper-Class]]
