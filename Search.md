@@ -2,9 +2,14 @@
 ## Example
 ```
 JavaScript:
-var search = new $REST.Search();
+var $REST = require("gd-sprest");
+var search = $REST.Search();
 
 NodeJS:
+var $REST = require("gd-sprest");
+var request = $REST.Search().getInfo();
+
+TypeScript:
 import {Search} from "gd-sprest";
 
 let search = new Search();
