@@ -4,7 +4,7 @@
 _**List**_
 ```
 // Get the 'Document' content type in the 'Documents' library
-var ct = (new $REST.List("Document"))
+var ct = $REST.List("Document")
     .ContentTypes()
     .getByName("Documents")
     .executeAndWait();
@@ -13,7 +13,7 @@ var ct = (new $REST.List("Document"))
 _**Web**_
 ```
 // Get the 'Item' content type in the current web
-var ct = (new $REST.Web())
+var ct = $REST.Web()
     .ContentTypes()
     .getByName("Item")
     .executeAndWait();
@@ -31,7 +31,7 @@ var cts = (new $REST.List("documents"))
 _**Web**_
 ```
 // Get the content types in the current web
-(new $REST.Web())
+$REST.Web()
     .ContentTypes()
     .execute(function(cts) {
         // Additional code goes here
@@ -41,14 +41,14 @@ _**Web**_
 ### Field
 _**List**_
 ```
-var field = (new $REST.List("documents"))
+var field = $REST.List("documents")
     .Fields("Title")
     .executeAndWait();
 ```
 
 _**Web**_
 ```
-(new $REST.Web())
+$REST.Web()
     .Fields("Title")
     .execute(function(field) {
         // Additional code goes here
@@ -58,14 +58,14 @@ _**Web**_
 ### Fields
 _**List**_
 ```
-var fields = (new $REST.List("documents"))
+var fields = $REST.List("documents")
     .Fields()
     .executeAndWait();
 ```
 
 _**Web**_
 ```
-(new $REST.Web())
+$REST.Web()
     .Fields()
     .execute(function(fields) {
         // Additional code goes here
@@ -76,7 +76,7 @@ _**Web**_
 _**List**_
 #### Asynchronously
 ```
-(new $REST.List("Documents"))
+$REST.List("Documents")
     .RootFolder()
     .Folders("forms")
     .Files("EditForm.aspx")
@@ -87,7 +87,7 @@ _**List**_
 
 #### Synchronously
 ```
-var file = (new $REST.List("Documents"))
+var file = $REST.List("Documents")
     .RootFolder()
     .Folders("forms")
     .Files("editform.aspx")
@@ -96,7 +96,7 @@ var file = (new $REST.List("Documents"))
 
 _**Web**_
 ```
-var file = (new $REST.Web())
+var file = $REST.Web()
     .getFileByServerRelativeUrl("/sites/dev/shared documents/forms/editform.aspx")
     .executeAndWait();
 ```
@@ -104,13 +104,13 @@ var file = (new $REST.Web())
 ### Files
 _**List**_
 ```
-var files = (new $REST.List("documents"))
+var files = $REST.List("documents")
     .RootFolder()
     .Files()
     .executeAndWait();
 
 // Get a specific folder's files
-var folders = (new $REST.Web())
+var folders = $REST.Web()
     .getFolderByServerRelativeUrl("/sites/dev/shared documents/forms")
     .Files()
     .executeAndWait();
@@ -118,7 +118,7 @@ var folders = (new $REST.Web())
 
 _**Web**_
 ```
-var files = (new $REST.Web())
+var files = $REST.Web()
     .Files()
     .executeAndWait();
 ```
@@ -126,14 +126,14 @@ var files = (new $REST.Web())
 ### Folder
 _**List**_
 ```
-var folder = (new $REST.List("Documents"))
+var folder = $REST.List("Documents")
     .RootFolder("Forms")
     .executeAndWait()
 ```
 
 _**Web**_
 ```
-var folder = (new $REST.Web())
+var folder = $REST.Web()
     .getFolderByServerRelativeUrl("/sites/dev/shared documents/forms")
     .executeAndWait();
 ```
@@ -142,12 +142,12 @@ var folder = (new $REST.Web())
 _**List**_
 ```
 // Get the root folders of the library
-var folders = (new $REST.List("documents"))
+var folders = $REST.List("documents")
     .Folders()
     .executeAndWait();
 
 // Get a specific folder's sub-folder
-var folders = (new $REST.Web())
+var folders = $REST.Web()
     .getFolderByServerRelativeUrl("/sites/dev/shared documents/forms")
     .Folders()
     .executeAndWait();
@@ -155,26 +155,26 @@ var folders = (new $REST.Web())
 
 _**Web**_
 ```
-var folders = (new $REST.Web())
+var folders = $REST.Web()
     .Folders()
     .executeAndWait();
 ```
 
 ### List
 ```
-var list = (new $REST.List("documents")).executeAndWait();
+var list = $REST.List("documents").executeAndWait();
 ```
 
 ### Lists
 ```
-var lists = (new $REST.Web())
+var lists = $REST.Web()
     .Lists()
     .executeAndWait();
 ```
 
 ### List Item
 ```
-var item = (new $REST.List("documents"))
+var item = $REST.List("documents")
     .Items(1)
     .executeAndWait();
 ```
@@ -182,14 +182,14 @@ var item = (new $REST.List("documents"))
 ### List Items
 _**All Items**_
 ```
-var items = (new $REST.List("documents"))
+var items = $REST.List("documents")
     .Items()
     .executeAndWait();
 ```
 
 _**CAML Query**_
 ```
-(new $REST.List("documents"))
+$REST.List("documents")
     // Get the items
     .getItemsByQuery("<Query><Where><Gt><FieldRef Name='ID' /><Value Type='Integer'>0</Value></Gt></Where></Query>")
     // Execute after the request completes
@@ -201,33 +201,33 @@ _**CAML Query**_
 ### Role Assignments
 _**List**_
 ```
-var roleAssignments = (new $REST.List("documents"))
+var roleAssignments = $REST.List("documents")
     .RoleAssignments()
     .executeAndWait();
 ```
 
 _**Web**_
 ```
-var roleAssignments = (new $REST.Web())
+var roleAssignments = $REST.Web()
     .RoleAssignments()
     .executeAndWait();
 ```
 
 ### Role Definitions
 ```
-var roleDefinitions = (new $REST.List("documents"))
+var roleDefinitions = $REST.List("documents")
     .RoleDefinitions()
     .executeAndWait();
 ```
 
 ### Site
 ```
-var site = (new $REST.Site()).execute();
+var site = $REST.Site().execute();
 ```
 
 ### Site Groups
 ```
-var siteGroups = (new $REST.Web())
+var siteGroups = $REST.Web()
     .SiteGroups()
     .executeAndWait();
 ```
@@ -235,28 +235,28 @@ var siteGroups = (new $REST.Web())
 ### User Custom Actions
 _**Site**_
 ```
-var customActions = (new $REST.Site())
+var customActions = $REST.Site()
     .UserCustomActions()
     .executeAndWait();
 ```
 
 _**Web**_
 ```
-var customActions = (new $REST.Web())
+var customActions = $REST.Web()
     .UserCustomActions()
     .executeAndWait();
 ```
 
 ### Users
 ```
-var users = (new $REST.Web())
+var users = $REST.Web()
     .Users()
     .executeAndWait();
 ```
 
 ### View
 ```
-var view = (new $REST.List("dev"))
+var view = $REST.List("dev")
     .Views()
     .query({
         Filter: "Name eq 'All Items'"
@@ -266,12 +266,12 @@ var view = (new $REST.List("dev"))
 
 ### Views
 ```
-var views = (new $REST.List("documents"))
+var views = $REST.List("documents")
     .Lists()
     .executeAndWait();
 ```
 
 ### Web
 ```
-var web = (new $REST.Web()).executeAndWait();
+var web = $REST.Web().executeAndWait();
 ```
