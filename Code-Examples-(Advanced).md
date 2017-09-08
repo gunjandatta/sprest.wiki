@@ -25,7 +25,7 @@ RenderList(list);
 ### JavaScript Code Example
 ```
 // Get the current web
-var web = new $REST.Web();
+var web = $REST.Web();
 
 // Add a list
 web.Lists().add({
