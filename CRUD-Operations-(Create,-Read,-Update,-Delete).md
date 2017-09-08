@@ -6,7 +6,7 @@ The examples below will demonstrate how to get a list item by it's "ID".
 **JavaScript**
 ```
 // Get the list
-(new $REST.List("[Name of List]"))
+$REST.List("[Name of List]")
    // Get the item
    .Items([Item ID])
    // Execute the request
@@ -35,7 +35,7 @@ The examples below will demonstrate how to query a list using an OData Query. Re
 **JavaScript**
 ```
 // Get the list
-(new $REST.List("[Name of List]"))
+$REST.List("[Name of List]")
    // Get the items
    .Items()
    // Set the query
@@ -80,7 +80,7 @@ The examples below will demonstrate how to delete a list item.
 **JavaScript**
 ```
 // Get the list
-(new $REST.List("[Name of List]"))
+$REST.List("[Name of List]")
    // Get the item to delete
    .Items([Item ID])
    // Execute the request
@@ -115,7 +115,7 @@ The examples below will demonstrate how to create a list item.
 **JavaScript**
 ```
 // Get the list
-(new $REST.List("[Name of List]"))
+$REST.List("[Name of List]")
    // Get the items
    .Items()
    // Add the item
@@ -160,7 +160,7 @@ The examples below will demonstrate how to create a list item. It's important to
 **JavaScript**
 ```
 // Get the list
-var list = (new $REST.List("[Name of List]"))
+var list = $REST.List("[Name of List]")
    // Execute the request
    .execute();
 
@@ -223,7 +223,7 @@ The examples below will demonstrate how to update a list item. The item's existi
 **JavaScript**
 ```
 // Get the list
-(new $REST.List("[Name of List]"))
+$REST.List("[Name of List]")
    // Get the item to delete
    .Items([Item ID])
    // Execute the request
