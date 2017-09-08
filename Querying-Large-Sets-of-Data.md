@@ -9,7 +9,7 @@ SharePoint will return a "__next" property containing the url to the next batch 
 The framework will not recursively get all items by default. This feature is ONLY available when using the "query" OData method for asynchronous requests, as shown in the code example below. Refer to the [example project](https://github.com/gunjandatta/sprest-large-list) for additional details.
 ```
 // Get the list
-(new $REST.List("Dev"))
+$REST.List("Dev")
     // Get the list items
     .Items()
     // Query for the top 5000 items
@@ -26,7 +26,7 @@ If you do not use the OData query, the framework will include a "next()" method 
 #### Get the List Items
 ```
 // Get the list
-var items = (new $REST.List("Dev"))
+var items = $REST.List("Dev")
     // Get the list items
     .Items()
     // Execute and wait for the request to complete
