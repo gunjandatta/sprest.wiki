@@ -25,7 +25,7 @@ $REST.ContextInfo.getWeb("/").execute(function(contextInfo) {
   var requestDigest = contextInfo.GetContextWebInformation.FormDigestValue;
 
   // Get the root web
-  (new $REST.Web("/", { requestDigest: requestDigest })
+  $REST.Web("/", { requestDigest: requestDigest })
     // Get the 'Site Assets' list
     .Lists("Site Assets")
     // Get the items, based on a CAML query
