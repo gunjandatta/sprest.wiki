@@ -2,6 +2,8 @@
 ## Example
 ```
 JavaScript:
+var $REST = require("gd-sprest");
+
 // Get by the display name
 var list = $REST.List("[List Name]");
 
@@ -9,6 +11,10 @@ var list = $REST.List("[List Name]");
 var list = $REST.List.getByEntityName("[List Entity Type Name]");
 
 NodeJS:
+var $REST = require("gd-sprest");
+var request = $REST.List("[List Name]").getInfo();
+
+TypeScript:
 import {List} from "gd-sprest";
 
 // Get by the display name
