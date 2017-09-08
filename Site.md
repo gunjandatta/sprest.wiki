@@ -2,7 +2,7 @@
 ## Example
 ```
 JavaScript:
-var site = new $REST.Site();
+var site = $REST.Site();
 
 NodeJS:
 import {Site} from "gd-sprest";
