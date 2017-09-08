@@ -3,7 +3,7 @@
 ```
 JavaScript:
 var $REST = require("gd-sprest");
-var peopleManager = new $REST.PeopleManager();
+var peopleManager = $REST.PeopleManager();
 
 NodeJS:
 var $REST = require("gd-sprest");
