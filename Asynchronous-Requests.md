@@ -19,7 +19,7 @@ The **'execute'** method executes the request asynchronously. This method can be
 Get the list root folders and items from the 'Dev' list
 ```
 // Get the current web
-var web = (new $REST.Web())
+var web = $REST.Web()
     // Get the root folders
     .Folders()
     // Execute the request to get the folders
@@ -51,7 +51,7 @@ _**Asynchronous Request**_
 
 _**Synchronous Request**_
 ```
-var web = (new $REST.Web())
+var web = $REST.Web()
     // Execute the request and wait for it to complete
     .executeAndWait();
 ```
@@ -59,7 +59,7 @@ var web = (new $REST.Web())
 _**Multiple Asynchronous Requests**_
 ```
 // Get the current web
-(new $REST.Web())
+$REST.Web()
     // Get the Field Collection
     .Fields()
     // Query for all fields with the name of 'Title'
@@ -91,7 +91,7 @@ Having the ability to chain the 'Properties', it allows for the developer to pro
 ##### Synchronously
 ```
 // This will create the web object
-var list = (new $REST.Web())
+var list = $REST.Web()
     // Get the list collection
     .Lists()
     // Create a list
@@ -107,7 +107,7 @@ var list = (new $REST.Web())
 ##### Asynchronously
 ```
 // This will create the web object
-(new $REST.Web())
+$REST.Web()
     // Get the list collection
     .Lists()
     // Create the list
@@ -125,7 +125,7 @@ var list = (new $REST.Web())
 #### Example - Query a List
 ```
 // Get the list
-var items = (new $REST.List("[List Name]"))
+var items = $REST.List("[List Name]")
     // Query using OData
     .query({
         // OData properties - Refer to the OData section for additional details
@@ -134,14 +134,14 @@ var items = (new $REST.List("[List Name]"))
     .executeAndWait();
 
 // Example of getting items by a CAML Query
-(new $REST.List("Site Assets"))
+$REST.List("Site Assets")
     // Get the items by a CAML Query
     .getItemsByQuery("<Query><Where><Gt><FieldRef Name='ID' /><Value Type='Integer'>0</Value></Gt></Where></Query>")
     // Execute the request
     .executeAndWait();
 
 // Example of getting items by a CAML View Query
-(new $REST.List("Site Assets"))
+$REST.List("Site Assets")
     // Get the items by a CAML View Query
     .getItems("<View Scope='RecursiveAll'><Query><Where><Eq><FieldRef Name='FileLeafRef' /><Value Type='File'>sprest.js</Value></Eq></Where></Query></View>")
     // Execute the request
