@@ -16,7 +16,7 @@ _Note - The "GetAllItems" flag will check the results for paging, and recursivel
 #### Query List Collection
 ```
 // Get the current web's list collection
-var list = (new $REST.List())
+var list = $REST.List()
     // Query for the 'Dev' list
     .query({
         Filter: ["Title eq 'Dev'"]
@@ -28,7 +28,7 @@ var list = (new $REST.List())
 #### Query List Item Collection
 ```
 // Get the 'Dev' list
-(new $REST.List("Dev"))
+$REST.List("Dev")
     // Get the item collection
     .Items()
     // Query for my items, expanding the created by information
@@ -47,7 +47,7 @@ var list = (new $REST.List())
 Refer to [[Querying Large Sets of Data|Querying-Large-Sets-of-Data]] for additional information on getting past the 5000 REST limit.
 ```
 // Get the 'Dev' list
-(new $REST.List("Dev"))
+$REST.List("Dev")
     // Get the item collection
     .Items()
     // Query for my items, expanding the created by information
