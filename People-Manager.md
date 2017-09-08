@@ -2,9 +2,14 @@
 ## Example
 ```
 JavaScript:
+var $REST = require("gd-sprest");
 var peopleManager = new $REST.PeopleManager();
 
 NodeJS:
+var $REST = require("gd-sprest");
+var request = $REST.PeopleManager().getInfo();
+
+TypeScript:
 import {PeopleManager} from "gd-sprest";
 
 let peopleManager = new PeopleManager();
