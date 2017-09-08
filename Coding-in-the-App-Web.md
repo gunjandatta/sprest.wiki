@@ -12,13 +12,13 @@ $REST.DefaultRequestToHostWebFl = true;
 #### JavaScript Example
 ```
 // Get the app web
-(new $REST.Web()).execute(function(web) {
+$REST.Web().execute(function(web) {
   // Code goes here
 });
 
 // Get the root web of the site collection
 $REST.DefaultRequestToHostFl = true;
-(new $REST.Web($REST.ContextInfo.siteServerRelativeUrl)).execute(function(hostWeb) {
+$REST.Web($REST.ContextInfo.siteServerRelativeUrl).execute(function(hostWeb) {
   // Code goes here
 });
 ```
