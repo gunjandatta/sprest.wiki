@@ -3,7 +3,7 @@
 ```
 JavaScript:
 // Get by the display name
-var list = new $REST.List("[List Name]");
+var list = $REST.List("[List Name]");
 
 // Get by the entity type name
 var list = $REST.List.getByEntityName("[List Entity Type Name]");
