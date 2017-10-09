@@ -1,5 +1,8 @@
 Refer to this [blog post](http://dattabase.com/sharepoint-scripts-starter-project/) for examples of using this class.
 
+### Demo
+![Automation](https://raw.githubusercontent.com/gunjandatta/sprest/master/images/demo-SPConfig.gif)
+
 ### Code Example
 #### JavaScript
 ```
