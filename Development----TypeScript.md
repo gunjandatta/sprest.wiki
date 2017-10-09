@@ -47,6 +47,3 @@ import { List }
         }
     });
 ```
-
-### Demo
-![PowerShell](https://raw.githubusercontent.com/gunjandatta/sprest/master/images/demo-VSCode.gif)
