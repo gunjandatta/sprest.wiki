@@ -33,4 +33,4 @@ var webInfo = $REST.Web().query({ Expand: ["Lists", "Fields", "RootFolder"] }).e
 ```
 
 #### Demo
-![PowerShell](https://raw.githubusercontent.com/gunjandatta/sprest/master/images/demo-ConsoleWindow.gif)
+![PowerShell](https://raw.githubusercontent.com/gunjandatta/sprest.wiki/master/images/demo-ConsoleWindow.gif)
