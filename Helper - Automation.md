@@ -1,10 +1,8 @@
-[[Helper Methods|Helper-Class]]
-## SharePoint Configuration Class
 Refer to this [blog post](http://dattabase.com/sharepoint-scripts-starter-project/) for examples of using this class.
 
-### Example
+### Code Example
+#### JavaScript
 ```
-JavaScript:
 var spCfg = new $REST.Helper.SPConfig({
   ListCfg: [
     {
@@ -12,8 +10,9 @@ var spCfg = new $REST.Helper.SPConfig({
     }
   ]
 });
-
-NodeJS:
+```
+#### TypeScript
+```
 import {SPConfig} from "gd-sprest";
 
 let spCfg = new SPConfig({
@@ -25,12 +24,13 @@ let spCfg = new SPConfig({
 });
 ```
 
-### Constructor
+### Class Overview
+#### Constructor
 * configuration:ISPConfigProps
 * webUrl?:string
 
-### Methods
-#### install
+#### Methods
+###### install
 * callback?: any
 
 This method will create the objects defined in the configuration file. The order of creation is:
@@ -40,24 +40,24 @@ This method will create the objects defined in the configuration file. The order
 4. User Custom Actions
 5. Web Parts
 
-#### installByType
+###### installByType
 * cfgType: number
 * callback?: any
 * targetName?: string
 
-#### installList
+###### installList
 * listName: string
 * callback?: any
 
-#### installSiteCustomAction
+###### installSiteCustomAction
 * caName: string
 * callback?: any
 
-#### installWebCustomAction
+###### installWebCustomAction
 * caName: string
 * callback?: any
 
-#### uninstall
+###### uninstall
 * callback?: any
 
 This method will remove the objects defined in the configuration file. The order of removal is:
@@ -67,45 +67,32 @@ This method will remove the objects defined in the configuration file. The order
 4. Content Types
 5. Fields
 
-#### uninstallByType
+###### uninstallByType
 * cfgType: number
 * callback?: any
 * targetName?: string
 
-#### uninstallList
+###### uninstallList
 * listName: string
 * callback?: any
 
-#### uninstallSiteCustomAction
+###### uninstallSiteCustomAction
 * caName: string
 * callback?: any
 
-#### uninstallWebCustomAction
+###### uninstallWebCustomAction
 * caName: string
 * callback?: any
 
-### SharePoint Configuration Properties
-#### ContentTypes
-A collection of content type configurations.
-
-#### CustomActionCfg
-A collection of custom action configurations.
-
-#### Fields
-A collection of field configurations.
-
-#### ListCfg
-A collection of list configurations.
-
-### SharePoint Configuration Types
-0 - Fields
-
-1 - Content Types
-
-2 - Lists
-
-3 - Site User Custom Actions
-
-4 - Web User Custom Actions
-
-5 - Web Parts
+#### SharePoint Configuration Properties
+* ContentTypes - A collection of content type configurations.
+* CustomActionCfg - A collection of custom action configurations.
+* Fields - A collection of field configurations.
+* ListCfg - A collection of list configurations.
+* SharePoint Configuration Types
+  0. Fields
+  1. Content Types
+  2. Lists
+  3. Site User Custom Actions
+  4. Web User Custom Actions
+  5. Web Parts
