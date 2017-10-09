@@ -36,9 +36,12 @@ export class Tabs {
 This webpart allows the developer to define a CAML or OData query, which then triggers the following events:
 * onRenderContainer - An optional event to control how the webpart is rendered. The input property of this event are the list items.
 * onRenderItem - The required event to return the item component. The input property of this event is the list item.
+_Reference this [github project](https://github.com/gunjandatta/sprest-webparts/tree/master/src/list) for an example of using the List webpart._
 
 #### Search
 This webpart generates a mapper for filtering the list data, based on the item data. The searchable fields are defined in the webpart's configuration.
+_Reference this [github project](https://github.com/gunjandatta/sprest-webparts/tree/master/src/docView) for an example of using the Search webpart._
 
 #### Tabs
 This webpart displays the associated webparts within its zone in tabs.
+(https://github.com/gunjandatta/sprest-webparts/tree/master/src/tabs) for an example of using the Tabs webpart._
