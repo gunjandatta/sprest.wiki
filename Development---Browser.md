@@ -1,5 +1,3 @@
-## Getting Started - Browser
-
 ### Reference the Script
 The library will need to be referenced. The latest version of the library can be [downloaded here](https://raw.githubusercontent.com/gunjandatta/sprest/master/dist/gd-sprest.min.js). Once uploaded to a SharePoint library, the script file can be referenced in various ways:
 

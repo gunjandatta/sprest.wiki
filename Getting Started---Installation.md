@@ -1,5 +1,3 @@
-## Getting Started - Installation
-
 ### NPM
 Add the npm package to your project:
 ```

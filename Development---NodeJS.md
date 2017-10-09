@@ -1,5 +1,3 @@
-## Getting Started - NodeJS
-
 ### Overview
 This library contains a "getInfo" method, returning the request information of the request.
 
