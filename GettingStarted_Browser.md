@@ -23,29 +23,11 @@ script.src = "/sites/dev/SiteAssets/gd-sprest.min.js";
 document.head.appendChild(script);
 ```
 
-### $REST Global Variable
-The gd-sprest library will add a $REST global varible to the DOM. The $REST variable constains the following:
-
--- ContextInfo - The _spPageContextInfo variable reference.
--- DefaultRequestToHostFl _(False by default)_ - Flag to target the current or host web for requests.
-_Note - This is for the app web._
--- Email - Reference to the _/\_api/SP.Utilities.Utility.SendEmail_ api.
--- Helper - Helper classes.
--- JSLink - Used for JSLink development.
--- List - Shortcut to reference the _/\_api/web/lists/getByTitle('[List Name]')_ api.
--- PeopleManager - Reference to the _/\_api/SP.UserProfiles.PeopleManage_ api.
--- PeoplePicker - Reference to the _/\_api/SP.UI.ApplicationPages.ClientPeoplePickerWebServiceInterface_ api.
--- ProfileLoader - Reference to the _/\_api/SP.UserProfiles.ProfileLoader.GetProfileLoader_ api.
--- Search - Reference to the _/\_api/search_ api.
--- Site - Reference to the _/\_api/site_ api.
--- SocialFeed - Reference to the _/\_api/social.feed_ api.
--- UserProfile - Shortcut to reference the _/\_api/SP.UserProfiles.ProfileLoader.getProfileLoader/getUserProfile_ api.
--- Web - Reference to the _/\_api/web_ api.
-
 ### PowerShell-Like Experience
 The library allows the developer to execute both synchronous and asynchronous requests. To be clear, *asynchronous requests* are always recommended over synchronous requests. Using synchronous requests in the browser's console window can give a powershell like experience.
 
 #### Code Example
+Reference the [[$REST|GettingStarted_$REST]] page for details on the $REST variable.
 ```
 var webInfo = $REST.Web().query({ Expand: ["Lists", "Fields", "RootFolder"] }).executeAndWait();
 ```
