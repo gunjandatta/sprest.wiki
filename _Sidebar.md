@@ -3,7 +3,7 @@
 ##### Getting Started
 - [[Installation|GettingStarted_Install]]
 ###### Development
-- [[$REST Global Variable|GettingStarted_$REST]]
+- [[$REST Global Variable|Development - $REST Global Variable]]
 - [[Browser Console|GettingStarted_Browser]]
 - [[JavaScript|GettingStarted_JavaScript]]
 - [[NodeJS|GettingStarted_NodeJS]]
