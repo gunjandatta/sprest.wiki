@@ -1,10 +1,10 @@
 #### [[Home]]
 
 ##### Getting Started
-- [[GettingStarted_Install]]
+- [[Installation|GettingStarted_Install]]
 ###### Development
-- [[GettingStarted_$REST]]
-- [[GettingStarted_Browser]]
-- [[GettingStarted_JavaScript]]
-- [[GettingStarted_NodeJS]]
-- [[GettingStarted_TypeScript]]
+- [[$REST Global Variable|GettingStarted_$REST]]
+- [[Browser Console|GettingStarted_Browser]]
+- [[JavaScript|GettingStarted_JavaScript]]
+- [[NodeJS|GettingStarted_NodeJS]]
+- [[TypeScript|GettingStarted_TypeScript]]
