@@ -1,33 +1,8 @@
 ## SharePoint REST Framework
 
-### $REST Properties
-* DefaultRequestToHostWebFl
-True to default the requests against the host web, otherwise the current web. False by default.
+### Overview
+The SharePoint REST Framework was designed for SharePoint 2013, but works in both SharePoint 2013/2016 and Office 365. This framework is designed to remove the overhead of SharePoint development, allowing the developer to focus on the client requirements. A reference to the associated github projects are listed below:
 
-### $REST Classes
-* [[Context Information|Context-Information]]
-* [[Email|email]]
-* [[Helper|Helper-Class]]
-* [[JSLink|JSLink]]
-* [[List|list]]
-* [[People Manager|People-Manager]]
-* [[People Picker|People-Picker]]
-* [[Profile Loader|Profile-Loader]]
-* [[Search|search]]
-* [[Site|site]]
-* [[Social Feed|Social-Feed]]
-* [[User Profile|User-Profile]]
-* [[Web|web]]
-
-### Topics
-* [[Asynchronous Requests|Asynchronous-Requests]]
-* [[Coding in the App Web|Coding-in-the-App-Web]]
-* [[Code Examples (Basic)|Code-Examples-(Basic)]]
-* [[Code Examples (Advanced)|Code-Examples-(Advanced)]]
-* [[Cross-Site Collection Requests|Cross-Site-Collection-Requests]]
-* [[CRUD Examples|CRUD-Operations-(Create,-Read,-Update,-Delete)]]
-* [[Full Control of Request Execution Order|Full-Control-of-Request-Execution-Order]]
-* [[OData Queries|OData-Query]]
-* [[Powershell-Like Experience|Powershell-Like-Experience]]
-* [[Querying Large Sets of Data|Querying-Large-Sets-of-Data]]
-* [[Synchronous Requests|Synchronous-Requests]]
+* [gd-sprest](https://github.com/gunjandatta/sprest) - An easy way to execute requests against the SharePoint 2013/Online REST api
+* [gd-sprest-react](https://github.com/gunjandatta/sprest-react) - Extends the [Office Fabric React Framework](https://dev.office.com/fabric) with components designed for SharePoint 2013/Online.
+* [gd-sprest-webparts](https://github.com/gunjandatta/sprest-webparts) - Example SharePoint 2013/Online modern webparts.
