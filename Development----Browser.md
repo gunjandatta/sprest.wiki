@@ -27,7 +27,7 @@ document.head.appendChild(script);
 The library allows the developer to execute both synchronous and asynchronous requests. To be clear, *asynchronous requests* are always recommended over synchronous requests. Using synchronous requests in the browser's console window can give a powershell like experience.
 
 #### Code Example
-Reference the [[$REST|GettingStarted_$REST]] page for details on the $REST variable.
+Reference the [[$REST|Development----$REST Global Variable]] page for details on the $REST variable.
 ```
 var webInfo = $REST.Web().query({ Expand: ["Lists", "Fields", "RootFolder"] }).executeAndWait();
 ```
