@@ -16,4 +16,6 @@
 - [[Field|React Field]]
 - [[Item Form|React Item Form]]
 - [[Panel|React Panel]]
-- [[People Picker | React People Picker]]
+- [[People Picker|React People Picker]]
+- [[WebPart|React WebPart]]
+- [[WebPart Configuration|React WebPart Configuration]]
