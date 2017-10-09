@@ -1,14 +1,14 @@
 #### [[Home]]
 
 ##### Getting Started
-- [[Installation|Getting Started----Installation]]
+- [[Installation|Getting Started---Installation]]
 ###### Development
-- [[$REST Global Variable|Development----$REST Global Variable]]
-- [[Browser Console|Development----Browser]]
-- [[JavaScript|Development----JavaScript]]
-- [[TypeScript|Development----TypeScript]]
-- [[Intellisense|Development----Intellisense]]
-- [[NodeJS|Development----NodeJS]]
+- [[$REST Global Variable|Development---$REST Global Variable]]
+- [[Browser Console|Development---Browser]]
+- [[JavaScript|Development---JavaScript]]
+- [[TypeScript|Development---TypeScript]]
+- [[Intellisense|Development---Intellisense]]
+- [[NodeJS|Development---NodeJS]]
 ###### Helpers
-- [[Add-In Model|Helper----Add-In Model]]
-- [[Automation|Helper----Automation]]
+- [[Add-In Model|Helper---Add-In Model]]
+- [[Automation|Helper---Automation]]

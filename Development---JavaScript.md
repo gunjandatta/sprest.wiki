@@ -1,7 +1,7 @@
 ## Getting Started - JavaScript
 
 ### Reference the Script
-Reference the [[$REST|Development----$REST Global Variable]] page for details on the $REST variable.
+Reference the [[$REST|Development---$REST Global Variable]] page for details on the $REST variable.
 ```
 var $REST = require("gd-sprest");
 ```
