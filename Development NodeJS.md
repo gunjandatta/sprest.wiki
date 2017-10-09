@@ -2,7 +2,7 @@
 This library contains a "getInfo" method, returning the request information of the request.
 
 ### Reference the Script
-Reference the [[$REST|Development---$REST Global Variables]] page for details on the $REST variable.
+Reference the [[$REST|Development $REST Global Variables]] page for details on the $REST variable.
 ```
 const $REST = require("gd-sprest);
 ```
