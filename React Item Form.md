@@ -32,7 +32,6 @@ class MyForm extends React.Component<null, null> {
             <div>
                 <ItemForm
                     listName="Site Assets"
-                    name="Title"
                     ref={form => { this._form = form; }}
                 />
                 <PrimaryButton
