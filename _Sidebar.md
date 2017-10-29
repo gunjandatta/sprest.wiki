@@ -10,6 +10,7 @@
 - [[Intellisense|Development Intellisense]]
 - [[NodeJS|Development NodeJS]]
 ###### Code Examples
+- [[Batch Operations|Code Example Batch Operations]]
 - [[List|Code Example List]]
 - [[OData|Code Example OData]]
 - [[Site|Code Example Site]]
