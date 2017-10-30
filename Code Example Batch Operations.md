@@ -47,14 +47,14 @@ do {
 
 // Get the list
 web.Lists("DemoBatch")
-    // Get the items
-    .Items()
+    // Query the list
+    .query({
+        Expand: ["Items"],
+        Select: ["*"]
+    })
     // Add this request to the batch
-    .batch(function(items) {
-        // Parse the items
-        for(var i=0; i<items.results.length; i++) {
-            var item = items.results[i];
-        }
+    .batch(function(list) {
+        var items = list.Items.results;
     });
 
 // Execute the request
@@ -92,14 +92,14 @@ do {
 
 // Get the list
 web.Lists("DemoBatch")
-    // Get the items
-    .Items()
+    // Query the list
+    .query({
+        Expand: ["Items"],
+        Select: ["*"]
+    })
     // Add this request to the batch
-    .batch(function(items) {
-        // Parse the items
-        for(let i=0; i<items.results.length; i++) {
-            let item = items.results[i];
-        }
+    .batch(function(list) {
+        let items = list.Items.results;
     });
 
 // Execute the request
