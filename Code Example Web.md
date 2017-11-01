@@ -1,3 +1,7 @@
+### Web Properties
+* url:string - The site relative url
+    * If blank, will target the current site
+
 ### Get the Web
 #### Browser Console
 ```
