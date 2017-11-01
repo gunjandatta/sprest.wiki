@@ -17,7 +17,7 @@ The webpart component allows the developer to easily assign a component to be re
 * targetElementId - The webpart target element id.
 
 ### Fabric Component
-The [Fabric Component](https://github.com/OfficeDev/office-ui-fabric-react/wiki/The-Fabric-Component) should be used to wrap the Fabric UI react components. By default the WebPart will wrap the display and edit elements in a <Fabric>{element}</Fabric> component, so there is no need to add this to you application.
+The [Fabric Component](https://github.com/OfficeDev/office-ui-fabric-react/wiki/The-Fabric-Component) should be used to wrap the Fabric UI react components. By default the WebPart will wrap the display and edit elements in a Fabric component, so there is no need to add this to you application.
 
 ### Code Example
 ```
