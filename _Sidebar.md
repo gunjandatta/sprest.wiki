@@ -11,6 +11,7 @@
 - [[NodeJS|Development NodeJS]]
 ###### Code Examples
 - [[Batch Operations|Code Example Batch Operations]]
+- [[Cross-Site Requests|Code Example Cross-Site Request]]
 - [[List|Code Example List]]
 - [[OData|Code Example OData]]
 - [[Site|Code Example Site]]
