@@ -6,7 +6,8 @@ In order to use the REST api against other site collections, the domain **MUST**
 If you are performing a GET request against a different site collection, you don't need to specify the request digest. If you try to execute a POST request against a different site collection, you will most likely get a security error.
 
 ```
-The security validation for this page is invalid and might be corrupted. Please use your web browser's Back button to try your operation again.
+The security validation for this page is invalid and might be corrupted.
+Please use your web browser's Back button to try your operation again.
 ```
 
 The "Request Digest" comes from the "SharePoint:FormDigest" component available on SharePoint pages. The element containing this value can be retrieved by doing the following:
@@ -20,9 +21,10 @@ If you are executing a POST request to a different site collection, we will need
 #### Browser Console
 ```
 var contextInfo = $REST.ContextInfo.getWeb("/").executeAndWait();
+var requestDigest = contextInfo.GetContextWebInformation.FormDigestValue;
 
 // Query the root web for items
-var items = $REST.Web("/", { requestDigest: contextInfo.GetContextWebInformation.FormDigestValue })
+var items = $REST.Web("/", { requestDigest: requestDigest })
     // Get the 'Site Assets' library
     .Lists("Site Assets")
     // Query for the items
@@ -37,8 +39,10 @@ var $REST = require("gd-sprest");
 
 // Get the context information of the root web
 $REST.ContextInfo.getWeb("/").execute((contextInfo) => {
+    var requestDigest = contextInfo.GetContextWebInformation.FormDigestValue;
+
     // Get the root web
-    $REST.Web("/", { requestDigest: contextInfo.GetContextWebInformation.FormDigestValue })
+    $REST.Web("/", { requestDigest: requestDigest })
         // Get the 'Site Assets' library
         .Lists("Site Assets")
         // Query for the items
@@ -59,8 +63,10 @@ import { ContextInfo, Web } from "gd-sprest";
 
 // Get the context information of the root web
 ContextInfo.getWeb("/").execute((contextInfo) => {
+    let requestDigest = contextInfo.GetContextWebInformation.FormDigestValue;
+
     // Get the root web
-    (new Web("/", { requestDigest: contextInfo.GetContextWebInformation.FormDigestValue }))
+    (new Web("/", { requestDigest }))
         // Get the 'Site Assets' library
         .Lists("Site Assets")
         // Query for the items
