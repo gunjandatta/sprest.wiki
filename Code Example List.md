@@ -1,4 +1,4 @@
-### Site Properties
+### List Properties
 * name:string - The list title.
     * This value is required.
 
