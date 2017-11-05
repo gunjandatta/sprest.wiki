@@ -4,13 +4,13 @@ This webpart component removes the overhead of defining the target list, and all
 The constructor allows the developer to specify a static configuration. An optional configuration webpart exists to allow the user to specify the configuration when editing the page.
 
 #### Configuration
-ListName:string - The list name
-WebUrl:string - The relative url to the web containing the list.
+* ListName:string - The list name
+* WebUrl:string - The relative url to the web containing the list.
 
 #### Query Options
 Specify the following values in the constructor:
-_caml:string - The CAML query to execute against the target list.
-_query:[[Types.ODataQuery|Code Example OData]] - The OData query to execute against the target list.
+* _caml:string - The CAML query to execute against the target list.
+* _query:[[Types.ODataQuery|Code Example OData]] - The OData query to execute against the target list.
 
 ### Events
 * onRenderContainer - An optional event to control how the webpart is rendered. The input property of this event are the list items.
