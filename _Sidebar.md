@@ -25,4 +25,7 @@
 - [[Panel|React Panel]]
 - [[People Picker|React People Picker]]
 - [[WebPart|React WebPart]]
+    - [[List |React WebPart - List]]
+    - [[Search |React WebPart - Search]]
+    - [[Tabs |React WebPart - Tabs]]
 - [[WebPart Configuration|React WebPart Configuration]]
