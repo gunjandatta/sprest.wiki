@@ -11,8 +11,8 @@ The constructor allows the developer to specify a static configuration. An optio
 
 #### Query Options
 Specify the following values in the constructor:
-__caml:string_ - The CAML query to execute against the target list.
-__query:[[Types.ODataQuery|Code Example OData]]_ - The OData query to execute against the target list.
+* __caml:string_ - The CAML query to execute against the target list.
+* __query:[[Types.ODataQuery|Code Example OData]]_ - The OData query to execute against the target list.
 
 ### Events
 * _onRenderContainer_ - An optional event to control how the webpart is rendered. The input property of this event are the list items.
