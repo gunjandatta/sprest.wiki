@@ -4,38 +4,38 @@ This webpart component inherits the list webpart, and includes the ability to se
 The constructor allows the developer to specify a static configuration. An optional configuration webpart exists to allow the user to specify the configuration when editing the page.
 
 #### Configuration
-Fields:Array<Types.IFieldResult> - An array of the searchable field information
-ListName:string - The list name
-TagPickerFl:boolean - Flag to determine the search textbox to display
-WebUrl:string - The relative url to the web containing the list.
+* _Fields:Array<Types.IFieldResult>_ - An array of the searchable field information
+* _ListName:string_ - The list name
+* _TagPickerFl:boolean_ - Flag to determine the search textbox to display
+* _WebUrl:string_ - The relative url to the web containing the list.
 
 #### Query Options
 Specify the following values in the constructor:
-_caml:string - The CAML query to execute against the target list.
-_query:[[Types.ODataQuery|Code Example OData]] - The OData query to execute against the target list.
+__caml:string_ - The CAML query to execute against the target list.
+__query:[[Types.ODataQuery|Code Example OData]]_ - The OData query to execute against the target list.
 
 ### Events
-* onRenderContainer - An optional event to control how the webpart is rendered. The input property of this event are the list items.
-* onRenderItem - The required event to return the item component. The input property of this event is the list item.
+* _onRenderContainer_ - An optional event to control how the webpart is rendered. The input property of this event are the list items.
+* _onRenderItem_ - The required event to return the item component. The input property of this event is the list item.
 
 ### Configuration WebPart (Optional)
 The search configuration webpart displays a custom panel to allow the user to select the following:
-* List - Drop down list of available lists in the target web
-* Searchable Fields - A tag picker supporting the following field types of the selected list
+* _List_ - Drop down list of available lists in the target web
+* _Searchable Fields_ - A tag picker supporting the following field types of the selected list
     * Choice/Multi-Choice
     * Lookup/Multi-Lookup
     * Managed Metadata
     * Text
     * URL
-* Tag Picker - A checkbox to determine the search textbox to display
+* _Tag Picker_ - A checkbox to determine the search textbox to display
     * Checked - Renders a tag picker text box to display a filtered set of values, based on the text entered.
     * Unchecked - Renders a text box to auto-filter based on the text entered.
-* Web Url - Relative url to the web containing the list
+* _Web Url_ - Relative url to the web containing the list
     * A blank value defaults to the current web
 
 ### Events
-* onRenderContainer - An optional event to control how the webpart is rendered. The input property of this event are the list items.
-* onRenderItem - The required event to return the item component. The input property of this event is the list item.
+* _onRenderContainer_ - An optional event to control how the webpart is rendered. The input property of this event are the list items.
+* _onRenderItem_ - The required event to return the item component. The input property of this event is the list item.
 
 ### Additional Information
 _Reference this [github project](https://github.com/gunjandatta/sprest-webparts/tree/master/src/docView) for an example of using the Search webpart._
