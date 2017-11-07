@@ -15,7 +15,7 @@ The item form component queries the target list's default content type, in order
 * item - An object representing the list item.
 * listName - The list name
 * onRender - Optional event used to customize the form.
-  _Note - The FormFields property must be set for the save method to work._
+  * _Note - The FormFields property must be set for the save method to work._
 * query - The OData query, used when refreshing the item.
 * showAttachments - Flag to display the item attachments.
 * webUrl - Optional string representing the relative url of the site containing the list.
@@ -23,7 +23,7 @@ The item form component queries the target list's default content type, in order
 ### Global Methods/Variables
 * AttachmentField - Reference to the attachment's field component.
 * FormFields - Reference to the form fields.
-  _Note - This object fields can be accessed by: FormFields[internalFieldName]_
+  * _Note - This object fields can be accessed by: FormFields[internalFieldName]_
 * save - Method to save the form field.
 
 ### Code Example
