@@ -1,21 +1,30 @@
 The item form component queries the target list's default content type, in order to render the form fields based on the configuration.
 
 ### Configuration
-* AttachmentField - Reference to the attachment's field component.
-* FormFields - Reference to the form fields.
-  _Note - This object fields can be accessed by: FormFields[internalFieldName]_
-* Control Mode
+* className - The class name to apply to the item form.
+* controlMode - The mode to render the item form in.
   * Display - Displays the field value as a string.
   * Edit - Does not default the field value, based on the default value defined in SharePoint.
   * New - Defaults the field value, based on the default value defined in SharePoint.
-* fields - An array of strings representing the internal field names to display in the form.
-* name - The field's internal name.
+* excludeFields - An array of string representing the internal field names to exclude from the form.
+* fields - An array of field information objects representing the fields to display in the form.
+  * controlMode - The control mode to render the field in.
+  * name - The internal field name.
+  * onChange - The field value change event.
+  * onRender - The render method to override the form field.
+* item - An object representing the list item.
 * listName - The list name
 * onRender - Optional event used to customize the form.
   _Note - The FormFields property must be set for the save method to work._
-* save - Method to save the form field.
+* query - The OData query, used when refreshing the item.
 * showAttachments - Flag to display the item attachments.
 * webUrl - Optional string representing the relative url of the site containing the list.
+
+### Global Methods/Variables
+* AttachmentField - Reference to the attachment's field component.
+* FormFields - Reference to the form fields.
+  _Note - This object fields can be accessed by: FormFields[internalFieldName]_
+* save - Method to save the form field.
 
 ### Code Example
 ```
