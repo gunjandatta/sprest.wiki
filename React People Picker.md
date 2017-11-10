@@ -16,6 +16,7 @@ class MyClass extends React.Component<null, null> {
         return (
             <div>
                 <SPPeoplePicker
+                    allowGroups={false}
                     allowMultiple={false}
                     ref={picker => { this._spPicker = picker; }}
                 />
