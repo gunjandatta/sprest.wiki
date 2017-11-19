@@ -14,8 +14,12 @@ The item form component queries the target list's default content type, in order
   * onRender - The render method to override the form field.
 * item - An object representing the list item.
 * listName - The list name
+* onAttachmentAdded - Optional event triggered when an attachment is added.
+* onAttachmentClick - Optional event triggered when an attachment is clicked.
+* onAttachmentRender - Optional event to override the rendering of an attachment.
 * onRender - Optional event used to customize the form.
   * _Note - The FormFields property must be set for the save method to work._
+* onRenderAttachments - Optional event to override the rendering of the attachments.
 * query - The OData query, used when refreshing the item.
 * showAttachments - Flag to display the item attachments.
 * webUrl - Optional string representing the relative url of the site containing the list.
