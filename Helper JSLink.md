@@ -62,7 +62,7 @@ Fields: [
     }
 ]});
 ```
-#### TypeScript
+##### TypeScript
 ```
 import { Helper, JSLink } from "gd-sprest";
 
