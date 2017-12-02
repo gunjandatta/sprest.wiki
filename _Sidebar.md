@@ -19,6 +19,7 @@
 ###### Helpers
 - [[Add-In Model|Helper Add-In Model]]
 - [[Automation|Helper Automation]]
+- [[JSLink|Helper JSLink]]
 ###### [[React|React]]
 - [[Field|React Field]]
 - [[Item Form|React Item Form]]
