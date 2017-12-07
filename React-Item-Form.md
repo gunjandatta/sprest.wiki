@@ -29,6 +29,7 @@ The item form component queries the target list's default content type, in order
 * FormFields - Reference to the form fields.
   * _Note - This object fields can be accessed by: FormFields[internalFieldName]_
 * save - Method to save the form field.
+* updateItem - Method to update the item.
 
 ### Code Example
 ```
