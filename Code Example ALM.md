@@ -27,8 +27,7 @@ The tenant app catalog is available from the 'Web' property.
 * Uninstall() - Uninstall a solution package from the site. This REST call can be executed in the context of the site where the uninstall operation should happen.
 * Upgrade() - Upgrade a solution package from the site to a newer version available in the tenant app catalog. This REST call can be executed in the context of the site where the upgrade operation should happen.
 
-### Code Examples
-#### Browser Console
+### Browser Console Code Examples
 ##### Add App to Catalog
 ```
 var catalog = $REST.Web("/sites/appcatalog").TenantAppCatalog().executeAndWait();
@@ -82,7 +81,7 @@ if(app) {
     app.Remove().executeAndWait();
 }
 ```
-#### JavaScript
+### JavaScript Code Examples
 ##### Reference the library
 ```
 var $REST = require("gd-sprest");
@@ -187,7 +186,7 @@ $REST.Web()
         app.Remove().execute();
     });
 ```
-#### TypeScript
+### TypeScript Code Examples
 ##### Reference the library
 ```
 import { Web } from "gd-sprest";
