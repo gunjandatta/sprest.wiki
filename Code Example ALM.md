@@ -29,16 +29,20 @@ The tenant app catalog is available from the 'Web' property.
 
 ### Examples
 #### Browser Console
+##### Add an app catalog
 ```
-// Add an app catalog
 var catalog = $REST.Web("/sites/appcatalog").TenantAppCatalog().executeAndWait();
-
-// Get the available apps
+```
+##### Get the available apps
+```
 var apps = $REST.Web().TenantAppCatalog().AvailableApps().executeAndWait();
-
-// Get an app by its id
+```
+##### Get an app by its id
+```
 var app = $REST.Web().TenantAppCatalog().GetById('xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxx').executeAndWait();
-
+```
+##### Add an app to the Catalog
+```
 // Get the sppkg file
 var fileContent = $REST.Web().getFileByServerRelativeUrl("/sites/dev/siteassets/pkgs/demo.sppkg").content().executeAndWait();
 
@@ -51,9 +55,11 @@ for (var i = 0; i < fileContent.length; i++) {
 }
 
 // Add the app to the catalog
-catalog.Add(true, "demo.sppkg", buffer);
-
-// Deploy, Retract, Remove methods need to be executed from the app catalog web
+catalog.Add(true, "demo.sppkg", buffer).executeAndWait();
+```
+##### App Methods
+_Note - The 'Deploy, Retract & Remove' methods need to be executed from the app catalog web context._
+```
 var apps = $REST.Web().AvailableApps().query({ Filter: "Title eq 'Demo WebPart'"}).executeAndWait();
 var app = apps.results ? apps.results[0] : null;
 if(app) {
@@ -77,9 +83,41 @@ if(app) {
 }
 ```
 #### JavaScript
+##### Reference the library
 ```
 var $REST = require("gd-sprest");
+```
+##### Get the app catalog
+```
+// Get the web
+$REST.Web()
+    // Get the tenant app catalog
+    .TenantAppCatalog()
+    // Execute the request
+    .execute(function(catalog) {
+        // Code goes here
+    });
+```
+##### Get the available apps
+```
+// Get the web
+$REST.Web()
+    // Get the tenant app catalog
+    .TenantAppCatalog()
+    // Get the app
+    .AvailableApps()
+    // Execute the request
+    .execute(function(apps) {
+        // Parse the apps
+        for(let i=0; i<apps.results.length; i++) {
+            var app = apps.results[i];
 
+            // Code goes here
+        }
+    });
+```
+##### Get an app by its id
+```
 // Get the web
 $REST.Web()
     // Get the tenant app catalog
@@ -90,7 +128,9 @@ $REST.Web()
     .execute(function(app) {
         // Code goes here
     });
-
+```
+##### Add an app to the catalog
+```
 // Get the web
 $REST.Web()
     // Get the app package
@@ -110,7 +150,10 @@ $REST.Web()
                 // Additional code goes here
             });
     });
-
+```
+##### App Methods
+_Note - The 'Deploy, Retract & Remove' methods need to be executed from the app catalog web context._
+```
 // Get the web
 $REST.Web()
     // Get the tenant app catalog
@@ -122,8 +165,8 @@ $REST.Web()
         Filter: "Title eq 'Demo WebPart'"
     })
     // Execute the request
-    .execute(function(app) {
-        // Deploy, Retract, Remove methods need to be executed from the app catalog web
+    .execute(function(apps) {
+        var app = apps.results[0];
 
         // Deploy the app
         app.Deploy().execute();
@@ -145,11 +188,43 @@ $REST.Web()
     });
 ```
 #### TypeScript
+##### Reference the library
 ```
 import { Web } from "gd-sprest";
-
+```
+##### Get the app catalog
+```
 // Get the web
-(new Web("/sites/appcatalog"))
+(new Web())
+    // Get the tenant app catalog
+    .TenantAppCatalog()
+    // Execute the request
+    .execute(function(catalog) {
+        // Code goes here
+    });
+```
+##### Get the available apps
+```
+// Get the web
+(new Web())
+    // Get the tenant app catalog
+    .TenantAppCatalog()
+    // Get the app
+    .AvailableApps()
+    // Execute the request
+    .execute(function(apps) {
+        // Parse the apps
+        for(let i=0; i<apps.results.length; i++) {
+            let app = apps.results[i];
+
+            // Code goes here
+        }
+    });
+```
+##### Get an app by its id
+```
+// Get the web
+(new Web())
     // Get the tenant app catalog
     .TenantAppCatalog()
     // Get the app
@@ -158,7 +233,9 @@ import { Web } from "gd-sprest";
     .execute(function(app) {
         // Code goes here
     });
-
+```
+##### Add an app to the catalog
+```
 // Get the web
 (new Web())
     // Get the app package
@@ -178,7 +255,10 @@ import { Web } from "gd-sprest";
                 // Additional code goes here
             });
     });
-
+```
+##### App Methods
+_Note - The 'Deploy, Retract & Remove' methods need to be executed from the app catalog web context._
+```
 // Get the web
 (new Web())
     // Get the tenant app catalog
@@ -190,8 +270,8 @@ import { Web } from "gd-sprest";
         Filter: "Title eq 'Demo WebPart'"
     })
     // Execute the request
-    .execute(function(app) {
-        // Deploy, Retract, Remove methods need to be executed from the app catalog web
+    .execute(function(apps) {
+        let app = apps.results[0];
 
         // Deploy the app
         app.Deploy().execute();
