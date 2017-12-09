@@ -1,4 +1,4 @@
-### Get the Tenant Properties
+### Tenant App Catalog Properties
 * AvailableApps - List available packages from tenant app catalog
 * AvailableApps('guid') - Returns an available package from the tenant app catalog
 * SiteCollectionAppCatalogsSites - _Need to find the documentation for this property_
