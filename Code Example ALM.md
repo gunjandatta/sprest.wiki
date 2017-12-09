@@ -53,7 +53,7 @@ for (var i = 0; i < fileContent.length; i++) {
 // Add the app to the catalog
 catalog.Add(true, "demo.sppkg", buffer);
 
-// _Note - Deploy, Retract, Remove methods need to be executed from the app catalog web
+// Deploy, Retract, Remove methods need to be executed from the app catalog web
 var apps = $REST.Web().AvailableApps().query({ Filter: "Title eq 'Demo WebPart'"}).executeAndWait();
 var app = apps.results ? apps.results[0] : null;
 if(app) {
@@ -123,7 +123,7 @@ $REST.Web()
     })
     // Execute the request
     .execute(function(app) {
-        // _Note - Deploy, Retract, Remove methods need to be executed from the app catalog web
+        // Deploy, Retract, Remove methods need to be executed from the app catalog web
 
         // Deploy the app
         app.Deploy().execute();
@@ -191,7 +191,7 @@ import { Web } from "gd-sprest";
     })
     // Execute the request
     .execute(function(app) {
-        // _Note - Deploy, Retract, Remove methods need to be executed from the app catalog web
+        // Deploy, Retract, Remove methods need to be executed from the app catalog web
 
         // Deploy the app
         app.Deploy().execute();
