@@ -23,7 +23,9 @@ $REST.Web()
 import { Web } from "gd-sprest";
 
 // Get the web
-(new Web()).execute(web => {
-    // Code goes here
-});
+(new Web())
+    // Execute the request
+    .execute(function(web) {
+        // Code goes here
+    });
 ```
