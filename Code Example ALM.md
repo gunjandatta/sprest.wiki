@@ -27,21 +27,21 @@ The tenant app catalog is available from the 'Web' property.
 * Uninstall() - Uninstall a solution package from the site. This REST call can be executed in the context of the site where the uninstall operation should happen.
 * Upgrade() - Upgrade a solution package from the site to a newer version available in the tenant app catalog. This REST call can be executed in the context of the site where the upgrade operation should happen.
 
-### Examples
+### Code Examples
 #### Browser Console
-##### Add an app catalog
+##### Add App to Catalog
 ```
 var catalog = $REST.Web("/sites/appcatalog").TenantAppCatalog().executeAndWait();
 ```
-##### Get the available apps
+##### Get Available Apps
 ```
 var apps = $REST.Web().TenantAppCatalog().AvailableApps().executeAndWait();
 ```
-##### Get an app by its id
+##### Get App By Id
 ```
 var app = $REST.Web().TenantAppCatalog().GetById('xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxx').executeAndWait();
 ```
-##### Add an app to the Catalog
+##### Add App to Catalog
 ```
 // Get the sppkg file
 var fileContent = $REST.Web().getFileByServerRelativeUrl("/sites/dev/siteassets/pkgs/demo.sppkg").content().executeAndWait();
@@ -87,7 +87,7 @@ if(app) {
 ```
 var $REST = require("gd-sprest");
 ```
-##### Get the app catalog
+##### Get App Catalog
 ```
 // Get the web
 $REST.Web()
@@ -98,7 +98,7 @@ $REST.Web()
         // Code goes here
     });
 ```
-##### Get the available apps
+##### Get Available Apps
 ```
 // Get the web
 $REST.Web()
@@ -116,7 +116,7 @@ $REST.Web()
         }
     });
 ```
-##### Get an app by its id
+##### Get App By Id
 ```
 // Get the web
 $REST.Web()
@@ -129,7 +129,7 @@ $REST.Web()
         // Code goes here
     });
 ```
-##### Add an app to the catalog
+##### Add App to Catalog
 ```
 // Get the web
 $REST.Web()
@@ -192,7 +192,7 @@ $REST.Web()
 ```
 import { Web } from "gd-sprest";
 ```
-##### Get the app catalog
+##### Get App Catalog
 ```
 // Get the web
 (new Web())
@@ -203,7 +203,7 @@ import { Web } from "gd-sprest";
         // Code goes here
     });
 ```
-##### Get the available apps
+##### Get Available Apps
 ```
 // Get the web
 (new Web())
@@ -221,7 +221,7 @@ import { Web } from "gd-sprest";
         }
     });
 ```
-##### Get an app by its id
+##### Get App By Id
 ```
 // Get the web
 (new Web())
@@ -234,7 +234,7 @@ import { Web } from "gd-sprest";
         // Code goes here
     });
 ```
-##### Add an app to the catalog
+##### Add App to Catalog
 ```
 // Get the web
 (new Web())
