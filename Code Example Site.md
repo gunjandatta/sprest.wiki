@@ -4,14 +4,17 @@
     * If blank, will target the current site collection
 
 ### Get the Site
-#### Browser Console
+## Browser Console
 ```
 var site = $REST.Site().executeAndWait();
 ```
-#### JavaScript
+## JavaScript
+#### Reference the library
 ```
 var $REST = require("gd-sprest");
-
+```
+#### Get the current site collection
+```
 // Get the site
 $REST.Site()
     // Execute the request
@@ -19,12 +22,35 @@ $REST.Site()
         // Code goes here
     });
 ```
-#### TypeScript
+#### Get the root site collection
 ```
-import { Site } from "gd-sprest";
-
+// Get the root site
+$REST.Site("/")
+    // Execute the request
+    .execute(function(site) {
+        // Code goes here
+    });
+```
+## TypeScript
+#### Reference the library
+```
+import { List, Web } from "gd-sprest";
+```
+#### Get the current site collection
+```
 // Get the site
-(new Site()).execute(site => {
-    // Code goes here
-});
+(new Site())
+    // Execute the request
+    .execute(site => {
+        // Code goes here
+    });
+```
+#### Get the root site collection
+```
+// Get the root site
+(new Site("/"))
+    // Execute the request
+    .execute(site => {
+        // Code goes here
+    });
 ```

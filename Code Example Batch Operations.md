@@ -98,7 +98,7 @@ web.Lists("DemoBatch")
         Select: ["*"]
     })
     // Add this request to the batch
-    .batch(function(list) {
+    .batch(list => {
         let items = list.Items.results;
     });
 

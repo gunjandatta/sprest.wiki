@@ -1,115 +1,60 @@
 ###### [[Back|Code Example Site]]
-
 ## Site
 #### Properties
-/** A value that specifies whether creation of declarative workflows can be used on this site collection. */
-AllowCreationDeclarativeWorkflow: boolean;
-
-/** Gets or sets a value that specifies whether a designer can be used on this site collection. */
-AllowDesigner: boolean;
-
-/** Gets or sets a value that specifies whether master page editing is allowed on this site collection. */
-AllowMasterPageEditing: boolean;
-
-/** Gets or sets a value that specifies whether this site collection can be reverted to its base template. */
-AllowRevertFromTemplate: boolean;
-
-AllowSaveDeclarativeWorkflowAsTemplate: boolean;
-
-AllowSavePublishDeclarativeWorkflow: boolean;
-
-/** Whether version to version upgrade is allowed on this site. */
-AllowSelfServiceUpgrade: boolean;
-
-/** Whether upgrade evaluation site collection is allowed. */
-AllowSelfServiceUpgradeEvaluation: boolean;
-
-AuditLogTrimmingRetention: number;
-
-/** Property indicating whether or not this object can be upgraded. */
-CanUpgrade: boolean;
-
-Classification: string;
-
-/** Gets the major version of this site collection for purposes of major version-level compatibility checks. */
-CompatibilityLevel: string;
-
-CurrentChangeToken: string;
-
-DisableAppViews: boolean;
-
-DisableCompanyWideSharingLinks: boolean;
-
-DisableFlows: boolean;
-
-ExternalSharingTipsEnabled: boolean;
-
-GroupId: string;
-
-/** Gets the GUID that identifies the site collection. */
-Id: string;
-
-/** Gets or sets the comment that is used in locking a site collection. */
-LockIssue: string;
-
-/** Gets a value that specifies the maximum number of list items allowed per operation before throttling will occur. */
-MaxItemsPerThrottledOperation: number;
-
-NeedsB2BUpgrade: boolean;
-
-/** Specifies the primary URI of this site collection, including the host name, port number, and path. */
-PrimaryUri: string;
-
-/** Gets or sets a Boolean value that specifies whether the site collection is read-only, locked, and unavailable for write access. */
-ReadOnly: boolean;
-
-RequiredDesignerVersion: string;
-
-SandboxedCodeActivationCapability: number;
-
-ServerRelativePath: Types.IResourcePath;
-
-/** Gets the server-relative URL of the root Web site in the site collection. */
-ServerRelativeUrl: string;
-
-ShareByEmailEnabled: boolean;
-
-ShowPeoplePickerSuggestionsForGuestUsers: boolean;
-
-/** Property that indicates whether users will be able to share links to documents that can be accessed without logging in. */
-ShareByLinkEnabled: boolean;
-
-/** Gets or sets a value that specifies whether the URL structure of this site collection is viewable. */
-ShowUrlStructure: boolean;
-
-StatusBarLink: string;
-
-StatusBarText: string;
-
-TrimAuditLog: boolean;
-
-/** Gets or sets a value that specifies whether the Visual Upgrade UI of this site collection is displayed. */
-UIVersionConfigurationEnabled: boolean;
-
-/** Specifies the upgrade information of this site collection. */
-UpgradeInfo: Types.IUpgradeInfo;
-
-/** Specifies a date, after which site collection administrators will be reminded to upgrade the site collection. */
-UpgradeReminderDate: string;
-
-UpgradeScheduled: boolean;
-
-UpgradeScheduledDate: string;
-
-/** Specifies whether the site is currently upgrading. */
-Upgrading: boolean;
-
-/** Gets the full URL to the root Web site of the site collection, including host name, port number, and path. */
-Url: string;
-
-/** Gets a value that specifies usage information about the site, including bandwidth, storage, and the number of visits to the site collection. */
-Usage: Types.IUsageInfo;
+* **AllowCreationDeclarativeWorkflow**: _boolean_ - A value that specifies whether creation of declarative workflows can be used on this site collection.
+* **AllowDesigner**: _boolean_ - Gets or sets a value that specifies whether a designer can be used on this site collection.
+* **AllowMasterPageEditing**: _boolean_ - Gets or sets a value that specifies whether master page editing is allowed on this site collection.
+* **AllowRevertFromTemplate**: _boolean_ - Gets or sets a value that specifies whether this site collection can be reverted to its base template.
+* **AllowSaveDeclarativeWorkflowAsTemplate**: _boolean_
+* **AllowSavePublishDeclarativeWorkflow**: _boolean_
+* **AllowSelfServiceUpgrade**: _boolean_ - Whether version to version upgrade is allowed on this site.
+* **AllowSelfServiceUpgradeEvaluation**: _boolean_ - Whether upgrade evaluation site collection is allowed.
+* **AuditLogTrimmingRetention**: _number_
+* **CanUpgrade**: _boolean_ - Property indicating whether or not this object can be upgraded.
+* **Classification**: _string_
+* **CompatibilityLevel**: _string_ - Gets the major version of this site collection for purposes of major version-level compatibility checks.
+* **CurrentChangeToken**: _string_
+* **DisableAppViews**: _boolean_
+* **DisableCompanyWideSharingLinks**: _boolean_
+* **DisableFlows**: _boolean_
+* **ExternalSharingTipsEnabled**: _boolean_
+* **GroupId**: _string_
+* **Id**: _string_ - Gets the GUID that identifies the site collection.
+* **LockIssue**: _string_ - Gets or sets the comment that is used in locking a site collection.
+* **MaxItemsPerThrottledOperation**: _number_ - Gets a value that specifies the maximum number of list items allowed per operation before throttling will occur.
+* **NeedsB2BUpgrade**: _boolean_
+* **PrimaryUri**: _string_ - Specifies the primary URI of this site collection, including the host name, port number, and path.
+* **ReadOnly**: _boolean_ - Gets or sets a Boolean value that specifies whether the site collection is read-only, locked, and unavailable for write access.
+* **RequiredDesignerVersion**: _string_
+* **SandboxedCodeActivationCapability**: _number_
+* **ServerRelativePath**: _Types.IResourcePath_
+* **ServerRelativeUrl**: _string_ - Gets the server-relative URL of the root Web site in the site collection.
+* **ShareByEmailEnabled**: _boolean_
+* **ShowPeoplePickerSuggestionsForGuestUsers**: _boolean_
+* **ShareByLinkEnabled**: _boolean_ - Property that indicates whether users will be able to share links to documents that can be accessed without logging in.
+* **ShowUrlStructure**: _boolean_ - Gets or sets a value that specifies whether the URL structure of this site collection is viewable.
+* **StatusBarLink**: _string_
+* **StatusBarText**: _string_
+* **TrimAuditLog**: _boolean_
+* **UIVersionConfigurationEnabled**: _boolean_ - Gets or sets a value that specifies whether the Visual Upgrade UI of this site collection is displayed.
+* **UpgradeInfo**: _Types.IUpgradeInfo_ - Specifies the upgrade information of this site collection.
+* **UpgradeReminderDate**: _string_ - Specifies a date, after which site collection administrators will be reminded to upgrade the site collection.
+* **UpgradeScheduled**: _boolean_
+* **UpgradeScheduledDate**: _string_
+* **Upgrading**: _boolean_ - Specifies whether the site is currently upgrading.
+* **Url**: _string_ - Gets the full URL to the root Web site of the site collection, including host name, port number, and path.
+* **Usage**: _Types.IUsageInfo_ - Gets a value that specifies usage information about the site, including bandwidth, storage, and the number of visits to the site collection.
 #### Queryable Properties
+* **Audit()**: _Audit_
+* **EventReceivers()**: _EventReceivers_ - Gets the event receivers associated with the site.
+* **EventReceivers(id: string)**: _EventReceiver_ - Gets the event receiver associated with the site.
+* **Features()**: _Features_ - Gets a value that specifies the collection of the site collection features for the site collection that contains the site.
+* **Owner()**: _User_ - Gets or sets the owner of the site collection. (Read-only in sandboxed solutions.)
+* **RecycleBin()**: _Results<Types.IRecycleBinItem>>_ - Gets a value that specifies the collection of recycle bin items for the site collection.
+* **RootWeb()**: _Web_ - Gets a value that returns the top-level site of the site collection.
+* **SecondaryContact()**
+* **UserCustomActions()**: _UserCustomActions_ - Gets the user custom action for the list.
+* **UserCustomActions(id: string)**: _UserCustomAction_ - Gets the user custom action(s) for the list.
 #### Methods
 * **createPreviewSPSite(upgrade, sendEmail)** - Creates a temporary evaluation SPSite for this SPSite, for the purposes of determining whether an upgrade is likely to be successful.
 * **extendUpgradeReminderDate()** - Extend the upgrade reminder date for this SPSite by the days specified at WebApplication.UpgradeReminderDelay.

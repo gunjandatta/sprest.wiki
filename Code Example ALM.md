@@ -170,7 +170,7 @@ import { Web } from "gd-sprest";
     // Get the tenant app catalog
     .TenantAppCatalog()
     // Execute the request
-    .execute(function(catalog) {
+    .execute(catalog => {
         // Code goes here
     });
 ```
@@ -183,7 +183,7 @@ import { Web } from "gd-sprest";
     // Get the app
     .AvailableApps()
     // Execute the request
-    .execute(function(apps) {
+    .execute(apps => {
         // Parse the apps
         for(let i=0; i<apps.results.length; i++) {
             let app = apps.results[i];
@@ -201,7 +201,7 @@ import { Web } from "gd-sprest";
     // Get the app
     .AvailableApps('xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxx')
     // Execute the request
-    .execute(function(app) {
+    .execute(app => {
         // Code goes here
     });
 ```
@@ -214,7 +214,7 @@ import { Web } from "gd-sprest";
     // Get the content
     .content()
     // Execute the request
-    .execute(function(content) {
+    .execute(content => {
         // Get the web
         $REST.Web()
             // Get the tenant app catalog
@@ -241,7 +241,7 @@ _The 'Deploy, Retract & Remove' methods need to be executed from the app catalog
         Filter: "Title eq 'Demo WebPart'"
     })
     // Execute the request
-    .execute(function(apps) {
+    .execute(apps => {
         let app = apps.results[0];
 
         // Deploy the app

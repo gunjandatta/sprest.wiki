@@ -65,7 +65,7 @@ import { Web } from "gd-sprest";
         Expand: ["Fields", "Lists", "RootFolder"]
     })
     // Execute the request
-    .execute(function(web) {
+    .execute(web => {
         let fields = web.Fields.results;
         let lists = web.Lists.results;
         let rootFolder = web.RootFolder;
@@ -83,7 +83,7 @@ import { Web } from "gd-sprest";
         Filter: "BaseTemplate eq 109"
     })
     // Execute the request
-    .execute(function(lists) {
+    .execute(lists => {
         // Parse the lists
         for(let i=0; i<lists.results.length; i++;) {
             let list = lists.results[i];

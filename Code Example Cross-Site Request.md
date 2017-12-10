@@ -86,7 +86,7 @@ ContextInfo.getWeb("/").execute((contextInfo) => {
         // Query for the items
         .getItemsByQuery("<Query><OrderBy><FieldRef Name='ID' /></OrderBy></Query>")
         // Execute the request
-        .execute((items) => {
+        .execute(items => {
             // Parse the items
             for(let i=0; i<items.results.length; i++) {
                 let item = items.results[i];

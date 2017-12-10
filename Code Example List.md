@@ -104,7 +104,7 @@ import { List, Web } from "gd-sprest";
 // Get the list
 (new List("Site Assets"))
     // Execute the request
-    .execute(function(list) {
+    .execute(list => {
         // Code goes here
     });
 ```
@@ -115,7 +115,7 @@ import { List, Web } from "gd-sprest";
     // Get the list
     .List("Site Assets")
     // Execute the request
-    .execute(function(list) {
+    .execute(list => {
         // Code goes here
     });
 ```
@@ -126,7 +126,7 @@ import { List, Web } from "gd-sprest";
     // Get the items
     .Items()
     // Execute the request
-    .execute(function(list) {
+    .execute(list => {
         // Code goes here
     });
 ```
@@ -141,7 +141,7 @@ import { List, Web } from "gd-sprest";
         Filter: "BaseTemplate eq 101"
     })
     // Execute the request
-    .execute(function(lists) {
+    .execute(lists => {
         // Parse the lists
         for(let i=0; i<lists.results.length; i++;) {
             let list = lists.results[i];
@@ -161,7 +161,7 @@ import { List, Web } from "gd-sprest";
         Filter: "BaseTemplate eq 109"
     })
     // Execute the request
-    .execute(function(lists) {
+    .execute(lists => {
         // Parse the lists
         for(let i=0; i<lists.results.length; i++;) {
             let list = lists.results[i];
