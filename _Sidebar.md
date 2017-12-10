@@ -1,13 +1,13 @@
 #### [[Home]]
 ###### Developer Guide
 - **Getting Started**
-    - [[Installation|Getting Started Installation]]
-    - [[$REST Global Variable|Development $REST Global Variable]]
-    - [[Browser Console|Development Browser]]
-    - [[JavaScript|Development JavaScript]]
-    - [[TypeScript|Development TypeScript]]
-    - [[Intellisense|Development Intellisense]]
-    - [[NodeJS|Development NodeJS]]
+    - [[Installation|Development - Installation]]
+    - [[$REST Global Variable|Development - $REST Global Variable]]
+    - [[Browser Console|Development - Browser]]
+    - [[JavaScript|Development - JavaScript]]
+    - [[TypeScript|Development - TypeScript]]
+    - [[Intellisense|Development - Intellisense]]
+    - [[NodeJS|Development - NodeJS]]
 - **APIs**
     - [[Application Lifecycle Management (ALM)|API - ALM]]
     - [[Context Information|API - Context Information]]
@@ -22,11 +22,13 @@
     - Social Feed
     - User Profile
     - [[Web|API - Web]]
-###### Helpers
+- **Code Examples / Helpers**
 - [[Add-In Model|Helper Add-In Model]]
 - [[Automation|Helper Automation]]
+- [[Batch Operations|Code Example - Batch Operations]]
+- [[Cross-Site Collection Requests|Code Example - Cross-Site Request]]
 - [[JSLink|Helper JSLink]]
-###### [[React|React]]
+- **[[React|React]]**
 - [[Field|React Field]]
 - [[Item Form|React Item Form]]
 - [[Panel|React Panel]]
