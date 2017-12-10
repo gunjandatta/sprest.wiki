@@ -1,4 +1,4 @@
-###### [[Back|API - Web]]
+###### [[Back|Web]]
 ## Browser Console
 #### Get the current web
 ```
