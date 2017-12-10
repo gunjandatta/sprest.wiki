@@ -1,3 +1,4 @@
+###### [[Back|Code Example List]]
 ## List Creation Information
 * **BaseTemplate**: _Types.SPTypes.ListTemplateType_ - The list template type.
 * **CustomSchemaXml**: _string_ - The list schema xml.

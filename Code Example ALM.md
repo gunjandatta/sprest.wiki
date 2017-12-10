@@ -1,4 +1,4 @@
-###### [[Properties|Properties ALM]]
+###### [[Back|Home]] [[Properties|Properties ALM]]
 ## Browser Console Code Examples
 #### Add App to Catalog
 ```
