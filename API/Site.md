@@ -1,4 +1,4 @@
-###### [[Code Examples|Site-Code-Examples]]
+## [[Code Examples|Site-Code-Examples]]
 #### Properties
 * **AllowCreationDeclarativeWorkflow**: _boolean_ - A value that specifies whether creation of declarative workflows can be used on this site collection.
 * **AllowDesigner**: _boolean_ - Gets or sets a value that specifies whether a designer can be used on this site collection.

@@ -1,4 +1,4 @@
-###### [[Code Examples|Application-Lifecycle-Management-Code-Examples]]
+## [[Code Examples|Application-Lifecycle-Management-Code-Examples]]
 ## Tenant App Catalog
 The tenant app catalog is available from the 'Web' property.
 * add(overwrite: _boolean_, url: _string_):_File_ - Method to add an app to the catalog

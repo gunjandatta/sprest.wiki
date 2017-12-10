@@ -1,4 +1,4 @@
-###### [[Code Examples|OData-Code-Examples]]
+## [[Code Examples|OData-Code-Examples]]
 ### OData Query
 * Custom: _string_ - Appended to the querystring
 * Expand: _Array<string>_ - The properties to expand
