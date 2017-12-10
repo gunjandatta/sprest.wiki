@@ -9,7 +9,7 @@
     - [[Intellisense|Development - Intellisense]]
     - [[NodeJS|Development - NodeJS]]
 - **APIs**
-    - [[ALM|API-Application Lifecycle Management]]
+    - [[ALM|API-Application Lifecycle Management-(ALM)]]
     - [[Context Information|API-Context Information]]
     - EMail
     - [[List|API-List]]
@@ -25,8 +25,8 @@
 - **Advanced Topics**
     - [[Add-In Model|Helper Add-In Model]]
     - [[Automation|Helper Automation]]
-    - [[Batch Operations|Code Example - Batch Operations]]
-    - [[Cross-Site Collection Requests|Code Example - Cross-Site Request]]
+    - [[Batch Operations|Code Example-Batch Operations]]
+    - [[Cross-Site Collection Requests|Code Example-Cross-Site Request]]
     - [[JSLink|Helper JSLink]]
 - **[[React|React]]**
     - [[Field|React Field]]
