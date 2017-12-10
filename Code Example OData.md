@@ -28,7 +28,7 @@ $REST.Web()
         var rootFolder = web.RootFolder;
     });
 ```
-#### Query for for picture libraries, including their items
+#### Query for picture libraries, including their items
 ```
 // Get the current web
 $REST.Web()
@@ -70,7 +70,7 @@ import { Web } from "gd-sprest";
         let rootFolder = web.RootFolder;
     });
 ```
-#### Query for for picture libraries, including their items
+#### Query for picture libraries, including their items
 ```
 // Get the current web
 (new Web())

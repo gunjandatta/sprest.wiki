@@ -70,7 +70,7 @@ $REST.Web()
         }
     });
 ```
-#### Query for for picture libraries, including their fields and items
+#### Query for picture libraries, including their fields and items
 ```
 // Get the web
 $REST.Web()
@@ -148,7 +148,7 @@ import { List, Web } from "gd-sprest";
         }
     });
 ```
-#### Query for for picture libraries, including their fields and items
+#### Query for picture libraries, including their fields and items
 ```
 // Get the web
 (new Web())
