@@ -8,6 +8,20 @@
     - [[TypeScript|Development TypeScript]]
     - [[Intellisense|Development Intellisense]]
     - [[NodeJS|Development NodeJS]]
+- **APIs**
+    - [[Application Lifecycle Management (ALM)|Properties ALM]]
+    - [[Context Information|Properties Context Information]]
+    - EMail
+    - [[List|Properties List]]
+    - [[OData|Properties OData]]
+    - People Manager
+    - People Picker
+    - Profile Loader
+    - Search
+    - [[Site|Properties Site]]
+    - Social Feed
+    - User Profile
+    - [[Web|Properties Web]]
 - **Code Examples**
     - [[Application Lifecycle Management (ALM)|Code Example ALM]]
     - [[Batch Operations|Code Example Batch Operations]]
@@ -16,13 +30,6 @@
     - [[OData|Code Example OData]]
     - [[Site|Code Example Site]]
     - [[Web|Code Example Web]]
-- **Properties**
-    - [[Application Lifecycle Management (ALM)|Properties ALM]]
-    - [[Context Information|Properties Context Information]]
-    - [[List|Properties List]]
-    - [[OData|Properties OData]]
-    - [[Site|Properties Site]]
-    - [[Web|Properties Web]]
 ###### Helpers
 - [[Add-In Model|Helper Add-In Model]]
 - [[Automation|Helper Automation]]
