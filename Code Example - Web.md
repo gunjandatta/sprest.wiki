@@ -1,4 +1,4 @@
-###### [[Back|Home]] [[Properties|Properties Web]]
+###### [[Back|API - Web]]
 ### Web Properties
 * url:string - The site relative url
     * If blank, will target the current site

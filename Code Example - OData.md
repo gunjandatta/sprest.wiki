@@ -1,4 +1,4 @@
-###### [[Back|Home]] [[Properties|Properties OData]]
+###### [[Back|API - OData]]
 The OData query allows the developer to expand properties, filter and sort the requested data.
 
 ## Browser Console

@@ -1,4 +1,4 @@
-###### [[Back|Home]] [[Properties|Properties List]]
+###### [[Back|API - List]]
 ## Browser Console
 #### Get a list from the current web
 ```

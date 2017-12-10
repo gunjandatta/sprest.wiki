@@ -1,4 +1,4 @@
-###### [[Back|Home]] [[Properties|Properties Context Information]]
+###### [[Back|API - Context Information]]
 ## Background Information
 #### Domain Limitation
 In order to use the REST api against other site collections, the domain **MUST** be the same. The only exception is an app web, where the REST api is allowed to make requests from the app domain to the SharePoint domain.

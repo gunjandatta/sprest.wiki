@@ -9,27 +9,19 @@
     - [[Intellisense|Development Intellisense]]
     - [[NodeJS|Development NodeJS]]
 - **APIs**
-    - [[Application Lifecycle Management (ALM)|Properties ALM]]
-    - [[Context Information|Properties Context Information]]
+    - [[Application Lifecycle Management (ALM)|API - ALM]]
+    - [[Context Information|API - Context Information]]
     - EMail
-    - [[List|Properties List]]
-    - [[OData|Properties OData]]
+    - [[List|API - List]]
+    - [[OData|API - OData]]
     - People Manager
     - People Picker
     - Profile Loader
     - Search
-    - [[Site|Properties Site]]
+    - [[Site|API - Site]]
     - Social Feed
     - User Profile
-    - [[Web|Properties Web]]
-- **Code Examples**
-    - [[Application Lifecycle Management (ALM)|Code Example ALM]]
-    - [[Batch Operations|Code Example Batch Operations]]
-    - [[Cross-Site Requests|Code Example Cross-Site Request]]
-    - [[List|Code Example List]]
-    - [[OData|Code Example OData]]
-    - [[Site|Code Example Site]]
-    - [[Web|Code Example Web]]
+    - [[Web|API - Web]]
 ###### Helpers
 - [[Add-In Model|Helper Add-In Model]]
 - [[Automation|Helper Automation]]
