@@ -9,7 +9,7 @@ var apps = $REST.Web().TenantAppCatalog().AvailableApps().executeAndWait();
 ```
 #### Get App By Id
 ```
-var app = $REST.Web().TenantAppCatalog().GetById('xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxx').executeAndWait();
+var app = $REST.Web().TenantAppCatalog().getById('xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxx').executeAndWait();
 ```
 #### Add App to Catalog
 ```
@@ -25,7 +25,7 @@ for (var i = 0; i < fileContent.length; i++) {
 }
 
 // Add the app to the catalog
-catalog.Add(true, "demo.sppkg", buffer).executeAndWait();
+catalog.add(true, "demo.sppkg", buffer).executeAndWait();
 ```
 #### App Methods
 _The 'Deploy, Retract & Remove' methods need to be executed from the app catalog web context._
@@ -34,22 +34,22 @@ var apps = $REST.Web().AvailableApps().query({ Filter: "Title eq 'Demo WebPart'"
 var app = apps.results ? apps.results[0] : null;
 if(app) {
     // Deploy the app
-    app.Deploy().executeAndWait();
+    app.deploy().executeAndWait();
 
     // Retract the app
-    app.Retract().executeAndWait();
+    app.retract().executeAndWait();
 
     // Install the app
-    app.Install().executeAndWait();
+    app.install().executeAndWait();
 
     // Upgrade the app
-    app.Upgrade().executeAndWait();
+    app.upgrade().executeAndWait();
 
     // Uninstall the app
-    app.Uninstall().executeAndWait();
+    app.uninstall().executeAndWait();
 
     // Remove the app
-    app.Remove().executeAndWait();
+    app.remove().executeAndWait();
 }
 ```
 ## JavaScript Code Examples
@@ -114,7 +114,7 @@ $REST.Web()
             // Get the tenant app catalog
             .TenantAppCatalog()
             // Add the app
-            .Add(true, "demo.sppkg")
+            .add(true, "demo.sppkg")
             // Execute the request
             .execute(function(file) {
                 // Additional code goes here
@@ -139,22 +139,22 @@ $REST.Web()
         var app = apps.results[0];
 
         // Deploy the app
-        app.Deploy().execute();
+        app.deploy().execute();
 
         // Retract the app
-        app.Retract().execute();
+        app.retract().execute();
 
         // Install the app
-        app.Install().execute();
+        app.install().execute();
 
         // Upgrade the app
-        app.Upgrade().execute();
+        app.upgrade().execute();
 
         // Uninstall the app
-        app.Uninstall().execute();
+        app.uninstall().execute();
 
         // Remove the app
-        app.Remove().execute();
+        app.remove().execute();
     });
 ```
 ## TypeScript Code Examples
@@ -219,7 +219,7 @@ import { Web } from "gd-sprest";
             // Get the tenant app catalog
             .TenantAppCatalog()
             // Add the app
-            .Add(true, "demo.sppkg")
+            .add(true, "demo.sppkg")
             // Execute the request
             .execute(function(file) {
                 // Additional code goes here
@@ -244,21 +244,21 @@ _The 'Deploy, Retract & Remove' methods need to be executed from the app catalog
         let app = apps.results[0];
 
         // Deploy the app
-        app.Deploy().execute();
+        app.deploy().execute();
 
         // Retract the app
-        app.Retract().execute();
+        app.retract().execute();
 
         // Install the app
-        app.Install().execute();
+        app.install().execute();
 
         // Upgrade the app
-        app.Upgrade().execute();
+        app.upgrade().execute();
 
         // Uninstall the app
-        app.Uninstall().execute();
+        app.uninstall().execute();
 
         // Remove the app
-        app.Remove().execute();
+        app.remove().execute();
     });
 ```

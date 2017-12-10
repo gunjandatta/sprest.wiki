@@ -1,4 +1,4 @@
-### Background Information
+## Background Information
 #### Domain Limitation
 In order to use the REST api against other site collections, the domain **MUST** be the same. The only exception is an app web, where the REST api is allowed to make requests from the app domain to the SharePoint domain.
 
@@ -17,20 +17,33 @@ document.querySelector("#__REQUESTDIGEST").value
 
 If you are executing a POST request to a different site collection, we will need to get the context information of the target web first. Below is an example of getting the list information using CAML query on the root web.
 
-### Query List/Library in the root web using CAML
+## Query List/Library in the root web using CAML
 #### Browser Console
 ```
 var contextInfo = $REST.ContextInfo.getWeb("/").executeAndWait();
 var requestDigest = contextInfo.GetContextWebInformation.FormDigestValue;
 
 // Query the root web for items
-var items = $REST.Web("/", { requestDigest: requestDigest })
-    // Get the 'Site Assets' library
-    .Lists("Site Assets")
-    // Query for the items
-    .getItemsByQuery("<Query><OrderBy><FieldRef Name='ID' /></OrderBy></Query>")
-    // Execute the request
-    .executeAndWait();
+var web = $REST.Web("/", { requestDigest: requestDigest });
+
+// Get the 'Site Assets' library
+var list = web.Lists("Site Assets");
+
+// Query for the items
+var items = list.getItemsByQuery("<Query><OrderBy><FieldRef Name='ID' /></OrderBy></Query>").executeAndWait();
+
+/** OR */
+
+// Query for the items
+var items = $REST.Web("/", { requestDigest: requestDigest }).Lists("Site Assets").getItemsByQuery("<Query><OrderBy><FieldRef Name='ID' /></OrderBy></Query>").executeAndWait();
+
+// Parse the items
+if(items.results) {
+    // Parse the items
+    for(var i=0; i<items.results; i++) {
+        var item = items.results[i];
+    }
+}
 ```
 
 #### JavaScript
@@ -51,7 +64,7 @@ $REST.ContextInfo.getWeb("/").execute((contextInfo) => {
         .execute((items) => {
             // Parse the items
             for(let i=0; i<items.results.length; i++) {
-                let item = items.results[i];
+                var item = items.results[i];
             }
         });
 });

@@ -1,7 +1,3 @@
-### List Properties
-* name:string - The list title.
-    * This value is required.
-
 ### Get the List
 ## Browser Console
 ```
