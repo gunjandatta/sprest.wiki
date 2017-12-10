@@ -9,20 +9,22 @@
 - [[TypeScript|Development TypeScript]]
 - [[Intellisense|Development Intellisense]]
 - [[NodeJS|Development NodeJS]]
-###### Code Examples
+###### Developer Guide
+- **Code Examples**
 - [[Application Lifecycle Management (ALM)|Code Example ALM]]
-    - [[Properties|Properties ALM]]
 - [[Batch Operations|Code Example Batch Operations]]
 - [[Cross-Site Requests|Code Example Cross-Site Request]]
-    - [[Properties|Properties Context Information]]
 - [[List|Code Example List]]
-    - [[Properties|Properties List]]
 - [[OData|Code Example OData]]
-    - [[Properties|Properties OData]]
 - [[Site|Code Example Site]]
-    - [[Properties|Properties Site]]
 - [[Web|Code Example Web]]
-    - [[Properties|Properties Web]]
+- **Properties**
+- [[Properties|Properties ALM]]
+- [[Properties|Properties Context Information]]
+- [[Properties|Properties List]]
+- [[Properties|Properties OData]]
+- [[Properties|Properties Site]]
+- [[Properties|Properties Web]]
 ###### Helpers
 - [[Add-In Model|Helper Add-In Model]]
 - [[Automation|Helper Automation]]
