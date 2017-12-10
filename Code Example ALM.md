@@ -1,17 +1,17 @@
-### Browser Console Code Examples
-##### Add App to Catalog
+## Browser Console Code Examples
+#### Add App to Catalog
 ```
 var catalog = $REST.Web("/sites/appcatalog").TenantAppCatalog().executeAndWait();
 ```
-##### Get Available Apps
+#### Get Available Apps
 ```
 var apps = $REST.Web().TenantAppCatalog().AvailableApps().executeAndWait();
 ```
-##### Get App By Id
+#### Get App By Id
 ```
 var app = $REST.Web().TenantAppCatalog().GetById('xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxx').executeAndWait();
 ```
-##### Add App to Catalog
+#### Add App to Catalog
 ```
 // Get the sppkg file
 var fileContent = $REST.Web().getFileByServerRelativeUrl("/sites/dev/siteassets/pkgs/demo.sppkg").content().executeAndWait();
@@ -27,7 +27,7 @@ for (var i = 0; i < fileContent.length; i++) {
 // Add the app to the catalog
 catalog.Add(true, "demo.sppkg", buffer).executeAndWait();
 ```
-##### App Methods
+#### App Methods
 _Note - The 'Deploy, Retract & Remove' methods need to be executed from the app catalog web context._
 ```
 var apps = $REST.Web().AvailableApps().query({ Filter: "Title eq 'Demo WebPart'"}).executeAndWait();
@@ -52,12 +52,12 @@ if(app) {
     app.Remove().executeAndWait();
 }
 ```
-### JavaScript Code Examples
-##### Reference the library
+## JavaScript Code Examples
+#### Reference the library
 ```
 var $REST = require("gd-sprest");
 ```
-##### Get App Catalog
+#### Get App Catalog
 ```
 // Get the web
 $REST.Web()
@@ -68,7 +68,7 @@ $REST.Web()
         // Code goes here
     });
 ```
-##### Get Available Apps
+#### Get Available Apps
 ```
 // Get the web
 $REST.Web()
@@ -86,7 +86,7 @@ $REST.Web()
         }
     });
 ```
-##### Get App By Id
+#### Get App By Id
 ```
 // Get the web
 $REST.Web()
@@ -99,7 +99,7 @@ $REST.Web()
         // Code goes here
     });
 ```
-##### Add App to Catalog
+#### Add App to Catalog
 ```
 // Get the web
 $REST.Web()
@@ -121,7 +121,7 @@ $REST.Web()
             });
     });
 ```
-##### App Methods
+#### App Methods
 _Note - The 'Deploy, Retract & Remove' methods need to be executed from the app catalog web context._
 ```
 // Get the web
@@ -157,12 +157,12 @@ $REST.Web()
         app.Remove().execute();
     });
 ```
-### TypeScript Code Examples
-##### Reference the library
+## TypeScript Code Examples
+#### Reference the library
 ```
 import { Web } from "gd-sprest";
 ```
-##### Get App Catalog
+#### Get App Catalog
 ```
 // Get the web
 (new Web())
@@ -173,7 +173,7 @@ import { Web } from "gd-sprest";
         // Code goes here
     });
 ```
-##### Get Available Apps
+#### Get Available Apps
 ```
 // Get the web
 (new Web())
@@ -191,7 +191,7 @@ import { Web } from "gd-sprest";
         }
     });
 ```
-##### Get App By Id
+#### Get App By Id
 ```
 // Get the web
 (new Web())
@@ -204,7 +204,7 @@ import { Web } from "gd-sprest";
         // Code goes here
     });
 ```
-##### Add App to Catalog
+#### Add App to Catalog
 ```
 // Get the web
 (new Web())
@@ -226,7 +226,7 @@ import { Web } from "gd-sprest";
             });
     });
 ```
-##### App Methods
+#### App Methods
 _Note - The 'Deploy, Retract & Remove' methods need to be executed from the app catalog web context._
 ```
 // Get the web

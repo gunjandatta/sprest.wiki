@@ -3,11 +3,11 @@
     * This value is required.
 
 ### Get the List
-#### Browser Console
+## Browser Console
 ```
 var list = $REST.List("Site Assets").executeAndWait();
 ```
-#### JavaScript
+## JavaScript
 ```
 var $REST = require("gd-sprest");
 
@@ -18,7 +18,7 @@ $REST.List("Site Assets")
         // Code goes here
     });
 ```
-#### TypeScript
+## TypeScript
 ```
 import { List } from "gd-sprest";
 
