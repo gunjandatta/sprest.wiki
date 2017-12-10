@@ -27,7 +27,7 @@
 * **AllowContentTypes**: _boolean_ - Gets a value that specifies whether the list supports content types.
 * **AllowDeletion**: _boolean_
 * **BaseTemplate**: _ListTemplateType_ - Gets the list definition type on which the list is based. Represents a ListTemplateType value. See ListTemplateType in the .NET client object model reference for template type values.
-    * _**Refer to the list template types listed below._
+    * _Refer to the list template types listed below._
 * **BaseType**: _number_ - Gets the base type for the list.
     * _**Base Types**: Generic List = 0, Document Library = 1, Discussion Board = 3, Survey = 4, Issue = 5_
 * **BrowserFileHandling**: _number_ - Gets a value that specifies the override of the web application's BrowserFileHandling property at the list level.
@@ -111,7 +111,7 @@
 * **Subscriptions()**
 * **TitleResource**: _ResourcePath
 * **UserCustomActions**: _UserCustomActions_ - Gets the user custom actions for the list.
-* **UserCustomActions(id**: string)**: UserCustomAction_ - Gets the user custom action(s) for the list.
+* **UserCustomActions(id: string)**: UserCustomAction_ - Gets the user custom action(s) for the list.
 * **ValidationFormula**: _string_ - Gets or sets a value that specifies the data validation criteria for a list item.
     * _Length must be <= 1023_
 * **ValidationMessage**: _string_ - Gets or sets a value that specifies the error message returned when data validation fails for a list item.
