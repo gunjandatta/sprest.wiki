@@ -35,7 +35,7 @@ The SharePoint REST Framework was designed for SharePoint 2013, but works in bot
     - [[Batch Operations|Batch-Operations]]
     - [[Cross-Site Collection Requests|Cross-Site-Requests]]
     - [[JSLink|JSLink]]
-- [[React|React]]
+- **[[React|React]]**
     - [[Field|React-Field]]
     - [[Item Form|React-Item-Form]]
     - [[Panel|React-Panel]]
