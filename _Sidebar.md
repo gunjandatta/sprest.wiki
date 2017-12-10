@@ -22,7 +22,7 @@
     - Social Feed
     - User Profile
     - [[Web|API - Web]]
-- **Code Examples / Helpers**
+- **Advanced Topics**
     - [[Add-In Model|Helper Add-In Model]]
     - [[Automation|Helper Automation]]
     - [[Batch Operations|Code Example - Batch Operations]]
