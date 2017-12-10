@@ -23,11 +23,11 @@
     - User Profile
     - [[Web|Web]]
 - **Advanced Topics**
-    - [[Add-In Model|Helper Add-In Model]]
-    - [[Automation|Helper Automation]]
-    - [[Batch Operations|Code Example-Batch Operations]]
-    - [[Cross-Site Collection Requests|Code Example-Cross-Site Request]]
-    - [[JSLink|Helper JSLink]]
+    - [[Add-In Model|Add-In-Model]]
+    - [[Automation|Automation]]
+    - [[Batch Operations|Batch-Operations]]
+    - [[Cross-Site Collection Requests|Cross-Site-Requests]]
+    - [[JSLink|JSLink]]
 - **[[React|React]]**
     - [[Field|React Field]]
     - [[Item Form|React Item Form]]

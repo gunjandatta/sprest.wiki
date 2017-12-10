@@ -1,4 +1,4 @@
-###### [[Code Examples|Code Example_ - Web]]
+###### [[Code Examples|Web-Code-Examples]]
 ## Web Creation Information
 * **Description**: _string_ - The description of the new site.
 * **Language**: _number_ - The locale ID that specifies the language of the new site.

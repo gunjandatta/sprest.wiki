@@ -1,4 +1,4 @@
-###### [[Code Examples|Code Example - Cross-Site Request]]
+###### [[Code Examples|Cross-Site Requests]]
 ## Context Information
 * FormDigestTimeoutSeconds: _number_ - The form digest timeout value in seconds.
 * FormDigestValue: _string_ - The form digest value.
