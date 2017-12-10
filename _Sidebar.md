@@ -9,7 +9,7 @@
     - [[Intellisense|Development - Intellisense]]
     - [[NodeJS|Development - NodeJS]]
 - **APIs**
-    - [[ALM|API-Application Lifecycle Management-(ALM)]]
+    - [[ALM|API/Application Lifecycle Management-(ALM)]]
     - [[Context Information|API-Context Information]]
     - EMail
     - [[List|API-List]]
