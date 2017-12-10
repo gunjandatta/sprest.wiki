@@ -16,7 +16,7 @@ var app = $REST.Web().TenantAppCatalog().GetById('xxxxxxxx-xxxx-xxxx-xxxx-xxxxxx
 // Get the sppkg file
 var fileContent = $REST.Web().getFileByServerRelativeUrl("/sites/dev/siteassets/pkgs/demo.sppkg").content().executeAndWait();
 
-// Note - The content will be a string, since we are executing this synchronously.
+// The content will be a string, since we are executing this synchronously.
 // We will need to convert the content to a buffer
 var buffer = new ArrayBuffer(fileContent.length * 2);
 var bufferView = new Uint16Array(buffer);
@@ -28,7 +28,7 @@ for (var i = 0; i < fileContent.length; i++) {
 catalog.Add(true, "demo.sppkg", buffer).executeAndWait();
 ```
 #### App Methods
-_Note - The 'Deploy, Retract & Remove' methods need to be executed from the app catalog web context._
+_The 'Deploy, Retract & Remove' methods need to be executed from the app catalog web context._
 ```
 var apps = $REST.Web().AvailableApps().query({ Filter: "Title eq 'Demo WebPart'"}).executeAndWait();
 var app = apps.results ? apps.results[0] : null;
@@ -122,7 +122,7 @@ $REST.Web()
     });
 ```
 #### App Methods
-_Note - The 'Deploy, Retract & Remove' methods need to be executed from the app catalog web context._
+_The 'Deploy, Retract & Remove' methods need to be executed from the app catalog web context._
 ```
 // Get the web
 $REST.Web()
@@ -227,7 +227,7 @@ import { Web } from "gd-sprest";
     });
 ```
 #### App Methods
-_Note - The 'Deploy, Retract & Remove' methods need to be executed from the app catalog web context._
+_The 'Deploy, Retract & Remove' methods need to be executed from the app catalog web context._
 ```
 // Get the web
 (new Web())
