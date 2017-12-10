@@ -138,8 +138,6 @@
 * **reserveListItemId()** - Reserves a list item ID for idempotent list item creation.
 * **resetRoleInheritance()** - Resets the role inheritance for the securable object and inherits role assignments from the parent securable object.
 * **update(props)** - Updates the object properties.
-
-WriteSecurity(): IBase<number>;
 #### Templates
 * **AccessRequest** - _160_
 * **AdminTasks** - _1200_
