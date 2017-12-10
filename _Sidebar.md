@@ -17,12 +17,12 @@
     - [[Site|Code Example Site]]
     - [[Web|Code Example Web]]
 - **Properties**
-    - [[Properties|Properties ALM]]
-    - [[Properties|Properties Context Information]]
-    - [[Properties|Properties List]]
-    - [[Properties|Properties OData]]
-    - [[Properties|Properties Site]]
-    - [[Properties|Properties Web]]
+    - [[Application Lifecycle Management (ALM)|Properties ALM]]
+    - [[Context Information|Properties Context Information]]
+    - [[List|Properties List]]
+    - [[OData|Properties OData]]
+    - [[Site|Properties Site]]
+    - [[Web|Properties Web]]
 ###### Helpers
 - [[Add-In Model|Helper Add-In Model]]
 - [[Automation|Helper Automation]]
