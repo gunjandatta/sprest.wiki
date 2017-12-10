@@ -9,19 +9,19 @@
     - [[Intellisense|Development - Intellisense]]
     - [[NodeJS|Development - NodeJS]]
 - **APIs**
-    - [[ALM|API - Application Lifecycle Management]]
-    - [[Context Information|API - Context Information]]
+    - [[ALM|API-Application Lifecycle Management]]
+    - [[Context Information|API-Context Information]]
     - EMail
-    - [[List|API - List]]
-    - [[OData|API - OData]]
+    - [[List|API-List]]
+    - [[OData|API-OData]]
     - People Manager
     - People Picker
     - Profile Loader
     - Search
-    - [[Site|API - Site]]
+    - [[Site|API-Site]]
     - Social Feed
     - User Profile
-    - [[Web|API - Web]]
+    - [[Web|API-Web]]
 - **Advanced Topics**
     - [[Add-In Model|Helper Add-In Model]]
     - [[Automation|Helper Automation]]
