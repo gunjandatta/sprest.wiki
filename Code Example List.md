@@ -64,7 +64,7 @@ $REST.Web()
     // Execute the request
     .execute(function(lists) {
         // Parse the lists
-        for(var i=0; i<lists.results.length; i++; i++;) {
+        for(var i=0; i<lists.results.length; i++;) {
             var list = lists.results[i];
             // Code goes here
         }
@@ -84,7 +84,7 @@ $REST.Web()
     // Execute the request
     .execute(function(lists) {
         // Parse the lists
-        for(var i=0; i<lists.results.length; i++; i++;) {
+        for(var i=0; i<lists.results.length; i++;) {
             var list = lists.results[i];
             var fields = list.Fields.results;
             var items = list.Items.results;
@@ -142,7 +142,7 @@ import { List, Web } from "gd-sprest";
     // Execute the request
     .execute(function(lists) {
         // Parse the lists
-        for(let i=0; i<lists.results.length; i++; i++;) {
+        for(let i=0; i<lists.results.length; i++;) {
             let list = lists.results[i];
             // Code goes here
         }
@@ -162,7 +162,7 @@ import { List, Web } from "gd-sprest";
     // Execute the request
     .execute(function(lists) {
         // Parse the lists
-        for(let i=0; i<lists.results.length; i++; i++;) {
+        for(let i=0; i<lists.results.length; i++;) {
             let list = lists.results[i];
             let fields = list.Fields.results;
             let items = list.Items.results;
