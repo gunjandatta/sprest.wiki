@@ -10,19 +10,18 @@
     - [[NodeJS|Development - NodeJS]]
 - **APIs**
     - [[ALM|Application Lifecycle Management]]
-    - [ALM](API/Application Lifecycle Management)
-    - [[Context Information|API-Context Information]]
+    - [[Context Information|Context Information]]
     - EMail
-    - [[List|API-List]]
-    - [[OData|API-OData]]
+    - [[List|List]]
+    - [[OData|OData]]
     - People Manager
     - People Picker
     - Profile Loader
     - Search
-    - [[Site|API-Site]]
+    - [[Site|Site]]
     - Social Feed
     - User Profile
-    - [[Web|API-Web]]
+    - [[Web|Web]]
 - **Advanced Topics**
     - [[Add-In Model|Helper Add-In Model]]
     - [[Automation|Helper Automation]]
