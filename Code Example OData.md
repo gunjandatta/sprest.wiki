@@ -1,4 +1,3 @@
-## Background Information
 The OData query allows the developer to expand properties, filter and sort the requested data.
 
 ## Browser Console
