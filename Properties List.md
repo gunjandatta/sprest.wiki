@@ -119,6 +119,7 @@
 * **Views**: _Views_ - Gets the list views.
 * **Views(id: string)**: _View_ - Gets the view in the list.
 * **WorkflowAssociations()**: _string_ - Gets a value that specifies the collection of all workflow associations for the list.
+* **WriteSecurity()**: _number_
 #### Methods
 * **breakRoleInheritance(copyRoleAssignments, clearSubScopes)** - Creates unique role assignments for the securable object.
 * **delete()** - Deletes the list.
