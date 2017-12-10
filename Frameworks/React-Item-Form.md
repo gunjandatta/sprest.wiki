@@ -1,3 +1,4 @@
+## [[Back|React]]
 The item form component queries the target list's default content type, in order to render the form fields based on the configuration.
 
 ### Configuration

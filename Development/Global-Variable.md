@@ -1,3 +1,4 @@
+## [[Home|Home]]
 ### $REST Global Variable
 The gd-sprest library will add a $REST global varible to the DOM. The $REST variable constains the following:
 

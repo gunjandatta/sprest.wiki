@@ -1,6 +1,5 @@
-###### [[Back|OData]]
+## [[Back|OData]]
 The OData query allows the developer to expand properties, filter and sort the requested data.
-
 ## Browser Console
 #### Get the web, expanding the field, lists and root folder
 ```

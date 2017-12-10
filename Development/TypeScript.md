@@ -1,3 +1,4 @@
+## [[Home|Home]]
 ### Available Libraries
 Reference the [[$REST|Development $REST Global Variable]] page for details on the $REST variable.
 ```

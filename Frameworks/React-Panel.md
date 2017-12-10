@@ -1,3 +1,4 @@
+## [[Back|React]]
 This component extends the Office Fabric Panel, and adds show/hide public methods.
 
 #### Methods
