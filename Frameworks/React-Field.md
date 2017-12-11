@@ -1,5 +1,5 @@
 ## [[Back|React]]
-### Supported Types
+## Supported Types
 The field components currently supported are:
 * Attachments
 * Boolean
@@ -16,12 +16,12 @@ The field components currently supported are:
 * Url
 * User
 
-### Configuration
+## Configuration
 The field component queries the target list to get the configuration. Based on the type, the appropriate field component is rendered. This ensures minor code changes to the field type are no longer require.
 * Info - The field information.
 * Value - The field value.
 
-### Code Example
+## Code Example
 ```
 import * as React from "react";
 import { Field } from "gd-sprest-react";

@@ -1,11 +1,13 @@
 ## [[Back|React]]
 This component extends the Office Fabric Panel, and adds show/hide public methods.
 
-#### Methods
-* hide - Method to hide the panel
-* show - Method to show the panel
+## Methods
+* **hide()**
+    * Method to hide the panel
+* **show()**
+    * Method to show the panel
 
-#### Code Example
+## Code Example
 ```
 import * as React from "react";
 import { Panel } from "gd-sprest-react";

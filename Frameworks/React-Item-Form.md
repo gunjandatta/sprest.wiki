@@ -1,38 +1,57 @@
 ## [[Back|React]]
 The item form component queries the target list's default content type, in order to render the form fields based on the configuration.
 
-### Configuration
-* className - The class name to apply to the item form.
-* controlMode - The mode to render the item form in.
-  * Display - Displays the field value as a string.
-  * Edit - Does not default the field value, based on the default value defined in SharePoint.
-  * New - Defaults the field value, based on the default value defined in SharePoint.
-* excludeFields - An array of string representing the internal field names to exclude from the form.
-* fields - An array of field information objects representing the fields to display in the form.
-  * controlMode - The control mode to render the field in.
-  * name - The internal field name.
-  * onChange - The field value change event.
-  * onRender - The render method to override the form field.
-* item - An object representing the list item.
-* listName - The list name
-* onAttachmentAdded - Optional event triggered when an attachment is added.
-* onAttachmentClick - Optional event triggered when an attachment is clicked.
-* onAttachmentRender - Optional event to override the rendering of an attachment.
-* onRender - Optional event used to customize the form.
-  * _Note - The FormFields property must be set for the save method to work._
-* onRenderAttachments - Optional event to override the rendering of the attachments.
-* query - The OData query, used when refreshing the item.
-* showAttachments - Flag to display the item attachments.
-* webUrl - Optional string representing the relative url of the site containing the list.
+## Configuration
+* _**className**_
+    The class name to apply to the item form.
+* _**controlMode**_
+    * The mode to render the item form in.
+    * _**Control Modes**_
+        * _Display - Displays the field value as a string_
+        * _Edit - Does not default the field value, based on the default value defined in SharePoint_
+        * _New - Defaults the field value, based on the default value defined in SharePoint_
+* _**excludeFields**_
+    * An array of string representing the internal field names to exclude from the form.
+* _**fields**_
+    * An array of field information objects representing the fields to display in the form.
+    * controlMode - The control mode to render the field in.
+    * name - The internal field name.
+    * onChange - The field value change event.
+    * onRender - The render method to override the form field.
+* _**item**_
+    * An object representing the list item.
+* _**listName**_
+    * The list name
+* _**onAttachmentAdded**_
+    * Optional event triggered when an attachment is added.
+* _**onAttachmentClick**_
+    * Optional event triggered when an attachment is clicked.
+* _**onAttachmentRender**_
+    * Optional event to override the rendering of an attachment.
+* _**onRender**_
+    * Optional event used to customize the form.
+    * _The FormFields property must be set for the save method to work._
+* _**onRenderAttachments**_
+    * Optional event to override the rendering of the attachments.
+* _**query**_
+    * The OData query, used when refreshing the item.
+* _**showAttachments**_
+    * Flag to display the item attachments.
+* _**webUrl**_
+    * Optional string representing the relative url of the site containing the list.
 
-### Global Methods/Variables
-* AttachmentField - Reference to the attachment's field component.
-* FormFields - Reference to the form fields.
-  * _Note - This object fields can be accessed by: FormFields[internalFieldName]_
-* save - Method to save the form field.
-* updateItem - Method to update the item.
+## Global Methods/Variables
+* **AttachmentField**
+    * Reference to the attachment's field component.
+* **FormFields**
+    * Reference to the form fields.
+    * _This object fields can be accessed by: FormFields[internalFieldName]_
+* **save()**
+    * Method to save the form field.
+* **updateItem()**
+    * Method to update the item.
 
-### Code Example
+## Code Example
 ```
 import * as React from "react";
 import { ItemForm } from "gd-sprest-react";
