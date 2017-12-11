@@ -236,8 +236,8 @@
     * Returns a collection of site templates available for the site.
 * **getCatalog(galleryType)**
     * Returns the list gallery on the site.
-    * _**Gallery Types:**
-    Represents a ListTemplateType value, as shown in the examples below
+    * _**Gallery Types:**_
+    * _Represents a ListTemplateType value, as shown in the examples below_
         * _WebTemplateCatalog - 111_
         * _WebPartCatalog - 113_
         * _ListTemplateCatalog - 114_
