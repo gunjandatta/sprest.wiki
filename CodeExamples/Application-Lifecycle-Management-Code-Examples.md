@@ -115,7 +115,7 @@ $REST.Web()
             // Get the tenant app catalog
             .TenantAppCatalog()
             // Add the app
-            .add(true, "demo.sppkg")
+            .add(true, "demo.sppkg", content)
             // Execute the request
             .execute(function(file) {
                 // Additional code goes here
@@ -220,7 +220,7 @@ import { Web } from "gd-sprest";
             // Get the tenant app catalog
             .TenantAppCatalog()
             // Add the app
-            .add(true, "demo.sppkg")
+            .add(true, "demo.sppkg", content)
             // Execute the request
             .execute(function(file) {
                 // Additional code goes here
