@@ -18,7 +18,6 @@ The SharePoint REST Framework was designed for SharePoint 2013, but works in bot
 - **REST APIs**
     - [[ALM|Application-Lifecycle-Management]]
     - [[Context Information|Context-Information]]
-    - EMail
     - [[List|List]]
     - [[OData|OData]]
     - People Manager
@@ -28,6 +27,7 @@ The SharePoint REST Framework was designed for SharePoint 2013, but works in bot
     - [[Site|Site]]
     - Social Feed
     - User Profile
+    - [[Utility|Utility]]
     - [[Web|Web]]
 - **Advanced Topics**
     - [[Add-In Model|AddIn-Model]]
