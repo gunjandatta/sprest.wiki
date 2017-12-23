@@ -13,6 +13,7 @@ The item form component queries the target list's default content type, in order
 * _**excludeFields**_
     * An array of string representing the internal field names to exclude from the form.
 * _**fields**_
+    _If this values is note defined, then the fields will be loaded from the list's default content types._
     * An array of field information objects representing the fields to display in the form.
     * controlMode - The control mode to render the field in.
     * name - The internal field name.
@@ -28,6 +29,8 @@ The item form component queries the target list's default content type, in order
     * Optional event triggered when an attachment is clicked.
 * _**onAttachmentRender**_
     * Optional event to override the rendering of an attachment.
+* _**onFieldRender**_
+    * Optional event to override the field component being rendered.
 * _**onRender**_
     * Optional event used to customize the form.
     * _The FormFields property must be set for the save method to work._
@@ -35,6 +38,10 @@ The item form component queries the target list's default content type, in order
     * Optional event to override the rendering of the attachments.
 * _**query**_
     * The OData query, used when refreshing the item.
+* _**queryTop**_
+    * Parameter to default the query's top value for field queries.
+* _**readOnlyFields**_
+    * An array of string representing the internal field names to make "read-only" in the form.
 * _**showAttachments**_
     * Flag to display the item attachments.
 * _**webUrl**_
@@ -43,12 +50,22 @@ The item form component queries the target list's default content type, in order
 ## Global Methods/Variables
 * **AttachmentField**
     * Reference to the attachment's field component.
+* **ControlMode**
+    * Reference to the form's control mode.
 * **FormFields**
     * Reference to the form fields.
     * _This object fields can be accessed by: FormFields[internalFieldName]_
+* **ItemQuery**
+    * Reference to the form's item query.
+* **List**
+    * Reference to the form's list.
+* **getFormValues()**
+    * Method to return the form's field values.
+* **refresh()**
+    * Method to refresh the item form.
 * **save()**
     * Method to save the form field.
-* **updateItem()**
+* **update(itemValues)**
     * Method to update the item.
 
 ## Code Example
