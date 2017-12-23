@@ -11,7 +11,6 @@
 - **REST APIs**
     - [[ALM|Application-Lifecycle-Management]]
     - [[Context Information|Context-Information]]
-    - EMail
     - [[List|List]]
     - [[OData|OData]]
     - People Manager
@@ -21,6 +20,7 @@
     - [[Site|Site]]
     - Social Feed
     - User Profile
+    - [[Utility|Utility]]
     - [[Web|Web]]
 - **Advanced Topics**
     - [[Add-In Model|AddIn-Model]]
