@@ -1,4 +1,4 @@
-## [[Back|Web]]
+## [[Back|Utility]]
 ## Browser Console
 #### Send an email
 ```
