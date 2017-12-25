@@ -12,6 +12,7 @@
     - [[ALM|Application-Lifecycle-Management]]
     - [[Context Information|Context-Information]]
     - [[List|List]]
+    - [[Navigation|Navigation]]
     - [[OData|OData]]
     - People Manager
     - People Picker
