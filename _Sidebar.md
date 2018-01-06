@@ -29,5 +29,5 @@
     - [[Batch Operations|Batch-Operations]]
     - [[Cross-Site Collection Requests|Cross-Site-Requests]]
     - [[JSLink|JSLink]]
-    - [[Local/Session Storage|Storage]]
+    - [[Local/Session Storage|Session-Storage]]
     - [[React|React]]
