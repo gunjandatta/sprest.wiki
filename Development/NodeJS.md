@@ -1,4 +1,4 @@
-## [[Home|Home]]
+## [[Back|Home]]
 ### Overview
 This library contains a "getInfo" method, returning the request information of the request.
 

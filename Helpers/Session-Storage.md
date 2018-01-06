@@ -1,4 +1,4 @@
-## [[Home|Home]]
+## [[Back|Home]]
 The ability to store data in local or session storage is useful for performance. Below are examples on how to cache the objects.
 
 ### JavaScript Code Example

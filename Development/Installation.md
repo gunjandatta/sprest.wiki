@@ -1,4 +1,4 @@
-## [[Home|Home]]
+## [[Back|Home]]
 ### NPM
 Add the npm package to your project:
 ```

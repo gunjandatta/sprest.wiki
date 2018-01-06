@@ -1,4 +1,4 @@
-## [[Home|Home]]
+## [[Back|Home]]
 The following static methods are available development related to the SharePoint App Web/Add-In Model.
 
 #### copyFileToHostWeb

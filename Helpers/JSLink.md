@@ -1,4 +1,4 @@
-## [[Home|Home]]
+## [[Back|Home]]
 The JSLink feature allows the developer to customize list forms and views. Refer to this [blog post](http://dattabase.com/js-links/) for a detailed overview of this feature.
 
 ### Template Overrides

@@ -1,4 +1,4 @@
-## [[Home|Home]]
+## [[Back|Home]]
 Refer to this [blog post](http://dattabase.com/sharepoint-scripts-starter-project/) for examples of using this class.
 
 ### Demo
