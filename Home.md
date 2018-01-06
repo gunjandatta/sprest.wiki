@@ -19,6 +19,7 @@ The SharePoint REST Framework was designed for SharePoint 2013, but works in bot
     - [[ALM|Application-Lifecycle-Management]]
     - [[Context Information|Context-Information]]
     - [[List|List]]
+    - [[Navigation|Navigation]]
     - [[OData|OData]]
     - People Manager
     - People Picker
@@ -35,4 +36,5 @@ The SharePoint REST Framework was designed for SharePoint 2013, but works in bot
     - [[Batch Operations|Batch-Operations]]
     - [[Cross-Site Collection Requests|Cross-Site-Requests]]
     - [[JSLink|JSLink]]
+    - [[Local/Session Storage|Storage]]
     - [[React|React]]
