@@ -4,6 +4,9 @@ Refer to this [blog post](http://dattabase.com/sharepoint-scripts-starter-projec
 ### Demo
 ![Automation](https://github.com/gunjandatta/sprest/wiki/images/demo-SPConfig.gif)
 
+### Fields
+Refer to [[this page|Automation-Fields]] for information on creating fields.
+
 ### Code Example
 #### JavaScript
 ```

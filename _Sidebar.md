@@ -26,6 +26,7 @@
 - **Advanced Topics**
     - [[Add-In Model|AddIn-Model]]
     - [[Automation|Automation]]
+        - [[Fields|Automation-Fields]]
     - [[Batch Operations|Batch-Operations]]
     - [[Cross-Site Collection Requests|Cross-Site-Requests]]
     - [[JSLink|JSLink]]
