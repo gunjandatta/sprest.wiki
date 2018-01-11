@@ -32,3 +32,4 @@
     - [[JSLink|JSLink]]
     - [[Local/Session Storage|Session-Storage]]
     - [[React|React]]
+    - [[WebPart|WebPart]]
