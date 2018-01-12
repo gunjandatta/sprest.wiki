@@ -16,10 +16,11 @@ This webpart allows the developer to control what component to display, based on
     * The react component to display in "Display" mode.
 * _**editElement**_
     * The react component to display in "Edit" mode.
-* _**helpTitle**_
-    * The help title link name.
-* _**helpUrl**_
-    * The help title link url.
+* _**helpProps**_
+    * _**title**_
+        * The help title link name.
+    * _**url**_
+        * The help title link url.
 * _**onPostRender**_
     * Event executed after the webpart is rendered.
 * _**onRenderDisplayElement**_
