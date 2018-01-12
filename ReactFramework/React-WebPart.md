@@ -16,6 +16,8 @@ This webpart allows the developer to control what component to display, based on
     * The react component to display in "Display" mode.
 * _**editElement**_
     * The react component to display in "Edit" mode.
+* _**elementId**_
+    * The webpart target element id.
 * _**helpProps**_
     * _**title**_
         * The help title link name.
@@ -27,8 +29,6 @@ This webpart allows the developer to control what component to display, based on
     * Event used in-place of defining the "displayElement" property.
 * _**onRenderEdit**_
     * Event used in-place of defining the "editElement" property.
-* _**targetElementId**_
-    * The webpart target element id.
 
 ### Fabric Component
 The [Fabric Component](https://github.com/OfficeDev/office-ui-fabric-react/wiki/The-Fabric-Component) should be used to wrap the Fabric UI react components. By default the WebPart will wrap the display and edit elements in a Fabric component, so there is no need to add this to you application.
