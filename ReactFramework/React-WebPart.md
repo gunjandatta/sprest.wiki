@@ -23,9 +23,9 @@ This webpart allows the developer to control what component to display, based on
         * The help title link url.
 * _**onPostRender**_
     * Event executed after the webpart is rendered.
-* _**onRenderDisplayElement**_
+* _**onRenderDisplay**_
     * Event used in-place of defining the "displayElement" property.
-* _**onRenderEditElement**_
+* _**onRenderEdit**_
     * Event used in-place of defining the "editElement" property.
 * _**targetElementId**_
     * The webpart target element id.
