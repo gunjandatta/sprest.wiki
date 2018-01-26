@@ -4,6 +4,7 @@
     - [[Installation|Installation]]
     - [[$REST Global Variable|Global-Variable]]
     - [[Browser Console|Development-In-Browser]]
+- **How to Use**
     - [[JavaScript|JavaScript]]
     - [[TypeScript|TypeScript]]
     - [[Intellisense|Intellisense]]
