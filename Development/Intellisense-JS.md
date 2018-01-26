@@ -1,7 +1,7 @@
 ## [[Back|Home]]
 
 ### Importing the Library
-![Lib](https://github.com/gunjandatta/sprest/wiki/images/intellisense-js.gif)
+![Lib](https://github.com/gunjandatta/sprest/wiki/images/intellisense-js.png)
 The intellisense of the library will display the available entry point of the SharePoint REST API and other helper libraries.
 
 **REST API EndPoints**
@@ -32,24 +32,24 @@ The intellisense of the library will display the available entry point of the Sh
 The intellisense is designed to automatically detect the appropriate properties and methods of the request object. When executing requests against the REST API, you will either get an object, collection or query result.
 
 #### Object Example
-![SharePoint Enumerator Types](https://github.com/gunjandatta/sprest/wiki/images/intellisense-js-web.gif)
+![SharePoint Enumerator Types](https://github.com/gunjandatta/sprest/wiki/images/intellisense-js-web.png)
 The methods and properties are available for the web object. Any collections, "Fields" for example, are methods.
 
 #### Querying Example
 The ability to query objects is very powerful, and can reduce the amount of requests made to SharePoint.
 
 **OData Request**
-![OData Request](https://github.com/gunjandatta/sprest/wiki/images/intellisense-js-query.gif)
+![OData Request](https://github.com/gunjandatta/sprest/wiki/images/intellisense-js-query.png)
 The query method is available, and contains the intellisense for the [[OData Request|OData]].
 
 **Collection Properties**
-![Collection Properties](https://github.com/gunjandatta/sprest/wiki/images/intellisense-js-query-fields.gif)
+![Collection Properties](https://github.com/gunjandatta/sprest/wiki/images/intellisense-js-query-fields.png)
 The intellisense for the collection properties are no longer methods, and contain the appropriate methods and results.
 
 **Collection Item**
-![List Intellisense](https://github.com/gunjandatta/sprest/wiki/images/intellisense-js-query-lists.gif)
+![List Intellisense](https://github.com/gunjandatta/sprest/wiki/images/intellisense-js-query-lists.png)
 The intellisense is also available for the collection items. The above example shows the available list method and properties.
 
 ### SharePoint Types
-![SharePoint Enumerator Types](https://github.com/gunjandatta/sprest/wiki/images/intellisense-js-sptypes.gif)
+![SharePoint Enumerator Types](https://github.com/gunjandatta/sprest/wiki/images/intellisense-js-sptypes.png)
 When developing SharePoint solutions, it's handy to have the correct enumerators available when coding. It's required in some cases, so the SPTypes helper class contains various enumerator types.
