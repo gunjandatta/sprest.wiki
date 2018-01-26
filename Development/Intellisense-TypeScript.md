@@ -69,7 +69,7 @@ The "Types" interfaces can be imported from the main library. It contains all of
 All interfaces for this REST API objects are listed under the SharePoint "SP" reference.
 ![Main Types](https://github.com/gunjandatta/sprest/wiki/images/intellisense-ts-types-sp.png)
 
-#### Helper Class
+#### Class Types
 The types are made available based on the class imported.
 
 ##### SharePoint Configuration
