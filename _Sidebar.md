@@ -4,10 +4,10 @@
     - [[Installation|Installation]]
     - [[$REST Global Variable|Global-Variable]]
     - [[Browser Console|Development-In-Browser]]
-- **How to Use**
+- **Development**
+    - [[Intellisense|Intellisense]]
     - [[JavaScript|JavaScript]]
     - [[TypeScript|TypeScript]]
-    - [[Intellisense|Intellisense]]
     - [[NodeJS|NodeJS]]
 - **REST APIs**
     - [[ALM|Application-Lifecycle-Management]]
