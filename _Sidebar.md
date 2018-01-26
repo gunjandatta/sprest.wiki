@@ -5,7 +5,9 @@
     - [[$REST Global Variable|Global-Variable]]
     - [[Browser Console|Development-In-Browser]]
 - **Development**
-    - [[Intellisense|Intellisense]]
+    - **Intellisense**
+        - [[JavaScript|Intellisense-JS]]
+        - [[TypeScript|Intellisense-TypeScript]]
     - [[JavaScript|JavaScript]]
     - [[TypeScript|TypeScript]]
     - [[NodeJS|NodeJS]]
