@@ -37,7 +37,7 @@ The intellisense is designed to automatically detect the appropriate properties 
 
 The methods and properties are available for the web object. Any collections, "Fields" for example, are methods.
 
-#### Querying Example
+#### Query Example
 The ability to query objects is very powerful, and can reduce the amount of requests made to SharePoint.
 
 **OData Request**
