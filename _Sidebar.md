@@ -7,7 +7,7 @@
 - **Development**
     - **Intellisense**
         - [[JavaScript|Intellisense-JS]]
-        - [[TypeScript|Intellisense-TypeScript]]
+        - [[TypeScript|Intellisense-TS]]
     - [[JavaScript|JavaScript]]
     - [[TypeScript|TypeScript]]
     - [[NodeJS|NodeJS]]

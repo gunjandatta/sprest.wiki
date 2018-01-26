@@ -16,7 +16,7 @@ The SharePoint REST Framework was designed for SharePoint 2013, but works in bot
 - **Development**
     - **Intellisense**
         - [[JavaScript|Intellisense-JS]]
-        - [[TypeScript|Intellisense-TypeScript]]
+        - [[TypeScript|Intellisense-TS]]
     - [[JavaScript|JavaScript]]
     - [[TypeScript|TypeScript]]
     - [[NodeJS|NodeJS]]
