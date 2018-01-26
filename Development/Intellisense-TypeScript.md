@@ -53,3 +53,22 @@ The intellisense is also available for the collection items. The above example s
 ### SharePoint Types
 When developing SharePoint solutions, it's handy to have the correct enumerators available when coding. It's required in some cases, so the SPTypes helper class contains various enumerator types.
 ![SharePoint Enumerator Types](https://github.com/gunjandatta/sprest/wiki/images/intellisense-ts-sptypes.png)
+
+### Types
+TypeScript gives the ability to define the type of variables. Referencing the types can be done in various ways.
+
+#### Main Types
+![Types](https://github.com/gunjandatta/sprest/wiki/images/intellisense-ts-types.png)
+
+The "Types" interfaces can be imported from the main library. It contains all of the available types:
+- Helper - The helper types
+- SP - The SharePoint types
+- Util - The utility types (Internal)
+
+#### SharePoint Types
+All interfaces for this REST API objects are listed under the SharePoint "SP" reference.
+![Main Types](https://github.com/gunjandatta/sprest/wiki/images/intellisense-ts-types-sp.png)
+
+#### Helper Class
+The types are made available based on the class imported.
+![SharePoint Enumerator Types](https://github.com/gunjandatta/sprest/wiki/images/intellisense-ts-types-cfg.png)
