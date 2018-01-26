@@ -48,7 +48,7 @@ The intellisense for the collection properties are no longer methods, and contai
 
 ##### Collection Item
 The intellisense is also available for the collection items. The above example shows the available list method and properties.
-![List Intellisense](https://github.com/gunjandatta/sprest/wiki/images/intellisense-ts-query-lists.png)
+![List Intellisense](https://github.com/gunjandatta/sprest/wiki/images/intellisense-ts-query-list.png)
 
 ### SharePoint Types
 When developing SharePoint solutions, it's handy to have the correct enumerators available when coding. It's required in some cases, so the SPTypes helper class contains various enumerator types.
