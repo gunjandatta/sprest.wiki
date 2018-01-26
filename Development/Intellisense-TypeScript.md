@@ -71,4 +71,9 @@ All interfaces for this REST API objects are listed under the SharePoint "SP" re
 
 #### Helper Class
 The types are made available based on the class imported.
-![SharePoint Enumerator Types](https://github.com/gunjandatta/sprest/wiki/images/intellisense-ts-types-cfg.png)
+
+##### SharePoint Configuration
+![SharePoint Enumerator Types](https://github.com/gunjandatta/sprest/wiki/images/intellisense-ts-types-cfg-type.png)
+
+##### SharePoint Configuration Field Type
+![SharePoint Enumerator Types](https://github.com/gunjandatta/sprest/wiki/images/intellisense-ts-types-cfg-field.png)
