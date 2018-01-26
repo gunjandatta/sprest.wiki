@@ -38,15 +38,15 @@ The methods and properties are available for the web object. Any collections, "F
 #### Query Example
 The ability to query objects is very powerful, and can reduce the amount of requests made to SharePoint.
 
-**OData Request**
+##### OData Request
 The query method is available, and contains the intellisense for the [[OData Request|OData]].
 ![OData Request](https://github.com/gunjandatta/sprest/wiki/images/intellisense-ts-query.png)
 
-**Collection Properties**
+##### Collection Properties
 The intellisense for the collection properties are no longer methods, and contain the appropriate methods and results.
 ![Collection Properties](https://github.com/gunjandatta/sprest/wiki/images/intellisense-ts-query-fields.png)
 
-**Collection Item**
+##### Collection Item
 The intellisense is also available for the collection items. The above example shows the available list method and properties.
 ![List Intellisense](https://github.com/gunjandatta/sprest/wiki/images/intellisense-ts-query-lists.png)
 
