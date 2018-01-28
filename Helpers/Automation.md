@@ -95,22 +95,6 @@ This method will create the objects defined in the configuration file. The order
 4. User Custom Actions
 5. Web Parts
 
-###### installByType
-* cfgType: number
-* callback?: any
-* targetName?: string
-
-###### installList
-* listName: string
-* callback?: any
-
-###### installSiteCustomAction
-* caName: string
-* callback?: any
-
-###### installWebCustomAction
-* caName: string
-* callback?: any
 
 ###### uninstall
 * callback?: any
@@ -121,23 +105,6 @@ This method will remove the objects defined in the configuration file. The order
 3. Lists
 4. Content Types
 5. Fields
-
-###### uninstallByType
-* cfgType: number
-* callback?: any
-* targetName?: string
-
-###### uninstallList
-* listName: string
-* callback?: any
-
-###### uninstallSiteCustomAction
-* caName: string
-* callback?: any
-
-###### uninstallWebCustomAction
-* caName: string
-* callback?: any
 
 #### SharePoint Configuration Properties
 * ContentTypes - A collection of content type configurations.
