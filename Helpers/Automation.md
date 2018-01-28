@@ -1,83 +1,13 @@
 ## [[Back|Home]]
-Refer to this [blog post](http://dattabase.com/sharepoint-scripts-starter-project/) for examples of using this class.
+### SharePoint Configuration
+The "SharePoint Configuration" class allows the developer to define configuration files for the SharePoint solution. The configuration options are available through the built-in intellisense, shown below. This configuration class contains built-in methods to install and uninstall the SharePoint assets. Refer to the [[code examples|SPConfig]] for examples of using this class.
+![SharePoint Enumerator Types](https://github.com/gunjandatta/sprest/wiki/images/intellisense-ts-types-cfg-type.png)
 
-### Demo
+#### Demo
 ![Automation](https://github.com/gunjandatta/sprest/wiki/images/demo-SPConfig.gif)
 
-### Fields
-Refer to [[this page|Automation-Fields]] for code examples of the "CustomFields" property.
-
-### Code Example
-#### JavaScript
-```
-var $REST = require("gd-sprest");
-
-// Create the configuration
-var spCfg = new $REST.Helper.SPConfig({
-    // Custom site fields
-    CustomFields: [
-        // Field Information
-    ],
-    // Custom lists
-    ListCfg: [
-        {
-            CustomFields: [
-                // Field Information
-            ],
-            ListInformation: {
-                BaseTemplate: $REST.SPTypes.ListTemplateType.GenericList,
-                Title: "My Custom List"
-            },
-            ViewInformation: [
-                {
-                    // View Information
-                }
-            ]
-        }
-    ]
-});
-
-// Install the configuration
-spCfg.install();
-
-// Uninstall the configuration
-spCfg.uninstall();
-```
-#### TypeScript
-```
-import { Helper } from "gd-sprest";
-
-// Create the configuration
-let spCfg = new Helper.SPConfig({
-    // Custom site fields
-    CustomFields: [
-        // Field Information
-    ],
-    // Custom lists
-    ListCfg: [
-        {
-            CustomFields: [
-                // Field Information
-            ],
-            ListInformation: {
-                BaseTemplate: $REST.SPTypes.ListTemplateType.GenericList,
-                Title: "My Custom List"
-            },
-            ViewInformation: [
-                {
-                    // View Information
-                }
-            ]
-        }
-    ]
-});
-
-// Install the configuration
-spCfg.install();
-
-// Uninstall the configuration
-spCfg.uninstall();
-```
+#### [[Fields|Automation-Fields]]
+The intellisense has been designed to handle advanced field customizations.
 
 ### Class Overview
 #### Constructor
@@ -85,7 +15,7 @@ spCfg.uninstall();
 * webUrl?:string
 
 #### Methods
-###### install
+##### install
 * callback?: any
 
 This method will create the objects defined in the configuration file. The order of creation is:
@@ -95,8 +25,7 @@ This method will create the objects defined in the configuration file. The order
 4. User Custom Actions
 5. Web Parts
 
-
-###### uninstall
+##### uninstall
 * callback?: any
 
 This method will remove the objects defined in the configuration file. The order of removal is:
