@@ -12,6 +12,7 @@
     - [[TypeScript|TypeScript]]
     - [[NodeJS|NodeJS]]
     - [[Execution|Execution]]
+        - [[Server-Side to Client-Side Transition|Execution-ServerSide]]
 - **REST APIs**
     - [[ALM|Application-Lifecycle-Management]]
     - [[Context Information|Context-Information]]
