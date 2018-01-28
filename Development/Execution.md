@@ -21,7 +21,7 @@ The execution method is designed to automatically determine the type interface, 
 #### Request Execution Logic
 [<img src="http://dattabase.com/wp-content/uploads/2016/11/executeMethod.png" alt="Execute Method" style="max-width:100%" />](http://dattabase.com/wp-content/uploads/2016/11/executeMethod.png)
 
-#### [[Server-Side Like Experience|Execution-ServerSide]]
+#### [[Server-Side Like Experience|Execution-CodeConversion]]
 The execution method was designed to give a server-side like experience. Having a SharePoint development background going back to SharePoint 2007, server-side was basically the only way back then. This library will hopefully help SharePoint developers with wsp solution backgrounds an easy way into the new modern web stack.
 
 ##### Blog Series
