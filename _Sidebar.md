@@ -27,13 +27,16 @@
     - User Profile
     - [[Utility|Utility]]
     - [[Web|Web]]
-- **Advanced Topics**
-    - [[Add-In Model|AddIn-Model]]
-    - [[Automation|Automation]]
+- **Helper Classes**
+    - [[App/Add-In Web|AddIn-Model]]
+    - [[Caching|Session-Storage]]
+    - [[JSLink|JSLink]]
+    - [[List Form|List-Form]]
+        - [[List Form Field|List-Form-Field]]
+    - [[SharePoint Config|Automation]]
         - [[Fields|Automation-Fields]]
+    - [[WebPart|WebPart]]
+- **Advanced Topics**
     - [[Batch Operations|Batch-Operations]]
     - [[Cross-Site Collection Requests|Cross-Site-Requests]]
-    - [[JSLink|JSLink]]
-    - [[Local/Session Storage|Session-Storage]]
     - [[React|React]]
-    - [[WebPart|WebPart]]
