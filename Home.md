@@ -45,6 +45,7 @@ The SharePoint REST Framework was designed for SharePoint 2013, but works in bot
         - [[List Form Field|List-Form-Field]]
     - [[SharePoint Config|Automation]]
         - [[Fields|Automation-Fields]]
+    - [[Taxonomy|Helper-Taxonomy]]
     - [[WebPart|WebPart]]
 - **Advanced Topics**
     - [[Batch Operations|Batch-Operations]]
