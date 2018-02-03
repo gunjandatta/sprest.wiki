@@ -4,7 +4,7 @@
 | **Property** | **Type** | **Description** |
 | --- | --- | --- |
 | info | _ITermInfo_ | The term information. |
-| parent | _ITerm_ | | The parent term. |
+| parent | _ITerm_ | The parent term. |
 
 ##### ITermInfo
 | **Property** | **Type** | **Description** |
@@ -28,7 +28,7 @@
 | **getTermSetFromDefaultSC(_termSetName: string_)** | _PromiseLike<ITerm>_ | Gets the terms of a term set, from the site collection's term store. |
 | **getTermsByGroupName(_termSetName: string, groupName: string_)** | _PromiseLike<Array<ITermInfo>>_ | Gets the terms of a term set. |
 | **getTermSetByGroupName(_termSetName: string, groupName: string_)** | _PromiseLike<ITerm>_ | Gets the terms of a term set. |
-| **toArray(_term: ITerm_ | _Array<ITermInfo>_)** | Converts a term to an array of term information. |
-| **toFieldValue(_term: ITerm | ITermInfo_)** | _any_ | Converts the term to the field value, formatted for updating an item in the REST API. |
-| **toFieldMultiValue(_term: Array<ITerm | ITermInfo>_)** | _any_ | Converts an array of terms to the multi-field value, formatted for updating an item in the REST API. |
+| **toArray(_term: ITerm_)** | _Array<ITermInfo>_ | Converts a term to an array of term information. |
+| **toFieldValue(_term: ITerm \| ITermInfo_)** | _any_ | Converts the term to the field value, formatted for updating an item in the REST API. |
+| **toFieldMultiValue(_term: Array<ITerm \| ITermInfo>_)** | _any_ | Converts an array of terms to the multi-field value, formatted for updating an item in the REST API. |
 | **toObject(_Array<ITermInfo>_)** | _ITerm_ | Converts an array of term information to a term. |
