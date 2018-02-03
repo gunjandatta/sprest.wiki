@@ -1,19 +1,6 @@
 ## [[Back|Home]]
-#### Interfaces
-##### IListFormAttachmentInfo
-| **Property** | **Type** | **Description** |
-| --- | --- | --- |
-| **data** | _any_ | The file content. |
-| **name** | _string_ | The name of the file. |
-
-##### IListFormResult
-| **Property** | **Type** | **Description** |
-| --- | --- | --- |
-| **attachments** | _Array<IAttachment>_ | The list item attachments. |
-| **fields** | _{ [key: string]: IFieldResult }_ | The list fields. |
-| **item** | _IListItemQueryResult \| IListItemResult_ | The list item. |
-| **query** | _ODataQuery_ | The odata query used when querying for the item. |
-| **list** | _IListResult | The list. |
+##### Overview
+The list form class is designed to handle the interactions with reading, updating and saving to a list.
 
 ##### IListForm Class
 ##### IListFormProps (Input Parameters)
@@ -36,3 +23,19 @@
 | **removeAttachments(listInfo: IListFormProps, attachmentInfo: Array<Types.SP.IAttachment>)** | _PromiseLike<void>_ | Removes the attachments. |
 | **saveAttachments(listInfo: IListFormProps, attachmentInfo: Array<IListFormAttachmentInfo>)** | _PromiseLike<Array<Types.SP.IAttachment>>_ | Saves the attachments. |
 | **saveItem(info: IListFormResult, formValues: any)** | _PromiseLike<IListFormResult>_ | Saves the list item. |
+
+#### Interfaces
+##### IListFormAttachmentInfo
+| **Property** | **Type** | **Description** |
+| --- | --- | --- |
+| **data** | _any_ | The file content. |
+| **name** | _string_ | The name of the file. |
+
+##### IListFormResult
+| **Property** | **Type** | **Description** |
+| --- | --- | --- |
+| **attachments** | _Array<IAttachment>_ | The list item attachments. |
+| **fields** | _{ [key: string]: IFieldResult }_ | The list fields. |
+| **item** | _IListItemQueryResult \| IListItemResult_ | The list item. |
+| **query** | _ODataQuery_ | The odata query used when querying for the item. |
+| **list** | _IListResult | The list. |

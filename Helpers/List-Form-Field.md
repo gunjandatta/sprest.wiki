@@ -1,4 +1,16 @@
 ## [[Back|Home]]
+##### Overview
+The list form field class is designed to handle the interactions with getting list field information.
+
+##### IListFormField Class
+The input parameters use the _IListFormFieldInfo_ interface.
+##### Methods
+| **Name** | **Return Type** | **Description** |
+| --- | --- | --- |
+| **loadLookupData(_info: IListFormLookupFieldInfo, queryTop?: number_)** | _PromiseLike<Array<Types.SP.IListItemQueryResult>>_ | Loads the lookup reference data. |
+| **loadMMSData(_info: IListFormMMSFieldInfo_)** | _PromiseLike<Array<ITermInfo>>_ | Loads the MMS reference data. |
+| **loadMMSValueField(_info: IListFormMMSFieldInfo_)** | _PromiseLike<Types.SP.IFieldManagedMetadata>_ | Loads the MMS hidden note field. |
+
 #### Interfaces
 ##### IListFormFieldInfo
 | **Property** | **Type** | **Description** |
@@ -73,12 +85,3 @@
 | **allowGroups** | _boolean_ | True, if groups are allowed. |
 | **field** | _IFieldUser_ | The user field. |
 | **multi** | _boolean_ | True if this is a multi-user field. |
-
-##### IListFormField Class
-The input parameters use the _IListFormFieldInfo_ interface.
-##### Methods
-| **Name** | **Return Type** | **Description** |
-| --- | --- | --- |
-| **loadLookupData(_info: IListFormLookupFieldInfo, queryTop?: number_)** | _PromiseLike<Array<Types.SP.IListItemQueryResult>>_ | Loads the lookup reference data. |
-| **loadMMSData(_info: IListFormMMSFieldInfo_)** | _PromiseLike<Array<ITermInfo>>_ | Loads the MMS reference data. |
-| **loadMMSValueField(_info: IListFormMMSFieldInfo_)** | _PromiseLike<Types.SP.IFieldManagedMetadata>_ | Loads the MMS hidden note field. |
