@@ -36,7 +36,7 @@
         - [[List Form Field|List-Form-Field]]
     - [[SharePoint Config|Automation]]
         - [[Fields|Automation-Fields]]
-    - [[Taxonomy|Helper-Taxonomy]]
+    - [[Taxonomy|Taxonomy]]
     - [[WebPart|WebPart]]
 - **Advanced Topics**
     - [[Batch Operations|Batch-Operations]]
