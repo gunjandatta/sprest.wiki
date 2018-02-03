@@ -1,5 +1,12 @@
 ## [[Back|Home]]
-The ability to store data in local or session storage is useful for performance. Below are examples on how to cache the objects.
+### Overview
+Storing data in the local and session storage has its limitations. You can't simply stringify an class object and store it. This library was designed to create the SharePoint object types, from the response of the REST API request. This will allow the parsed JSON data, to include methods based on the object type.
+
+#### stringify
+Each object result contains a "stringify" method, which combines the target information of the request and the response from the REST API.
+
+#### parse
+The helper class contains a "parse" method, to generate the SharePoint object from the JSON data.
 
 ### JavaScript Code Example
 ```
@@ -39,6 +46,7 @@ function(load) {
     });
 }
 ```
+
 ### TypeScript Code Example
 ```
 import { Helper, List } from "gd-sprest";
