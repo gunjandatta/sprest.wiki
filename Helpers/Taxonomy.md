@@ -19,7 +19,7 @@
 
 #### Methods
 | **Name** | **Return Type** | **Description** |
-| --- | --- | --- | --- |
+| --- | --- | --- |
 | **findById(_term: ITerm, termId: string_)** | _ITerm_ | Searches a term for the specified id. |
 | **findByName(_term: ITerm, termName: string_)** | _ITerm_ | Searches a term for the specified name. |
 | **getTermsById(_termStoreId: string, termSetId: string_)** | _PromiseLike<Array<ITermInfo>>_ | Gets the terms of a terms set. |
