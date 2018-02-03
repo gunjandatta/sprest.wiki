@@ -1,12 +1,12 @@
 ## [[Back|Home]]
-##### Taxonomy Interfaces
-###### ITerm
+#### Interfaces
+##### ITerm
 | **Name** | **Type** |
 | --- | --- |
 | info | _ITermInfo_ |
 | parent | _ITerm_ |
 
-###### ITermInfo
+##### ITermInfo
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
 | **description** | _string_ | The term description |
@@ -17,7 +17,7 @@
 | **pathAsString** | _string_ | The term path as a string |
 | **props** | _{ [key: string]: string; }_ | The term custom properties
 
-##### Taxonomy Methods
+#### Methods
 | **Name** | **Parameters** | **Return Type** | **Description** |
 | --- | --- | --- | --- |
 | findById | _term: ITerm, termId: string_ | _ITerm_ | Searches a term for the specified id. |
