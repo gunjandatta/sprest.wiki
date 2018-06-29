@@ -1,1 +1,0 @@
-Content has moved [here](https://gunjandatta.github.io/topics/cross-sc).
